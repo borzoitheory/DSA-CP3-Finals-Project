@@ -16,5 +16,16 @@ namespace BanaagClinicManagement
         {
             InitializeComponent();
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnStudent_Click(object sender, EventArgs e)
+        {
+            ElectronicHealthRecord ehrForm = new ElectronicHealthRecord();
+            ehrForm.Show();
+        }
     }
 }

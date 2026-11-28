@@ -15,10 +15,14 @@ namespace BanaagClinicManagement
         public ElectronicHealthRecord()
         {
             InitializeComponent();
+            RoundButtons.RoundButton(btnBack, 40);
         }
 
-        private void label1_Click(object sender, EventArgs e)
+        private void btnBack_Click(object sender, EventArgs e)
         {
+            LandingPage landingPage = new LandingPage();
+            this.Hide();
+            landingPage.Show();
 
         }
     }

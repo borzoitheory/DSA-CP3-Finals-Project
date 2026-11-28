@@ -10,22 +10,19 @@ using System.Windows.Forms;
 
 namespace BanaagClinicManagement
 {
-    public partial class Form1 : Form
+    public partial class LogIn : Form
     {
-        public Form1()
+        public LogIn()
         {
             InitializeComponent();
+            RoundButtons.RoundButton(btnBack, 40);
         }
 
-        private void label1_Click(object sender, EventArgs e)
+        private void btnBack_Click(object sender, EventArgs e)
         {
-
-        }
-
-        private void btnStudent_Click(object sender, EventArgs e)
-        {
-            ElectronicHealthRecord ehrForm = new ElectronicHealthRecord();
-            ehrForm.Show();
+            LandingPage landingPage = new LandingPage();
+            this.Hide();
+            landingPage.Show();
         }
     }
 }

@@ -1,14 +1,14 @@
-#0# Title Validation
-*(e.g. feat: [TICKET NUMBER] Added a button -> ELIB-234 Added a button. If no ticket, just remove the [TICKET NUMBER]. You can combine intents like feat/fix: Added a button)*
+## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-*(Description should answer what (happened) and why (did you do it) instead of how.)*
+I added new Files and made new Folders to sort different classes and UI designs.
+
 
 ## Primary Intent
-- [ ] **feat** (New feature)
+- [x] **feat** (New feature)
 - [ ] **fix** (Bug fix)
 - [ ] **docs** (Documentation)
-- [ ] **style** (Formatting)
+- [x] **style** (Formatting)
 - [ ] **refactor** (Code improvement)
 - [ ] **test** (Tests)
 - [ ] **chore** (Maintenance)
@@ -16,12 +16,12 @@
 ## Mixed Changes (If applicable)
 - [ ] Includes minor fixes
 - [ ] Includes documentation updates
-- [ ] Includes styling cleanup
-- [ ] Includes code improvement
+- [x] Includes styling cleanup
+- [x] Includes code improvement
 
 *Details:* 
 
 ## Related Issue
-Resolves:
+Resolves: Directory and File Structure for Banaag Clinic Management System.
 
 ## Screenshots (Optional)

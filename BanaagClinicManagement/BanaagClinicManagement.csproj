@@ -46,35 +46,118 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="RoundButtons.cs" />
-    <Compile Include="ElectronicHealthRecord.cs">
+    <Compile Include="Form Designs\Dashboard.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="ElectronicHealthRecord.Designer.cs">
+    <Compile Include="Form Designs\Dashboard.Designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main Classes\Account.cs" />
+    <Compile Include="Menus\Main\AdminBoard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\Main\AdminBoard.Designer.cs">
+      <DependentUpon>AdminBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menus\Main\CalendarTrackerBoard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\Main\CalendarTrackerBoard.Designer.cs">
+      <DependentUpon>CalendarTrackerBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menus\Main\EHRBoard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\Main\EHRBoard.Designer.cs">
+      <DependentUpon>EHRBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menus\Main\EmergencyPlanBoard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\Main\EmergencyPlanBoard.Designer.cs">
+      <DependentUpon>EmergencyPlanBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menus\Main\InventoryBoard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\Main\InventoryBoard.Designer.cs">
+      <DependentUpon>InventoryBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menus\Main\OPRBoard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\Main\OPRBoard.Designer.cs">
+      <DependentUpon>OPRBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menus\Setting\Help &amp; Support.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\Setting\Help &amp; Support.Designer.cs">
+      <DependentUpon>Help &amp; Support.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menus\Setting\Settings.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Menus\Setting\Settings.Designer.cs">
+      <DependentUpon>Settings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI Classes\DashboardButtons.cs" />
+    <Compile Include="UI Classes\RoundButtons.cs" />
+    <Compile Include="Form Designs\ElectronicHealthRecord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form Designs\ElectronicHealthRecord.Designer.cs">
       <DependentUpon>ElectronicHealthRecord.cs</DependentUpon>
     </Compile>
-    <Compile Include="LogIn.cs">
+    <Compile Include="Form Designs\LogIn.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="LogIn.Designer.cs">
+    <Compile Include="Form Designs\LogIn.Designer.cs">
       <DependentUpon>LogIn.cs</DependentUpon>
     </Compile>
-    <Compile Include="LandingPage.cs">
+    <Compile Include="Form Designs\LandingPage.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="LandingPage.Designer.cs">
+    <Compile Include="Form Designs\LandingPage.Designer.cs">
       <DependentUpon>LandingPage.cs</DependentUpon>
     </Compile>
-    <Compile Include="Program.cs" />
+    <Compile Include="Main Classes\Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="ElectronicHealthRecord.resx">
+    <EmbeddedResource Include="Form Designs\ElectronicHealthRecord.resx">
       <DependentUpon>ElectronicHealthRecord.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="LogIn.resx">
+    <EmbeddedResource Include="Form Designs\Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form Designs\LogIn.resx">
       <DependentUpon>LogIn.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="LandingPage.resx">
+    <EmbeddedResource Include="Form Designs\LandingPage.resx">
       <DependentUpon>LandingPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menus\Main\AdminBoard.resx">
+      <DependentUpon>AdminBoard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menus\Main\CalendarTrackerBoard.resx">
+      <DependentUpon>CalendarTrackerBoard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menus\Main\EHRBoard.resx">
+      <DependentUpon>EHRBoard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menus\Main\EmergencyPlanBoard.resx">
+      <DependentUpon>EmergencyPlanBoard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menus\Main\InventoryBoard.resx">
+      <DependentUpon>InventoryBoard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menus\Main\OPRBoard.resx">
+      <DependentUpon>OPRBoard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menus\Setting\Help &amp; Support.resx">
+      <DependentUpon>Help &amp; Support.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Menus\Setting\Settings.resx">
+      <DependentUpon>Settings.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -97,6 +180,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Database\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

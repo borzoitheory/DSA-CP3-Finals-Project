@@ -25,5 +25,15 @@ namespace BanaagClinicManagement
             landingPage.Show();
 
         }
+
+        private void label22_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox10_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

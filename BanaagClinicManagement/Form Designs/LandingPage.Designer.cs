@@ -54,7 +54,7 @@ namespace BanaagClinicManagement
             this.btnNurse.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnNurse.Font = new System.Drawing.Font("Segoe UI", 13.5F);
             this.btnNurse.ForeColor = System.Drawing.SystemColors.Control;
-            this.btnNurse.Location = new System.Drawing.Point(142, 328);
+            this.btnNurse.Location = new System.Drawing.Point(142, 358);
             this.btnNurse.Name = "btnNurse";
             this.btnNurse.Size = new System.Drawing.Size(130, 55);
             this.btnNurse.TabIndex = 1;
@@ -80,7 +80,7 @@ namespace BanaagClinicManagement
             this.btnStudent.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnStudent.Font = new System.Drawing.Font("Segoe UI", 13.5F);
             this.btnStudent.ForeColor = System.Drawing.SystemColors.Control;
-            this.btnStudent.Location = new System.Drawing.Point(408, 328);
+            this.btnStudent.Location = new System.Drawing.Point(408, 358);
             this.btnStudent.Margin = new System.Windows.Forms.Padding(0);
             this.btnStudent.Name = "btnStudent";
             this.btnStudent.Size = new System.Drawing.Size(128, 55);
@@ -103,9 +103,9 @@ namespace BanaagClinicManagement
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
             this.pictureBox1.InitialImage = null;
-            this.pictureBox1.Location = new System.Drawing.Point(146, 207);
+            this.pictureBox1.Location = new System.Drawing.Point(142, 223);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(123, 110);
+            this.pictureBox1.Size = new System.Drawing.Size(130, 124);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 6;
             this.pictureBox1.TabStop = false;
@@ -113,9 +113,9 @@ namespace BanaagClinicManagement
             // pictureBox2
             // 
             this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
-            this.pictureBox2.Location = new System.Drawing.Point(414, 207);
+            this.pictureBox2.Location = new System.Drawing.Point(408, 223);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(117, 110);
+            this.pictureBox2.Size = new System.Drawing.Size(128, 124);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox2.TabIndex = 7;
             this.pictureBox2.TabStop = false;
@@ -170,6 +170,7 @@ namespace BanaagClinicManagement
             this.Name = "LandingPage";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Banaag: Clinic Management System";
+            this.Load += new System.EventHandler(this.LandingPage_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();

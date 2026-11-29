@@ -33,5 +33,10 @@ namespace BanaagClinicManagement
             this.Hide();
             logInForm.Show();
         }
+
+        private void LandingPage_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

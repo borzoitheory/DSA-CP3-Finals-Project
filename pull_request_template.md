@@ -1,7 +1,8 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-I added new Files and made new Folders to sort different classes and UI designs.
+Edited the User Controls in Home Page only. Drafting the design.
+Edited the Style in EHR form.
 
 
 ## Primary Intent
@@ -9,7 +10,7 @@ I added new Files and made new Folders to sort different classes and UI designs.
 - [ ] **fix** (Bug fix)
 - [ ] **docs** (Documentation)
 - [x] **style** (Formatting)
-- [ ] **refactor** (Code improvement)
+- [x] **refactor** (Code improvement)
 - [ ] **test** (Tests)
 - [ ] **chore** (Maintenance)
 

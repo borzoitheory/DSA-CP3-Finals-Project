@@ -52,23 +52,23 @@ namespace BanaagClinicManagement
             this.btnNurse.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.btnNurse.FlatAppearance.BorderSize = 0;
             this.btnNurse.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNurse.Font = new System.Drawing.Font("Segoe UI", 13.5F);
+            this.btnNurse.Font = new System.Drawing.Font("Montserrat SemiBold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnNurse.ForeColor = System.Drawing.SystemColors.Control;
             this.btnNurse.Location = new System.Drawing.Point(142, 358);
             this.btnNurse.Name = "btnNurse";
             this.btnNurse.Size = new System.Drawing.Size(130, 55);
             this.btnNurse.TabIndex = 1;
             this.btnNurse.Text = "Nurse";
-            this.btnNurse.UseVisualStyleBackColor = true;
+            this.btnNurse.UseVisualStyleBackColor = false;
             this.btnNurse.Click += new System.EventHandler(this.btnNurse_Click);
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(239, 169);
+            this.label2.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(208, 176);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(222, 21);
+            this.label2.Size = new System.Drawing.Size(267, 22);
             this.label2.TabIndex = 2;
             this.label2.Text = "Please select a role to continue";
             // 
@@ -78,7 +78,7 @@ namespace BanaagClinicManagement
             this.btnStudent.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.btnStudent.FlatAppearance.BorderSize = 0;
             this.btnStudent.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudent.Font = new System.Drawing.Font("Segoe UI", 13.5F);
+            this.btnStudent.Font = new System.Drawing.Font("Montserrat SemiBold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnStudent.ForeColor = System.Drawing.SystemColors.Control;
             this.btnStudent.Location = new System.Drawing.Point(408, 358);
             this.btnStudent.Margin = new System.Windows.Forms.Padding(0);
@@ -92,10 +92,10 @@ namespace BanaagClinicManagement
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI", 36F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(232, 104);
+            this.label3.Font = new System.Drawing.Font("Montserrat ExtraBold", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(200, 104);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(238, 65);
+            this.label3.Size = new System.Drawing.Size(284, 66);
             this.label3.TabIndex = 5;
             this.label3.Text = "Welcome!";
             // 
@@ -133,11 +133,11 @@ namespace BanaagClinicManagement
             // 
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(59)))), ((int)(((byte)(86)))));
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 28F);
+            this.label1.Font = new System.Drawing.Font("Montserrat", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.SystemColors.Control;
             this.label1.Location = new System.Drawing.Point(120, 16);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(149, 44);
+            this.label1.Size = new System.Drawing.Size(171, 51);
             this.label1.TabIndex = 10;
             this.label1.Text = "Banaag";
             // 

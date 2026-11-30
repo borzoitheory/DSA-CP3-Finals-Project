@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Dashboard));
             this.sideBarPanel = new System.Windows.Forms.Panel();
+            this.label1 = new System.Windows.Forms.Label();
             this.logOut = new System.Windows.Forms.Button();
             this.adminName = new System.Windows.Forms.Button();
             this.helpAndSupport = new System.Windows.Forms.Button();
@@ -41,11 +42,15 @@
             this.oPRDashboard = new System.Windows.Forms.Button();
             this.eHRDashboard = new System.Windows.Forms.Button();
             this.mainPanel = new System.Windows.Forms.Panel();
+            this.homePage1 = new BanaagClinicManagement.Menus.HomePage();
             this.sideBarPanel.SuspendLayout();
+            this.mainPanel.SuspendLayout();
             this.SuspendLayout();
             // 
             // sideBarPanel
             // 
+            this.sideBarPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(59)))), ((int)(((byte)(86)))));
+            this.sideBarPanel.Controls.Add(this.label1);
             this.sideBarPanel.Controls.Add(this.logOut);
             this.sideBarPanel.Controls.Add(this.adminName);
             this.sideBarPanel.Controls.Add(this.helpAndSupport);
@@ -59,14 +64,27 @@
             this.sideBarPanel.Dock = System.Windows.Forms.DockStyle.Left;
             this.sideBarPanel.Location = new System.Drawing.Point(0, 0);
             this.sideBarPanel.Name = "sideBarPanel";
-            this.sideBarPanel.Size = new System.Drawing.Size(200, 683);
+            this.sideBarPanel.Size = new System.Drawing.Size(256, 779);
             this.sideBarPanel.TabIndex = 2;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Montserrat Medium", 8.249999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.White;
+            this.label1.Location = new System.Drawing.Point(16, 152);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(38, 15);
+            this.label1.TabIndex = 9;
+            this.label1.Text = "MAIN";
             // 
             // logOut
             // 
-            this.logOut.Location = new System.Drawing.Point(24, 480);
+            this.logOut.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.logOut.Location = new System.Drawing.Point(24, 536);
+            this.logOut.Margin = new System.Windows.Forms.Padding(5);
             this.logOut.Name = "logOut";
-            this.logOut.Size = new System.Drawing.Size(152, 40);
+            this.logOut.Size = new System.Drawing.Size(208, 48);
             this.logOut.TabIndex = 8;
             this.logOut.Text = "Log Out";
             this.logOut.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -75,20 +93,23 @@
             // 
             // adminName
             // 
+            this.adminName.Font = new System.Drawing.Font("Montserrat ExtraBold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.adminName.Location = new System.Drawing.Point(24, 72);
             this.adminName.Name = "adminName";
-            this.adminName.Size = new System.Drawing.Size(152, 40);
+            this.adminName.Size = new System.Drawing.Size(200, 48);
             this.adminName.TabIndex = 0;
-            this.adminName.Text = "Admin Name";
+            this.adminName.Text = "Home Page";
             this.adminName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.adminName.UseVisualStyleBackColor = true;
             this.adminName.Click += new System.EventHandler(this.AdminName_Click);
             // 
             // helpAndSupport
             // 
-            this.helpAndSupport.Location = new System.Drawing.Point(24, 440);
+            this.helpAndSupport.Font = new System.Drawing.Font("Montserrat", 8.5F, System.Drawing.FontStyle.Bold);
+            this.helpAndSupport.Location = new System.Drawing.Point(24, 488);
+            this.helpAndSupport.Margin = new System.Windows.Forms.Padding(5);
             this.helpAndSupport.Name = "helpAndSupport";
-            this.helpAndSupport.Size = new System.Drawing.Size(152, 40);
+            this.helpAndSupport.Size = new System.Drawing.Size(208, 48);
             this.helpAndSupport.TabIndex = 7;
             this.helpAndSupport.Text = "Help & Support";
             this.helpAndSupport.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -98,17 +119,21 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(24, 384);
+            this.label2.Font = new System.Drawing.Font("Montserrat Medium", 8.249999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.White;
+            this.label2.Location = new System.Drawing.Point(16, 424);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(61, 13);
+            this.label2.Size = new System.Drawing.Size(60, 15);
             this.label2.TabIndex = 7;
             this.label2.Text = "SETTINGS";
             // 
             // settings
             // 
-            this.settings.Location = new System.Drawing.Point(24, 400);
+            this.settings.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.settings.Location = new System.Drawing.Point(24, 440);
+            this.settings.Margin = new System.Windows.Forms.Padding(5);
             this.settings.Name = "settings";
-            this.settings.Size = new System.Drawing.Size(152, 40);
+            this.settings.Size = new System.Drawing.Size(208, 48);
             this.settings.TabIndex = 6;
             this.settings.Text = "Settings";
             this.settings.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -117,9 +142,11 @@
             // 
             // calendarTrackerDashboard
             // 
-            this.calendarTrackerDashboard.Location = new System.Drawing.Point(24, 328);
+            this.calendarTrackerDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.calendarTrackerDashboard.Location = new System.Drawing.Point(24, 360);
+            this.calendarTrackerDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.calendarTrackerDashboard.Name = "calendarTrackerDashboard";
-            this.calendarTrackerDashboard.Size = new System.Drawing.Size(152, 40);
+            this.calendarTrackerDashboard.Size = new System.Drawing.Size(208, 48);
             this.calendarTrackerDashboard.TabIndex = 5;
             this.calendarTrackerDashboard.Text = "Calendar";
             this.calendarTrackerDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -128,9 +155,11 @@
             // 
             // inventoryDashboard
             // 
-            this.inventoryDashboard.Location = new System.Drawing.Point(24, 288);
+            this.inventoryDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.inventoryDashboard.Location = new System.Drawing.Point(24, 312);
+            this.inventoryDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.inventoryDashboard.Name = "inventoryDashboard";
-            this.inventoryDashboard.Size = new System.Drawing.Size(152, 40);
+            this.inventoryDashboard.Size = new System.Drawing.Size(208, 48);
             this.inventoryDashboard.TabIndex = 4;
             this.inventoryDashboard.Text = "Inventory";
             this.inventoryDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -139,9 +168,11 @@
             // 
             // emergencyPlanDashboard
             // 
-            this.emergencyPlanDashboard.Location = new System.Drawing.Point(24, 248);
+            this.emergencyPlanDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.emergencyPlanDashboard.Location = new System.Drawing.Point(24, 264);
+            this.emergencyPlanDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.emergencyPlanDashboard.Name = "emergencyPlanDashboard";
-            this.emergencyPlanDashboard.Size = new System.Drawing.Size(152, 40);
+            this.emergencyPlanDashboard.Size = new System.Drawing.Size(208, 48);
             this.emergencyPlanDashboard.TabIndex = 3;
             this.emergencyPlanDashboard.Text = "Emergency Plans";
             this.emergencyPlanDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -150,9 +181,11 @@
             // 
             // oPRDashboard
             // 
-            this.oPRDashboard.Location = new System.Drawing.Point(24, 208);
+            this.oPRDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.oPRDashboard.Location = new System.Drawing.Point(24, 216);
+            this.oPRDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.oPRDashboard.Name = "oPRDashboard";
-            this.oPRDashboard.Size = new System.Drawing.Size(152, 40);
+            this.oPRDashboard.Size = new System.Drawing.Size(208, 48);
             this.oPRDashboard.TabIndex = 2;
             this.oPRDashboard.Text = "Out Patient Records";
             this.oPRDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -161,28 +194,42 @@
             // 
             // eHRDashboard
             // 
+            this.eHRDashboard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(59)))), ((int)(((byte)(86)))));
+            this.eHRDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.eHRDashboard.Location = new System.Drawing.Point(24, 168);
+            this.eHRDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.eHRDashboard.Name = "eHRDashboard";
-            this.eHRDashboard.Size = new System.Drawing.Size(152, 40);
+            this.eHRDashboard.Size = new System.Drawing.Size(208, 48);
             this.eHRDashboard.TabIndex = 1;
             this.eHRDashboard.Text = "Electronic Health Records";
             this.eHRDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.eHRDashboard.UseVisualStyleBackColor = true;
+            this.eHRDashboard.UseVisualStyleBackColor = false;
             this.eHRDashboard.Click += new System.EventHandler(this.eHRDashboard_Click);
             // 
             // mainPanel
             // 
+            this.mainPanel.AutoScroll = true;
+            this.mainPanel.Controls.Add(this.homePage1);
             this.mainPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.mainPanel.Location = new System.Drawing.Point(200, 0);
+            this.mainPanel.Location = new System.Drawing.Point(256, 0);
             this.mainPanel.Name = "mainPanel";
-            this.mainPanel.Size = new System.Drawing.Size(1075, 683);
+            this.mainPanel.Size = new System.Drawing.Size(1195, 779);
             this.mainPanel.TabIndex = 3;
+            // 
+            // homePage1
+            // 
+            this.homePage1.AutoScroll = true;
+            this.homePage1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
+            this.homePage1.Location = new System.Drawing.Point(0, 0);
+            this.homePage1.Name = "homePage1";
+            this.homePage1.Size = new System.Drawing.Size(1195, 779);
+            this.homePage1.TabIndex = 0;
             // 
             // Dashboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1275, 683);
+            this.ClientSize = new System.Drawing.Size(1451, 779);
             this.Controls.Add(this.mainPanel);
             this.Controls.Add(this.sideBarPanel);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
@@ -191,6 +238,7 @@
             this.Text = "Dashboard";
             this.sideBarPanel.ResumeLayout(false);
             this.sideBarPanel.PerformLayout();
+            this.mainPanel.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -208,5 +256,7 @@
         private System.Windows.Forms.Button oPRDashboard;
         private System.Windows.Forms.Button adminName;
         private System.Windows.Forms.Button logOut;
+        private System.Windows.Forms.Label label1;
+        private Menus.HomePage homePage1;
     }
 }

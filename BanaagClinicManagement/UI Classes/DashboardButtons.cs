@@ -15,9 +15,8 @@ namespace BanaagClinicManagement
             button.Dock = System.Windows.Forms.DockStyle.None;
             button.FlatStyle = FlatStyle.Flat;
             button.FlatAppearance.BorderSize = 0;
-            button.BackColor = Color.FromArgb(57, 127, 168);
+            button.BackColor = Color.FromArgb(24, 59, 86);
             button.ForeColor = Color.White;
-            button.Font = new Font("Segoe UI", 10, FontStyle.Regular);
             button.TextAlign = ContentAlignment.MiddleLeft;
             button.Cursor = Cursors.Hand;
         }

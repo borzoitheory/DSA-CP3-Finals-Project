@@ -53,11 +53,11 @@
       <DependentUpon>Dashboard.cs</DependentUpon>
     </Compile>
     <Compile Include="Main Classes\Account.cs" />
-    <Compile Include="Menus\Main\AdminBoard.cs">
+    <Compile Include="Menus\Main\HomePage.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Menus\Main\AdminBoard.Designer.cs">
-      <DependentUpon>AdminBoard.cs</DependentUpon>
+    <Compile Include="Menus\Main\HomePage.Designer.cs">
+      <DependentUpon>HomePage.cs</DependentUpon>
     </Compile>
     <Compile Include="Menus\Main\CalendarTrackerBoard.cs">
       <SubType>UserControl</SubType>
@@ -123,6 +123,7 @@
     </Compile>
     <Compile Include="Main Classes\Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UI Classes\RoundCards.cs" />
     <EmbeddedResource Include="Form Designs\ElectronicHealthRecord.resx">
       <DependentUpon>ElectronicHealthRecord.cs</DependentUpon>
     </EmbeddedResource>
@@ -135,8 +136,8 @@
     <EmbeddedResource Include="Form Designs\LandingPage.resx">
       <DependentUpon>LandingPage.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Menus\Main\AdminBoard.resx">
-      <DependentUpon>AdminBoard.cs</DependentUpon>
+    <EmbeddedResource Include="Menus\Main\HomePage.resx">
+      <DependentUpon>HomePage.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Menus\Main\CalendarTrackerBoard.resx">
       <DependentUpon>CalendarTrackerBoard.cs</DependentUpon>

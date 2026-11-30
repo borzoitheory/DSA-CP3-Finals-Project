@@ -15,8 +15,8 @@ namespace BanaagClinicManagement
         public LandingPage()
         {
             InitializeComponent();
-            RoundButtons.RoundButton(btnNurse, 17);
-            RoundButtons.RoundButton(btnStudent, 17);
+            RoundButtons.RoundButton(btnNurse, 30);
+            RoundButtons.RoundButton(btnStudent, 30);
         }
 
 

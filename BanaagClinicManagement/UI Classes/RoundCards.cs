@@ -18,7 +18,7 @@ namespace BanaagClinicManagement.UI_Classes
             path.AddArc(0, panel.Height - radius, radius, radius, 90, 90);
             path.CloseFigure();
             panel.Region = new System.Drawing.Region(path);
-
+             
         }
     }
 }

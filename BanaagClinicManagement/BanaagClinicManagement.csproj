@@ -61,6 +61,7 @@
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
     <Reference Include="System.Numerics" />
     <Reference Include="System.Security" />
     <Reference Include="System.Xml.Linq" />
@@ -80,7 +81,15 @@
     <Compile Include="Form Designs\Dashboard.Designer.cs">
       <DependentUpon>Dashboard.cs</DependentUpon>
     </Compile>
-    <Compile Include="Main Classes\Account.cs" />
+    <Compile Include="Main Classes\Calendar and Events\Calendar.cs" />
+    <Compile Include="Main Classes\Calendar and Events\CalendarService.cs" />
+    <Compile Include="Main Classes\Calendar and Events\Events.cs" />
+    <Compile Include="Main Classes\Calendar and Events\Reminder.cs" />
+    <Compile Include="Main Classes\Calendar and Events\ScheduleManagementService.cs" />
+    <Compile Include="Main Classes\For Account\Account.cs" />
+    <Compile Include="Main Classes\For Account\AuthenticationService.cs" />
+    <Compile Include="Main Classes\For Account\IAuthenticationService.cs" />
+    <Compile Include="Main Classes\Student Electronic Health Record\StudentEHR.cs" />
     <Compile Include="Menus\Main\HomePage.cs">
       <SubType>UserControl</SubType>
     </Compile>

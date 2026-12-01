@@ -49,7 +49,7 @@
             // 
             // sideBarPanel
             // 
-            this.sideBarPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(59)))), ((int)(((byte)(86)))));
+            this.sideBarPanel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
             this.sideBarPanel.Controls.Add(this.label1);
             this.sideBarPanel.Controls.Add(this.logOut);
             this.sideBarPanel.Controls.Add(this.adminName);
@@ -80,6 +80,7 @@
             // 
             // logOut
             // 
+            this.logOut.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.logOut.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.logOut.Location = new System.Drawing.Point(24, 536);
             this.logOut.Margin = new System.Windows.Forms.Padding(5);
@@ -89,10 +90,11 @@
             this.logOut.Text = "Log Out";
             this.logOut.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.logOut.UseVisualStyleBackColor = true;
-            this.logOut.Click += new System.EventHandler(this.logOut_Click);
+            this.logOut.Click += new System.EventHandler(this.LogOut_Click);
             // 
             // adminName
             // 
+            this.adminName.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.adminName.Font = new System.Drawing.Font("Montserrat ExtraBold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.adminName.Location = new System.Drawing.Point(24, 72);
             this.adminName.Name = "adminName";
@@ -105,6 +107,7 @@
             // 
             // helpAndSupport
             // 
+            this.helpAndSupport.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.helpAndSupport.Font = new System.Drawing.Font("Montserrat", 8.5F, System.Drawing.FontStyle.Bold);
             this.helpAndSupport.Location = new System.Drawing.Point(24, 488);
             this.helpAndSupport.Margin = new System.Windows.Forms.Padding(5);
@@ -114,7 +117,7 @@
             this.helpAndSupport.Text = "Help & Support";
             this.helpAndSupport.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.helpAndSupport.UseVisualStyleBackColor = true;
-            this.helpAndSupport.Click += new System.EventHandler(this.helpAndSupport_Click);
+            this.helpAndSupport.Click += new System.EventHandler(this.HelpAndSupport_Click);
             // 
             // label2
             // 
@@ -129,6 +132,7 @@
             // 
             // settings
             // 
+            this.settings.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.settings.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.settings.Location = new System.Drawing.Point(24, 440);
             this.settings.Margin = new System.Windows.Forms.Padding(5);
@@ -138,10 +142,11 @@
             this.settings.Text = "Settings";
             this.settings.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.settings.UseVisualStyleBackColor = true;
-            this.settings.Click += new System.EventHandler(this.dashboardSettings);
+            this.settings.Click += new System.EventHandler(this.DashboardSettings);
             // 
             // calendarTrackerDashboard
             // 
+            this.calendarTrackerDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.calendarTrackerDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.calendarTrackerDashboard.Location = new System.Drawing.Point(24, 360);
             this.calendarTrackerDashboard.Margin = new System.Windows.Forms.Padding(5);
@@ -151,10 +156,11 @@
             this.calendarTrackerDashboard.Text = "Calendar";
             this.calendarTrackerDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.calendarTrackerDashboard.UseVisualStyleBackColor = true;
-            this.calendarTrackerDashboard.Click += new System.EventHandler(this.calendarTrackerDashboard_Click);
+            this.calendarTrackerDashboard.Click += new System.EventHandler(this.CalendarTrackerDashboard_Click);
             // 
             // inventoryDashboard
             // 
+            this.inventoryDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.inventoryDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.inventoryDashboard.Location = new System.Drawing.Point(24, 312);
             this.inventoryDashboard.Margin = new System.Windows.Forms.Padding(5);
@@ -164,10 +170,11 @@
             this.inventoryDashboard.Text = "Inventory";
             this.inventoryDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.inventoryDashboard.UseVisualStyleBackColor = true;
-            this.inventoryDashboard.Click += new System.EventHandler(this.inventoryDashboard_Click);
+            this.inventoryDashboard.Click += new System.EventHandler(this.InventoryDashboard_Click);
             // 
             // emergencyPlanDashboard
             // 
+            this.emergencyPlanDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.emergencyPlanDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.emergencyPlanDashboard.Location = new System.Drawing.Point(24, 264);
             this.emergencyPlanDashboard.Margin = new System.Windows.Forms.Padding(5);
@@ -177,10 +184,11 @@
             this.emergencyPlanDashboard.Text = "Emergency Plans";
             this.emergencyPlanDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.emergencyPlanDashboard.UseVisualStyleBackColor = true;
-            this.emergencyPlanDashboard.Click += new System.EventHandler(this.emergencyPlanDashboard_Click);
+            this.emergencyPlanDashboard.Click += new System.EventHandler(this.EmergencyPlanDashboard_Click);
             // 
             // oPRDashboard
             // 
+            this.oPRDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.oPRDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.oPRDashboard.Location = new System.Drawing.Point(24, 216);
             this.oPRDashboard.Margin = new System.Windows.Forms.Padding(5);
@@ -190,11 +198,11 @@
             this.oPRDashboard.Text = "Out Patient Records";
             this.oPRDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.oPRDashboard.UseVisualStyleBackColor = true;
-            this.oPRDashboard.Click += new System.EventHandler(this.oPRDashboard_Click);
+            this.oPRDashboard.Click += new System.EventHandler(this.OPRDashboard_Click);
             // 
             // eHRDashboard
             // 
-            this.eHRDashboard.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(59)))), ((int)(((byte)(86)))));
+            this.eHRDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.eHRDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.eHRDashboard.Location = new System.Drawing.Point(24, 168);
             this.eHRDashboard.Margin = new System.Windows.Forms.Padding(5);
@@ -204,7 +212,7 @@
             this.eHRDashboard.Text = "Electronic Health Records";
             this.eHRDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.eHRDashboard.UseVisualStyleBackColor = false;
-            this.eHRDashboard.Click += new System.EventHandler(this.eHRDashboard_Click);
+            this.eHRDashboard.Click += new System.EventHandler(this.EHRDashboard_Click);
             // 
             // mainPanel
             // 

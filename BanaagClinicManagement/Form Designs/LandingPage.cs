@@ -17,6 +17,7 @@ namespace BanaagClinicManagement
             InitializeComponent();
             RoundButtons.RoundButton(btnNurse, 30);
             RoundButtons.RoundButton(btnStudent, 30);
+            this.Resize += new EventHandler(Form1_Resize);
         }
 
 
@@ -34,9 +35,24 @@ namespace BanaagClinicManagement
             logInForm.Show();
         }
 
-        private void LandingPage_Load(object sender, EventArgs e)
+        private void Form1_Resize(object sender, EventArgs e)
         {
-
+            if (this.WindowState == FormWindowState.Maximized)
+            {
+                // Maximized form
+                panel6.Width = this.ClientSize.Width;
+                panel6.Height = this.ClientSize.Height;
+            }
+            else if (this.WindowState == FormWindowState.Normal)
+            {
+                // Normal form
+                panel6.Width = 800;
+                panel6.Height = 500;
+            }
+            else if (this.WindowState == FormWindowState.Minimized)
+            {
+                // Minimized form
+            }
         }
     }
 }

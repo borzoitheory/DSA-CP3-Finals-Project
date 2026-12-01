@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BanaagClinicManagement.Main_Classes
+namespace BanaagClinicManagement.Main_Classes.Student_Electronic_Health_Record
 {
-    public class Account
+    public class StudentEHR
     {
     }
 }

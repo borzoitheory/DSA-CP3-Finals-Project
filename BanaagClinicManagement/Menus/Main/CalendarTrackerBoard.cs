@@ -9,18 +9,20 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Threading;
+using BanaagClinicManagement.UI_Classes;
 
 namespace BanaagClinicManagement.Menus
 {
     public partial class CalendarTrackerBoard : UserControl
     {
         Label[,] calendarLabels;
+        Panel [,] calendarWidgets;
         public CalendarTrackerBoard()
         {
             InitializeComponent();
 
             calendarLabels = new Label[,]
-{
+            {
             { sunday1, monday1, tuesday1, wednesday1, thursday1, friday1, saturday1 },
             { sunday2, monday2, tuesday2, wednesday2, thursday2, friday2, saturday2 },
             { sunday3, monday3, tuesday3, wednesday3, thursday3, friday3, saturday3 },
@@ -38,6 +40,24 @@ namespace BanaagClinicManagement.Menus
             RoundButtons.RoundButton(backMonth, 20);
             RoundButtons.RoundButton(forwardMonth, 20);
             RoundButtons.RoundButton(addEventBtn, 20);
+
+            calendarWidgets = new Panel [,]
+            {
+            { date1, date2, date3, date4, date5, date6, date7 },
+            { date8, date9, date10, date11, date12, date13, date14 },
+            { date15, date16, date17, date18, date19, date20, date21 },
+            { date22, date23, date24, date25, date26, date27, date28 },
+            { date29, date30, date31, date32, date33, date34, date35 },
+            { date36, date37, null, null, null, null, null }
+            };
+
+            foreach (Panel panel in calendarWidgets)
+            {
+                if (panel != null)
+                {
+                    RoundCards.RoundCard(panel, 20);
+                }
+            }
 
             SetDate(DateTime.Today);
         }

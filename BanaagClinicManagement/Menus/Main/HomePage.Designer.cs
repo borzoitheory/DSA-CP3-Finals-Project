@@ -107,16 +107,15 @@
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(59)))), ((int)(((byte)(86)))));
+            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
             this.panel1.Controls.Add(this.label1);
             this.panel1.Location = new System.Drawing.Point(3, 3);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(757, 117);
+            this.panel1.Size = new System.Drawing.Size(765, 117);
             this.panel1.TabIndex = 1;
             // 
             // flowLayoutPanel1
             // 
-            this.flowLayoutPanel1.AutoScroll = true;
             this.flowLayoutPanel1.Controls.Add(this.panel1);
             this.flowLayoutPanel1.Controls.Add(this.panel5);
             this.flowLayoutPanel1.Controls.Add(this.panel6);
@@ -127,13 +126,13 @@
             // 
             // panel5
             // 
-            this.panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(237)))));
+            this.panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
             this.panel5.Controls.Add(this.tasksLabelWidget);
             this.panel5.Controls.Add(this.loggedStudentsLabelWidget);
             this.panel5.Controls.Add(this.enrolledStudentsLabelWidget);
             this.panel5.Location = new System.Drawing.Point(3, 126);
             this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(757, 202);
+            this.panel5.Size = new System.Drawing.Size(765, 202);
             this.panel5.TabIndex = 3;
             // 
             // tasksLabelWidget
@@ -141,15 +140,16 @@
             this.tasksLabelWidget.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.tasksLabelWidget.Controls.Add(this.label9);
             this.tasksLabelWidget.Controls.Add(this.panel14);
-            this.tasksLabelWidget.Location = new System.Drawing.Point(488, 24);
+            this.tasksLabelWidget.Location = new System.Drawing.Point(520, 24);
             this.tasksLabelWidget.Name = "tasksLabelWidget";
-            this.tasksLabelWidget.Size = new System.Drawing.Size(216, 144);
+            this.tasksLabelWidget.Size = new System.Drawing.Size(224, 144);
             this.tasksLabelWidget.TabIndex = 5;
             // 
             // label9
             // 
             this.label9.AutoSize = true;
             this.label9.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
             this.label9.Location = new System.Drawing.Point(16, 16);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(56, 22);
@@ -169,7 +169,7 @@
             this.loggedStudentsLabelWidget.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.loggedStudentsLabelWidget.Controls.Add(this.label8);
             this.loggedStudentsLabelWidget.Controls.Add(this.panel9);
-            this.loggedStudentsLabelWidget.Location = new System.Drawing.Point(256, 24);
+            this.loggedStudentsLabelWidget.Location = new System.Drawing.Point(280, 24);
             this.loggedStudentsLabelWidget.Name = "loggedStudentsLabelWidget";
             this.loggedStudentsLabelWidget.Size = new System.Drawing.Size(216, 144);
             this.loggedStudentsLabelWidget.TabIndex = 4;
@@ -178,6 +178,7 @@
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
             this.label8.Location = new System.Drawing.Point(16, 16);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(152, 22);
@@ -199,13 +200,14 @@
             this.enrolledStudentsLabelWidget.Controls.Add(this.panel8);
             this.enrolledStudentsLabelWidget.Location = new System.Drawing.Point(24, 24);
             this.enrolledStudentsLabelWidget.Name = "enrolledStudentsLabelWidget";
-            this.enrolledStudentsLabelWidget.Size = new System.Drawing.Size(216, 144);
+            this.enrolledStudentsLabelWidget.Size = new System.Drawing.Size(224, 144);
             this.enrolledStudentsLabelWidget.TabIndex = 3;
             // 
             // label7
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
             this.label7.Location = new System.Drawing.Point(16, 16);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(159, 22);
@@ -222,12 +224,12 @@
             // 
             // panel6
             // 
-            this.panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(237)))));
+            this.panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
             this.panel6.Controls.Add(this.panel3);
             this.panel6.Controls.Add(this.dataTablePanel);
             this.panel6.Location = new System.Drawing.Point(3, 334);
             this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(757, 821);
+            this.panel6.Size = new System.Drawing.Size(765, 821);
             this.panel6.TabIndex = 5;
             // 
             // panel3
@@ -236,7 +238,7 @@
             this.panel3.Controls.Add(this.panel7);
             this.panel3.Location = new System.Drawing.Point(24, 416);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(680, 392);
+            this.panel3.Size = new System.Drawing.Size(720, 392);
             this.panel3.TabIndex = 5;
             // 
             // panel7
@@ -253,7 +255,7 @@
             this.dataTablePanel.Controls.Add(this.panel13);
             this.dataTablePanel.Location = new System.Drawing.Point(24, 16);
             this.dataTablePanel.Name = "dataTablePanel";
-            this.dataTablePanel.Size = new System.Drawing.Size(680, 392);
+            this.dataTablePanel.Size = new System.Drawing.Size(720, 392);
             this.dataTablePanel.TabIndex = 4;
             // 
             // panel13
@@ -268,7 +270,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Montserrat SemiBold", 24F, System.Drawing.FontStyle.Bold);
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
             this.label2.Location = new System.Drawing.Point(16, 24);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(202, 44);
@@ -279,8 +281,8 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Montserrat SemiBold", 11F, System.Drawing.FontStyle.Bold);
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label3.Location = new System.Drawing.Point(16, 88);
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label3.Location = new System.Drawing.Point(27, 88);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(139, 21);
             this.label3.TabIndex = 2;
@@ -290,9 +292,9 @@
             // 
             this.panelForTaskPreview1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.panelForTaskPreview1.Controls.Add(this.panel11);
-            this.panelForTaskPreview1.Location = new System.Drawing.Point(24, 112);
+            this.panelForTaskPreview1.Location = new System.Drawing.Point(40, 112);
             this.panelForTaskPreview1.Name = "panelForTaskPreview1";
-            this.panelForTaskPreview1.Size = new System.Drawing.Size(336, 72);
+            this.panelForTaskPreview1.Size = new System.Drawing.Size(320, 72);
             this.panelForTaskPreview1.TabIndex = 4;
             // 
             // panel11
@@ -306,7 +308,7 @@
             // panel4
             // 
             this.panel4.AutoScroll = true;
-            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(237)))));
+            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(253)))), ((int)(((byte)(235)))), ((int)(((byte)(158)))));
             this.panel4.Controls.Add(this.panelForStudentLogPreview2);
             this.panel4.Controls.Add(this.panelForActivityPreview2);
             this.panel4.Controls.Add(this.panelForStudentLogPreview1);
@@ -333,9 +335,9 @@
             // 
             this.panelForStudentLogPreview2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.panelForStudentLogPreview2.Controls.Add(this.panel16);
-            this.panelForStudentLogPreview2.Location = new System.Drawing.Point(21, 836);
+            this.panelForStudentLogPreview2.Location = new System.Drawing.Point(40, 836);
             this.panelForStudentLogPreview2.Name = "panelForStudentLogPreview2";
-            this.panelForStudentLogPreview2.Size = new System.Drawing.Size(336, 72);
+            this.panelForStudentLogPreview2.Size = new System.Drawing.Size(317, 72);
             this.panelForStudentLogPreview2.TabIndex = 7;
             // 
             // panel16
@@ -350,9 +352,9 @@
             // 
             this.panelForActivityPreview2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.panelForActivityPreview2.Controls.Add(this.panel26);
-            this.panelForActivityPreview2.Location = new System.Drawing.Point(21, 620);
+            this.panelForActivityPreview2.Location = new System.Drawing.Point(40, 620);
             this.panelForActivityPreview2.Name = "panelForActivityPreview2";
-            this.panelForActivityPreview2.Size = new System.Drawing.Size(336, 72);
+            this.panelForActivityPreview2.Size = new System.Drawing.Size(317, 72);
             this.panelForActivityPreview2.TabIndex = 5;
             // 
             // panel26
@@ -367,9 +369,9 @@
             // 
             this.panelForStudentLogPreview1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.panelForStudentLogPreview1.Controls.Add(this.panel22);
-            this.panelForStudentLogPreview1.Location = new System.Drawing.Point(21, 756);
+            this.panelForStudentLogPreview1.Location = new System.Drawing.Point(40, 756);
             this.panelForStudentLogPreview1.Name = "panelForStudentLogPreview1";
-            this.panelForStudentLogPreview1.Size = new System.Drawing.Size(336, 72);
+            this.panelForStudentLogPreview1.Size = new System.Drawing.Size(317, 72);
             this.panelForStudentLogPreview1.TabIndex = 8;
             // 
             // panel22
@@ -383,11 +385,11 @@
             // label12
             // 
             this.label12.AutoSize = true;
-            this.label12.Font = new System.Drawing.Font("Montserrat SemiBold", 11F, System.Drawing.FontStyle.Bold);
+            this.label12.Font = new System.Drawing.Font("Montserrat", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(122)))), ((int)(((byte)(125)))));
-            this.label12.Location = new System.Drawing.Point(293, 732);
+            this.label12.Location = new System.Drawing.Point(280, 732);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(71, 21);
+            this.label12.Size = new System.Drawing.Size(74, 21);
             this.label12.TabIndex = 9;
             this.label12.Text = "View All";
             this.label12.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -396,9 +398,9 @@
             // 
             this.panelForEventPreview2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.panelForEventPreview2.Controls.Add(this.panel20);
-            this.panelForEventPreview2.Location = new System.Drawing.Point(21, 404);
+            this.panelForEventPreview2.Location = new System.Drawing.Point(40, 404);
             this.panelForEventPreview2.Name = "panelForEventPreview2";
-            this.panelForEventPreview2.Size = new System.Drawing.Size(336, 72);
+            this.panelForEventPreview2.Size = new System.Drawing.Size(317, 72);
             this.panelForEventPreview2.TabIndex = 5;
             // 
             // panel20
@@ -413,8 +415,8 @@
             // 
             this.label13.AutoSize = true;
             this.label13.Font = new System.Drawing.Font("Montserrat SemiBold", 11F, System.Drawing.FontStyle.Bold);
-            this.label13.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label13.Location = new System.Drawing.Point(13, 728);
+            this.label13.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label13.Location = new System.Drawing.Point(24, 728);
             this.label13.Name = "label13";
             this.label13.Size = new System.Drawing.Size(169, 21);
             this.label13.TabIndex = 6;
@@ -424,9 +426,9 @@
             // 
             this.panelForActivityPreview1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.panelForActivityPreview1.Controls.Add(this.panel24);
-            this.panelForActivityPreview1.Location = new System.Drawing.Point(21, 540);
+            this.panelForActivityPreview1.Location = new System.Drawing.Point(40, 540);
             this.panelForActivityPreview1.Name = "panelForActivityPreview1";
-            this.panelForActivityPreview1.Size = new System.Drawing.Size(336, 72);
+            this.panelForActivityPreview1.Size = new System.Drawing.Size(317, 72);
             this.panelForActivityPreview1.TabIndex = 5;
             // 
             // panel24
@@ -441,9 +443,9 @@
             // 
             this.panelForEventPreview1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.panelForEventPreview1.Controls.Add(this.panel18);
-            this.panelForEventPreview1.Location = new System.Drawing.Point(21, 324);
+            this.panelForEventPreview1.Location = new System.Drawing.Point(40, 324);
             this.panelForEventPreview1.Name = "panelForEventPreview1";
-            this.panelForEventPreview1.Size = new System.Drawing.Size(336, 72);
+            this.panelForEventPreview1.Size = new System.Drawing.Size(317, 72);
             this.panelForEventPreview1.TabIndex = 5;
             // 
             // panel18
@@ -458,9 +460,9 @@
             // 
             this.panelForTaskPreview2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.panelForTaskPreview2.Controls.Add(this.panel12);
-            this.panelForTaskPreview2.Location = new System.Drawing.Point(24, 192);
+            this.panelForTaskPreview2.Location = new System.Drawing.Point(40, 192);
             this.panelForTaskPreview2.Name = "panelForTaskPreview2";
-            this.panelForTaskPreview2.Size = new System.Drawing.Size(336, 72);
+            this.panelForTaskPreview2.Size = new System.Drawing.Size(320, 72);
             this.panelForTaskPreview2.TabIndex = 5;
             // 
             // panel12
@@ -474,11 +476,11 @@
             // label11
             // 
             this.label11.AutoSize = true;
-            this.label11.Font = new System.Drawing.Font("Montserrat SemiBold", 11F, System.Drawing.FontStyle.Bold);
+            this.label11.Font = new System.Drawing.Font("Montserrat", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(122)))), ((int)(((byte)(125)))));
-            this.label11.Location = new System.Drawing.Point(293, 516);
+            this.label11.Location = new System.Drawing.Point(280, 516);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(71, 21);
+            this.label11.Size = new System.Drawing.Size(74, 21);
             this.label11.TabIndex = 5;
             this.label11.Text = "View All";
             this.label11.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -486,11 +488,11 @@
             // label10
             // 
             this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Montserrat SemiBold", 11F, System.Drawing.FontStyle.Bold);
+            this.label10.Font = new System.Drawing.Font("Montserrat", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(122)))), ((int)(((byte)(125)))));
-            this.label10.Location = new System.Drawing.Point(293, 300);
+            this.label10.Location = new System.Drawing.Point(280, 300);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(71, 21);
+            this.label10.Size = new System.Drawing.Size(74, 21);
             this.label10.TabIndex = 5;
             this.label10.Text = "View All";
             this.label10.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -498,11 +500,11 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Montserrat SemiBold", 11F, System.Drawing.FontStyle.Bold);
+            this.label5.Font = new System.Drawing.Font("Montserrat", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(122)))), ((int)(((byte)(125)))));
-            this.label5.Location = new System.Drawing.Point(288, 88);
+            this.label5.Location = new System.Drawing.Point(275, 88);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(71, 21);
+            this.label5.Size = new System.Drawing.Size(74, 21);
             this.label5.TabIndex = 5;
             this.label5.Text = "View All";
             this.label5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -511,8 +513,8 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Montserrat SemiBold", 11F, System.Drawing.FontStyle.Bold);
-            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label6.Location = new System.Drawing.Point(13, 512);
+            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label6.Location = new System.Drawing.Point(24, 512);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(138, 21);
             this.label6.TabIndex = 2;
@@ -522,8 +524,8 @@
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Montserrat SemiBold", 11F, System.Drawing.FontStyle.Bold);
-            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.label4.Location = new System.Drawing.Point(13, 296);
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label4.Location = new System.Drawing.Point(24, 296);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(147, 21);
             this.label4.TabIndex = 2;
@@ -531,11 +533,10 @@
             // 
             // flowLayoutPanel2
             // 
-            this.flowLayoutPanel2.AutoScroll = true;
             this.flowLayoutPanel2.Controls.Add(this.panel4);
             this.flowLayoutPanel2.Location = new System.Drawing.Point(784, 16);
             this.flowLayoutPanel2.Name = "flowLayoutPanel2";
-            this.flowLayoutPanel2.Size = new System.Drawing.Size(400, 752);
+            this.flowLayoutPanel2.Size = new System.Drawing.Size(384, 752);
             this.flowLayoutPanel2.TabIndex = 5;
             // 
             // HomePage

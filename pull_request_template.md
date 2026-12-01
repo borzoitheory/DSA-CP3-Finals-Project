@@ -1,15 +1,14 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-Edited the User Controls in Calendar Tracker only. Drafting the design.
-Edited the Font Styles in EHR form.
-
+Fixed the .gitignore file to ignore .mdf files and other unnecessary files for the Banaag Clinic Management System project.
+This ensures that sensitive and unnecessary files are not tracked in the repository.
 
 ## Primary Intent
-- [x] **feat** (New feature)
-- [ ] **fix** (Bug fix)
+- [ ] **feat** (New feature)
+- [x] **fix** (Bug fix)
 - [ ] **docs** (Documentation)
-- [x] **style** (Formatting)
+- [ ] **style** (Formatting)
 - [ ] **refactor** (Code improvement)
 - [ ] **test** (Tests)
 - [ ] **chore** (Maintenance)
@@ -17,8 +16,8 @@ Edited the Font Styles in EHR form.
 ## Mixed Changes (If applicable)
 - [ ] Includes minor fixes
 - [ ] Includes documentation updates
-- [x] Includes styling cleanup
-- [x] Includes code improvement
+- [ ] Includes styling cleanup
+- [ ] Includes code improvement
 
 *Details:* 
 

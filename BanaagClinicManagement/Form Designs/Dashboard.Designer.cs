@@ -101,7 +101,7 @@
             this.adminName.Text = "Home Page";
             this.adminName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.adminName.UseVisualStyleBackColor = true;
-            this.adminName.Click += new System.EventHandler(this.AdminName_Click);
+            this.adminName.Click += new System.EventHandler(this.HomePage_Click);
             // 
             // helpAndSupport
             // 

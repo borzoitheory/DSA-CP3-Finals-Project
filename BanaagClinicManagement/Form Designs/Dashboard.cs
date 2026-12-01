@@ -30,9 +30,18 @@ namespace BanaagClinicManagement.Form_Designs
         }
         private void LoadPage(UserControl page)
         {
+            mainPanel.SuspendLayout();
             mainPanel.Controls.Clear();
+            mainPanel.AutoScroll = true;
+
             page.Dock = DockStyle.Fill;
+            page.AutoSize = true;
+            page.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            page.Location = new Point(0, 0);
+
             mainPanel.Controls.Add(page);
+            page.BringToFront();
+            mainPanel.ResumeLayout(true);
         }
 
         public void ResetButtonColors()
@@ -47,23 +56,12 @@ namespace BanaagClinicManagement.Form_Designs
             helpAndSupport.BackColor = Color.FromArgb(24, 59, 86);
         }
 
-        private void AdminName_Click(object sender, EventArgs e)
+        private void HomePage_Click(object sender, EventArgs e)
         {
             HomePage adminBoard = new HomePage();
             LoadPage(adminBoard);
             ResetButtonColors();
             adminName.BackColor = Color.FromArgb(57, 127, 168);
-
-            if (mainPanel.Controls.Count > 0)
-            {
-                foreach (Control control in mainPanel.Controls)
-                {
-                    if (control is UserControl userControl && userControl != adminBoard)
-                    {
-                        userControl.Dispose();
-                    }
-                }
-            }
         }
 
         private void eHRDashboard_Click(object sender, EventArgs e)

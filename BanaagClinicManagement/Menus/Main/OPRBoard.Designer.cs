@@ -45,9 +45,10 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScroll = true;
             this.Controls.Add(this.label1);
             this.Name = "OPRBoard";
-            this.Size = new System.Drawing.Size(1075, 683);
+            this.Size = new System.Drawing.Size(1195, 779);
             this.ResumeLayout(false);
             this.PerformLayout();
 

@@ -16,11 +16,35 @@ namespace BanaagClinicManagement.Menus
         public HomePage()
         {
             InitializeComponent();
-            RoundCards.RoundCard(widget1, 30);
-            RoundCards.RoundCard(widget2, 30);
-            RoundCards.RoundCard(widget3, 30);
-            RoundCards.RoundCard(DataTable, 30);
-            RoundCards.RoundCard(panel2, 30);
+
+            flowLayoutPanel1.AutoScroll = false;
+            flowLayoutPanel2.AutoScroll = false;
+
+            flowLayoutPanel1.AutoSize = true;
+            flowLayoutPanel2.AutoSize = true;
+
+            flowLayoutPanel1.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            flowLayoutPanel2.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+
+            flowLayoutPanel1.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel2.FlowDirection = FlowDirection.TopDown;
+
+            flowLayoutPanel1.WrapContents = true;
+            flowLayoutPanel2.WrapContents = true;
+
+            RoundCards.RoundCard(enrolledStudentsLabelWidget, 30);
+            RoundCards.RoundCard(loggedStudentsLabelWidget, 30);
+            RoundCards.RoundCard(tasksLabelWidget, 30);
+            RoundCards.RoundCard(dataTablePanel, 30);
+            RoundCards.RoundCard(panelForTaskPreview1, 30);
+            RoundCards.RoundCard(panelForTaskPreview2, 30);
+            RoundCards.RoundCard(panelForEventPreview1, 30);
+            RoundCards.RoundCard(panelForEventPreview2, 30);
+            RoundCards.RoundCard(panelForActivityPreview1, 30);
+            RoundCards.RoundCard(panelForActivityPreview2, 30);
+            RoundCards.RoundCard(panelForStudentLogPreview1, 30);
+            RoundCards.RoundCard(panelForStudentLogPreview2, 30);
+
         }
     }
 }

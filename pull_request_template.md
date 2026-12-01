@@ -1,8 +1,8 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-Edited the User Controls in Home Page only. Drafting the design.
-Edited the Style in EHR form.
+Edited the User Controls in Calendar Tracker only. Drafting the design.
+Edited the Font Styles in EHR form.
 
 
 ## Primary Intent
@@ -10,7 +10,7 @@ Edited the Style in EHR form.
 - [ ] **fix** (Bug fix)
 - [ ] **docs** (Documentation)
 - [x] **style** (Formatting)
-- [x] **refactor** (Code improvement)
+- [ ] **refactor** (Code improvement)
 - [ ] **test** (Tests)
 - [ ] **chore** (Maintenance)
 

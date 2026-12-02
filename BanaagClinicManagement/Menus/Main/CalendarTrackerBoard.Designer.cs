@@ -37,6 +37,15 @@
             this.backMonth = new System.Windows.Forms.Button();
             this.addEventBtn = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.panel4 = new System.Windows.Forms.Panel();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
             this.tuesday6 = new System.Windows.Forms.Label();
             this.wednesday6 = new System.Windows.Forms.Label();
             this.thursday6 = new System.Windows.Forms.Label();
@@ -46,17 +55,10 @@
             this.saturday3 = new System.Windows.Forms.Label();
             this.date34 = new System.Windows.Forms.Panel();
             this.friday5 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
             this.date35 = new System.Windows.Forms.Panel();
             this.saturday5 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
             this.date33 = new System.Windows.Forms.Panel();
             this.thursday5 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
             this.date28 = new System.Windows.Forms.Panel();
             this.saturday4 = new System.Windows.Forms.Label();
             this.date14 = new System.Windows.Forms.Panel();
@@ -123,11 +125,10 @@
             this.sunday2 = new System.Windows.Forms.Label();
             this.date1 = new System.Windows.Forms.Panel();
             this.sunday1 = new System.Windows.Forms.Label();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.label9 = new System.Windows.Forms.Label();
             this.flowLayoutPanel1.SuspendLayout();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
+            this.panel4.SuspendLayout();
             this.date21.SuspendLayout();
             this.date34.SuspendLayout();
             this.date35.SuspendLayout();
@@ -165,7 +166,6 @@
             this.date15.SuspendLayout();
             this.date8.SuspendLayout();
             this.date1.SuspendLayout();
-            this.panel4.SuspendLayout();
             this.SuspendLayout();
             // 
             // label1
@@ -181,12 +181,11 @@
             // 
             // flowLayoutPanel1
             // 
-            this.flowLayoutPanel1.AutoScroll = true;
             this.flowLayoutPanel1.Controls.Add(this.panel1);
             this.flowLayoutPanel1.Controls.Add(this.panel2);
             this.flowLayoutPanel1.Location = new System.Drawing.Point(16, 16);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(1160, 752);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(1176, 752);
             this.flowLayoutPanel1.TabIndex = 2;
             // 
             // panel1
@@ -200,7 +199,7 @@
             this.panel1.Controls.Add(this.label1);
             this.panel1.Location = new System.Drawing.Point(3, 3);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1149, 117);
+            this.panel1.Size = new System.Drawing.Size(1173, 117);
             this.panel1.TabIndex = 2;
             // 
             // lblMonthYear
@@ -208,7 +207,7 @@
             this.lblMonthYear.AutoSize = true;
             this.lblMonthYear.Font = new System.Drawing.Font("Montserrat SemiBold", 24F, System.Drawing.FontStyle.Bold);
             this.lblMonthYear.ForeColor = System.Drawing.Color.White;
-            this.lblMonthYear.Location = new System.Drawing.Point(408, 32);
+            this.lblMonthYear.Location = new System.Drawing.Point(440, 32);
             this.lblMonthYear.Name = "lblMonthYear";
             this.lblMonthYear.Size = new System.Drawing.Size(209, 44);
             this.lblMonthYear.TabIndex = 7;
@@ -320,14 +319,110 @@
             this.panel2.Controls.Add(this.date1);
             this.panel2.Location = new System.Drawing.Point(3, 126);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1149, 618);
+            this.panel2.Size = new System.Drawing.Size(1173, 766);
             this.panel2.TabIndex = 3;
+            // 
+            // panel4
+            // 
+            this.panel4.BackColor = System.Drawing.Color.White;
+            this.panel4.Controls.Add(this.label9);
+            this.panel4.Location = new System.Drawing.Point(816, 24);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(328, 712);
+            this.panel4.TabIndex = 32;
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Montserrat SemiBold", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.Location = new System.Drawing.Point(16, 16);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(86, 29);
+            this.label9.TabIndex = 0;
+            this.label9.Text = "Events";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
+            this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label5.Location = new System.Drawing.Point(376, 48);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(96, 20);
+            this.label5.TabIndex = 2;
+            this.label5.Text = "Wednesday";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label4.Location = new System.Drawing.Point(272, 48);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(70, 20);
+            this.label4.TabIndex = 2;
+            this.label4.Text = "Tuesday";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label2.Location = new System.Drawing.Point(48, 48);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(65, 20);
+            this.label2.TabIndex = 2;
+            this.label2.Text = "Sunday";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label3.Location = new System.Drawing.Point(152, 48);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(68, 20);
+            this.label3.TabIndex = 2;
+            this.label3.Text = "Monday";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
+            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label6.Location = new System.Drawing.Point(496, 48);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(77, 20);
+            this.label6.TabIndex = 2;
+            this.label6.Text = "Thursday";
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
+            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label8.Location = new System.Drawing.Point(720, 48);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(76, 20);
+            this.label8.TabIndex = 2;
+            this.label8.Text = "Saturday";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
+            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
+            this.label7.Location = new System.Drawing.Point(616, 48);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(55, 20);
+            this.label7.TabIndex = 2;
+            this.label7.Text = "Friday";
             // 
             // tuesday6
             // 
             this.tuesday6.AutoSize = true;
             this.tuesday6.Font = new System.Drawing.Font("Montserrat", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tuesday6.Location = new System.Drawing.Point(296, 520);
+            this.tuesday6.Location = new System.Drawing.Point(296, 536);
             this.tuesday6.Name = "tuesday6";
             this.tuesday6.Size = new System.Drawing.Size(0, 37);
             this.tuesday6.TabIndex = 24;
@@ -336,7 +431,7 @@
             // 
             this.wednesday6.AutoSize = true;
             this.wednesday6.Font = new System.Drawing.Font("Montserrat", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.wednesday6.Location = new System.Drawing.Point(408, 520);
+            this.wednesday6.Location = new System.Drawing.Point(408, 536);
             this.wednesday6.Name = "wednesday6";
             this.wednesday6.Size = new System.Drawing.Size(0, 37);
             this.wednesday6.TabIndex = 24;
@@ -345,7 +440,7 @@
             // 
             this.thursday6.AutoSize = true;
             this.thursday6.Font = new System.Drawing.Font("Montserrat", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.thursday6.Location = new System.Drawing.Point(520, 520);
+            this.thursday6.Location = new System.Drawing.Point(520, 536);
             this.thursday6.Name = "thursday6";
             this.thursday6.Size = new System.Drawing.Size(0, 37);
             this.thursday6.TabIndex = 24;
@@ -354,7 +449,7 @@
             // 
             this.friday6.AutoSize = true;
             this.friday6.Font = new System.Drawing.Font("Montserrat", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.friday6.Location = new System.Drawing.Point(632, 520);
+            this.friday6.Location = new System.Drawing.Point(632, 536);
             this.friday6.Name = "friday6";
             this.friday6.Size = new System.Drawing.Size(0, 37);
             this.friday6.TabIndex = 24;
@@ -363,7 +458,7 @@
             // 
             this.saturday6.AutoSize = true;
             this.saturday6.Font = new System.Drawing.Font("Montserrat", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.saturday6.Location = new System.Drawing.Point(744, 528);
+            this.saturday6.Location = new System.Drawing.Point(744, 544);
             this.saturday6.Name = "saturday6";
             this.saturday6.Size = new System.Drawing.Size(0, 37);
             this.saturday6.TabIndex = 24;
@@ -372,7 +467,7 @@
             // 
             this.date21.BackColor = System.Drawing.Color.White;
             this.date21.Controls.Add(this.saturday3);
-            this.date21.Location = new System.Drawing.Point(712, 240);
+            this.date21.Location = new System.Drawing.Point(712, 256);
             this.date21.Name = "date21";
             this.date21.Size = new System.Drawing.Size(88, 64);
             this.date21.TabIndex = 0;
@@ -391,7 +486,7 @@
             // 
             this.date34.BackColor = System.Drawing.Color.White;
             this.date34.Controls.Add(this.friday5);
-            this.date34.Location = new System.Drawing.Point(600, 416);
+            this.date34.Location = new System.Drawing.Point(600, 432);
             this.date34.Name = "date34";
             this.date34.Size = new System.Drawing.Size(88, 64);
             this.date34.TabIndex = 26;
@@ -406,44 +501,11 @@
             this.friday5.TabIndex = 24;
             this.friday5.Text = "0";
             // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label8.Location = new System.Drawing.Point(720, 32);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(76, 20);
-            this.label8.TabIndex = 2;
-            this.label8.Text = "Saturday";
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label7.Location = new System.Drawing.Point(616, 32);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(55, 20);
-            this.label7.TabIndex = 2;
-            this.label7.Text = "Friday";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label5.Location = new System.Drawing.Point(376, 32);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(96, 20);
-            this.label5.TabIndex = 2;
-            this.label5.Text = "Wednesday";
-            // 
             // date35
             // 
             this.date35.BackColor = System.Drawing.Color.White;
             this.date35.Controls.Add(this.saturday5);
-            this.date35.Location = new System.Drawing.Point(712, 416);
+            this.date35.Location = new System.Drawing.Point(712, 432);
             this.date35.Name = "date35";
             this.date35.Size = new System.Drawing.Size(88, 64);
             this.date35.TabIndex = 29;
@@ -458,22 +520,11 @@
             this.saturday5.TabIndex = 24;
             this.saturday5.Text = "0";
             // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label3.Location = new System.Drawing.Point(152, 32);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(68, 20);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "Monday";
-            // 
             // date33
             // 
             this.date33.BackColor = System.Drawing.Color.White;
             this.date33.Controls.Add(this.thursday5);
-            this.date33.Location = new System.Drawing.Point(488, 416);
+            this.date33.Location = new System.Drawing.Point(488, 432);
             this.date33.Name = "date33";
             this.date33.Size = new System.Drawing.Size(88, 64);
             this.date33.TabIndex = 31;
@@ -488,44 +539,11 @@
             this.thursday5.TabIndex = 24;
             this.thursday5.Text = "0";
             // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label6.Location = new System.Drawing.Point(496, 32);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(77, 20);
-            this.label6.TabIndex = 2;
-            this.label6.Text = "Thursday";
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label4.Location = new System.Drawing.Point(272, 32);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(70, 20);
-            this.label4.TabIndex = 2;
-            this.label4.Text = "Tuesday";
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label2.Location = new System.Drawing.Point(48, 32);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(65, 20);
-            this.label2.TabIndex = 2;
-            this.label2.Text = "Sunday";
-            // 
             // date28
             // 
             this.date28.BackColor = System.Drawing.Color.White;
             this.date28.Controls.Add(this.saturday4);
-            this.date28.Location = new System.Drawing.Point(712, 328);
+            this.date28.Location = new System.Drawing.Point(712, 344);
             this.date28.Name = "date28";
             this.date28.Size = new System.Drawing.Size(88, 64);
             this.date28.TabIndex = 0;
@@ -544,7 +562,7 @@
             // 
             this.date14.BackColor = System.Drawing.Color.White;
             this.date14.Controls.Add(this.saturday2);
-            this.date14.Location = new System.Drawing.Point(712, 152);
+            this.date14.Location = new System.Drawing.Point(712, 168);
             this.date14.Name = "date14";
             this.date14.Size = new System.Drawing.Size(88, 64);
             this.date14.TabIndex = 0;
@@ -563,7 +581,7 @@
             // 
             this.date7.BackColor = System.Drawing.Color.White;
             this.date7.Controls.Add(this.saturday1);
-            this.date7.Location = new System.Drawing.Point(712, 64);
+            this.date7.Location = new System.Drawing.Point(712, 80);
             this.date7.Name = "date7";
             this.date7.Size = new System.Drawing.Size(88, 64);
             this.date7.TabIndex = 0;
@@ -582,7 +600,7 @@
             // 
             this.date27.BackColor = System.Drawing.Color.White;
             this.date27.Controls.Add(this.friday4);
-            this.date27.Location = new System.Drawing.Point(600, 328);
+            this.date27.Location = new System.Drawing.Point(600, 344);
             this.date27.Name = "date27";
             this.date27.Size = new System.Drawing.Size(88, 64);
             this.date27.TabIndex = 0;
@@ -601,7 +619,7 @@
             // 
             this.date20.BackColor = System.Drawing.Color.White;
             this.date20.Controls.Add(this.friday3);
-            this.date20.Location = new System.Drawing.Point(600, 240);
+            this.date20.Location = new System.Drawing.Point(600, 256);
             this.date20.Name = "date20";
             this.date20.Size = new System.Drawing.Size(88, 64);
             this.date20.TabIndex = 0;
@@ -620,7 +638,7 @@
             // 
             this.date13.BackColor = System.Drawing.Color.White;
             this.date13.Controls.Add(this.friday2);
-            this.date13.Location = new System.Drawing.Point(600, 152);
+            this.date13.Location = new System.Drawing.Point(600, 168);
             this.date13.Name = "date13";
             this.date13.Size = new System.Drawing.Size(88, 64);
             this.date13.TabIndex = 0;
@@ -639,7 +657,7 @@
             // 
             this.date6.BackColor = System.Drawing.Color.White;
             this.date6.Controls.Add(this.friday1);
-            this.date6.Location = new System.Drawing.Point(600, 64);
+            this.date6.Location = new System.Drawing.Point(600, 80);
             this.date6.Name = "date6";
             this.date6.Size = new System.Drawing.Size(88, 64);
             this.date6.TabIndex = 0;
@@ -658,7 +676,7 @@
             // 
             this.date25.BackColor = System.Drawing.Color.White;
             this.date25.Controls.Add(this.wednesday4);
-            this.date25.Location = new System.Drawing.Point(376, 328);
+            this.date25.Location = new System.Drawing.Point(376, 344);
             this.date25.Name = "date25";
             this.date25.Size = new System.Drawing.Size(88, 64);
             this.date25.TabIndex = 0;
@@ -677,7 +695,7 @@
             // 
             this.date18.BackColor = System.Drawing.Color.White;
             this.date18.Controls.Add(this.wednesday3);
-            this.date18.Location = new System.Drawing.Point(376, 240);
+            this.date18.Location = new System.Drawing.Point(376, 256);
             this.date18.Name = "date18";
             this.date18.Size = new System.Drawing.Size(88, 64);
             this.date18.TabIndex = 0;
@@ -696,7 +714,7 @@
             // 
             this.date11.BackColor = System.Drawing.Color.White;
             this.date11.Controls.Add(this.wednesday2);
-            this.date11.Location = new System.Drawing.Point(376, 152);
+            this.date11.Location = new System.Drawing.Point(376, 168);
             this.date11.Name = "date11";
             this.date11.Size = new System.Drawing.Size(88, 64);
             this.date11.TabIndex = 0;
@@ -715,7 +733,7 @@
             // 
             this.date4.BackColor = System.Drawing.Color.White;
             this.date4.Controls.Add(this.wednesday1);
-            this.date4.Location = new System.Drawing.Point(376, 64);
+            this.date4.Location = new System.Drawing.Point(376, 80);
             this.date4.Name = "date4";
             this.date4.Size = new System.Drawing.Size(88, 64);
             this.date4.TabIndex = 0;
@@ -734,7 +752,7 @@
             // 
             this.date37.BackColor = System.Drawing.Color.White;
             this.date37.Controls.Add(this.monday6);
-            this.date37.Location = new System.Drawing.Point(144, 504);
+            this.date37.Location = new System.Drawing.Point(144, 520);
             this.date37.Name = "date37";
             this.date37.Size = new System.Drawing.Size(88, 64);
             this.date37.TabIndex = 0;
@@ -753,7 +771,7 @@
             // 
             this.date30.BackColor = System.Drawing.Color.White;
             this.date30.Controls.Add(this.monday5);
-            this.date30.Location = new System.Drawing.Point(144, 416);
+            this.date30.Location = new System.Drawing.Point(144, 432);
             this.date30.Name = "date30";
             this.date30.Size = new System.Drawing.Size(88, 64);
             this.date30.TabIndex = 0;
@@ -772,7 +790,7 @@
             // 
             this.date23.BackColor = System.Drawing.Color.White;
             this.date23.Controls.Add(this.monday4);
-            this.date23.Location = new System.Drawing.Point(144, 328);
+            this.date23.Location = new System.Drawing.Point(144, 344);
             this.date23.Name = "date23";
             this.date23.Size = new System.Drawing.Size(88, 64);
             this.date23.TabIndex = 0;
@@ -791,7 +809,7 @@
             // 
             this.date16.BackColor = System.Drawing.Color.White;
             this.date16.Controls.Add(this.monday3);
-            this.date16.Location = new System.Drawing.Point(144, 240);
+            this.date16.Location = new System.Drawing.Point(144, 256);
             this.date16.Name = "date16";
             this.date16.Size = new System.Drawing.Size(88, 64);
             this.date16.TabIndex = 0;
@@ -810,7 +828,7 @@
             // 
             this.date9.BackColor = System.Drawing.Color.White;
             this.date9.Controls.Add(this.monday2);
-            this.date9.Location = new System.Drawing.Point(144, 152);
+            this.date9.Location = new System.Drawing.Point(144, 168);
             this.date9.Name = "date9";
             this.date9.Size = new System.Drawing.Size(88, 64);
             this.date9.TabIndex = 0;
@@ -829,7 +847,7 @@
             // 
             this.date2.BackColor = System.Drawing.Color.White;
             this.date2.Controls.Add(this.monday1);
-            this.date2.Location = new System.Drawing.Point(144, 64);
+            this.date2.Location = new System.Drawing.Point(144, 80);
             this.date2.Name = "date2";
             this.date2.Size = new System.Drawing.Size(88, 64);
             this.date2.TabIndex = 0;
@@ -848,7 +866,7 @@
             // 
             this.date26.BackColor = System.Drawing.Color.White;
             this.date26.Controls.Add(this.thursday4);
-            this.date26.Location = new System.Drawing.Point(488, 328);
+            this.date26.Location = new System.Drawing.Point(488, 344);
             this.date26.Name = "date26";
             this.date26.Size = new System.Drawing.Size(88, 64);
             this.date26.TabIndex = 0;
@@ -867,7 +885,7 @@
             // 
             this.date19.BackColor = System.Drawing.Color.White;
             this.date19.Controls.Add(this.thursday3);
-            this.date19.Location = new System.Drawing.Point(488, 240);
+            this.date19.Location = new System.Drawing.Point(488, 256);
             this.date19.Name = "date19";
             this.date19.Size = new System.Drawing.Size(88, 64);
             this.date19.TabIndex = 0;
@@ -886,7 +904,7 @@
             // 
             this.date12.BackColor = System.Drawing.Color.White;
             this.date12.Controls.Add(this.thursday2);
-            this.date12.Location = new System.Drawing.Point(488, 152);
+            this.date12.Location = new System.Drawing.Point(488, 168);
             this.date12.Name = "date12";
             this.date12.Size = new System.Drawing.Size(88, 64);
             this.date12.TabIndex = 0;
@@ -905,7 +923,7 @@
             // 
             this.date5.BackColor = System.Drawing.Color.White;
             this.date5.Controls.Add(this.thursday1);
-            this.date5.Location = new System.Drawing.Point(488, 64);
+            this.date5.Location = new System.Drawing.Point(488, 80);
             this.date5.Name = "date5";
             this.date5.Size = new System.Drawing.Size(88, 64);
             this.date5.TabIndex = 0;
@@ -924,7 +942,7 @@
             // 
             this.date31.BackColor = System.Drawing.Color.White;
             this.date31.Controls.Add(this.tuesday5);
-            this.date31.Location = new System.Drawing.Point(264, 416);
+            this.date31.Location = new System.Drawing.Point(264, 432);
             this.date31.Name = "date31";
             this.date31.Size = new System.Drawing.Size(88, 64);
             this.date31.TabIndex = 0;
@@ -943,7 +961,7 @@
             // 
             this.date24.BackColor = System.Drawing.Color.White;
             this.date24.Controls.Add(this.tuesday4);
-            this.date24.Location = new System.Drawing.Point(264, 328);
+            this.date24.Location = new System.Drawing.Point(264, 344);
             this.date24.Name = "date24";
             this.date24.Size = new System.Drawing.Size(88, 64);
             this.date24.TabIndex = 0;
@@ -962,7 +980,7 @@
             // 
             this.date17.BackColor = System.Drawing.Color.White;
             this.date17.Controls.Add(this.tuesday3);
-            this.date17.Location = new System.Drawing.Point(264, 240);
+            this.date17.Location = new System.Drawing.Point(264, 256);
             this.date17.Name = "date17";
             this.date17.Size = new System.Drawing.Size(88, 64);
             this.date17.TabIndex = 0;
@@ -981,7 +999,7 @@
             // 
             this.date10.BackColor = System.Drawing.Color.White;
             this.date10.Controls.Add(this.tuesday2);
-            this.date10.Location = new System.Drawing.Point(264, 152);
+            this.date10.Location = new System.Drawing.Point(264, 168);
             this.date10.Name = "date10";
             this.date10.Size = new System.Drawing.Size(88, 64);
             this.date10.TabIndex = 0;
@@ -1000,7 +1018,7 @@
             // 
             this.date3.BackColor = System.Drawing.Color.White;
             this.date3.Controls.Add(this.tuesday1);
-            this.date3.Location = new System.Drawing.Point(264, 64);
+            this.date3.Location = new System.Drawing.Point(264, 80);
             this.date3.Name = "date3";
             this.date3.Size = new System.Drawing.Size(88, 64);
             this.date3.TabIndex = 0;
@@ -1019,7 +1037,7 @@
             // 
             this.date32.BackColor = System.Drawing.Color.White;
             this.date32.Controls.Add(this.wednesday5);
-            this.date32.Location = new System.Drawing.Point(376, 416);
+            this.date32.Location = new System.Drawing.Point(376, 432);
             this.date32.Name = "date32";
             this.date32.Size = new System.Drawing.Size(88, 64);
             this.date32.TabIndex = 0;
@@ -1038,7 +1056,7 @@
             // 
             this.date36.BackColor = System.Drawing.Color.White;
             this.date36.Controls.Add(this.sunday6);
-            this.date36.Location = new System.Drawing.Point(32, 504);
+            this.date36.Location = new System.Drawing.Point(32, 520);
             this.date36.Name = "date36";
             this.date36.Size = new System.Drawing.Size(88, 64);
             this.date36.TabIndex = 0;
@@ -1057,7 +1075,7 @@
             // 
             this.date29.BackColor = System.Drawing.Color.White;
             this.date29.Controls.Add(this.sunday5);
-            this.date29.Location = new System.Drawing.Point(32, 416);
+            this.date29.Location = new System.Drawing.Point(32, 432);
             this.date29.Name = "date29";
             this.date29.Size = new System.Drawing.Size(88, 64);
             this.date29.TabIndex = 0;
@@ -1076,7 +1094,7 @@
             // 
             this.date22.BackColor = System.Drawing.Color.White;
             this.date22.Controls.Add(this.sunday4);
-            this.date22.Location = new System.Drawing.Point(32, 328);
+            this.date22.Location = new System.Drawing.Point(32, 344);
             this.date22.Name = "date22";
             this.date22.Size = new System.Drawing.Size(88, 64);
             this.date22.TabIndex = 0;
@@ -1095,7 +1113,7 @@
             // 
             this.date15.BackColor = System.Drawing.Color.White;
             this.date15.Controls.Add(this.sunday3);
-            this.date15.Location = new System.Drawing.Point(32, 240);
+            this.date15.Location = new System.Drawing.Point(32, 256);
             this.date15.Name = "date15";
             this.date15.Size = new System.Drawing.Size(88, 64);
             this.date15.TabIndex = 0;
@@ -1114,7 +1132,7 @@
             // 
             this.date8.BackColor = System.Drawing.Color.White;
             this.date8.Controls.Add(this.sunday2);
-            this.date8.Location = new System.Drawing.Point(32, 152);
+            this.date8.Location = new System.Drawing.Point(32, 168);
             this.date8.Name = "date8";
             this.date8.Size = new System.Drawing.Size(88, 64);
             this.date8.TabIndex = 0;
@@ -1133,7 +1151,7 @@
             // 
             this.date1.BackColor = System.Drawing.Color.White;
             this.date1.Controls.Add(this.sunday1);
-            this.date1.Location = new System.Drawing.Point(32, 64);
+            this.date1.Location = new System.Drawing.Point(32, 80);
             this.date1.Name = "date1";
             this.date1.Size = new System.Drawing.Size(88, 64);
             this.date1.TabIndex = 0;
@@ -1148,25 +1166,6 @@
             this.sunday1.TabIndex = 1;
             this.sunday1.Text = "0";
             // 
-            // panel4
-            // 
-            this.panel4.BackColor = System.Drawing.Color.White;
-            this.panel4.Controls.Add(this.label9);
-            this.panel4.Location = new System.Drawing.Point(832, 8);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(304, 600);
-            this.panel4.TabIndex = 32;
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Montserrat SemiBold", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(16, 16);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(86, 29);
-            this.label9.TabIndex = 0;
-            this.label9.Text = "Events";
-            // 
             // CalendarTrackerBoard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -1174,12 +1173,14 @@
             this.AutoScroll = true;
             this.Controls.Add(this.flowLayoutPanel1);
             this.Name = "CalendarTrackerBoard";
-            this.Size = new System.Drawing.Size(1195, 779);
+            this.Size = new System.Drawing.Size(1208, 779);
             this.flowLayoutPanel1.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
+            this.panel4.ResumeLayout(false);
+            this.panel4.PerformLayout();
             this.date21.ResumeLayout(false);
             this.date21.PerformLayout();
             this.date34.ResumeLayout(false);
@@ -1254,8 +1255,6 @@
             this.date8.PerformLayout();
             this.date1.ResumeLayout(false);
             this.date1.PerformLayout();
-            this.panel4.ResumeLayout(false);
-            this.panel4.PerformLayout();
             this.ResumeLayout(false);
 
         }

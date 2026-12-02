@@ -48,7 +48,7 @@
             this.AutoScroll = true;
             this.Controls.Add(this.label1);
             this.Name = "EmergencyPlanBoard";
-            this.Size = new System.Drawing.Size(1195, 779);
+            this.Size = new System.Drawing.Size(1208, 779);
             this.ResumeLayout(false);
             this.PerformLayout();
 

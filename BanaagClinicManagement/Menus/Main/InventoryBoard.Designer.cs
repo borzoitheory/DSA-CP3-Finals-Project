@@ -68,7 +68,7 @@
             this.AutoScroll = true;
             this.Controls.Add(this.flowLayoutPanel1);
             this.Name = "InventoryBoard";
-            this.Size = new System.Drawing.Size(1195, 779);
+            this.Size = new System.Drawing.Size(1208, 779);
             this.flowLayoutPanel1.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();

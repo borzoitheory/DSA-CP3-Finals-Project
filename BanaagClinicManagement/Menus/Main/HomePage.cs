@@ -32,6 +32,7 @@ namespace BanaagClinicManagement.Menus
             flowLayoutPanel1.WrapContents = true;
             flowLayoutPanel2.WrapContents = true;
 
+
             RoundCards.RoundCard(enrolledStudentsLabelWidget, 30);
             RoundCards.RoundCard(loggedStudentsLabelWidget, 30);
             RoundCards.RoundCard(tasksLabelWidget, 30);

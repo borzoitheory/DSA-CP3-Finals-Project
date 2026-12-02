@@ -82,6 +82,7 @@
             // 
             this.logOut.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.logOut.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.logOut.ForeColor = System.Drawing.Color.White;
             this.logOut.Location = new System.Drawing.Point(24, 536);
             this.logOut.Margin = new System.Windows.Forms.Padding(5);
             this.logOut.Name = "logOut";
@@ -96,6 +97,7 @@
             // 
             this.adminName.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.adminName.Font = new System.Drawing.Font("Montserrat ExtraBold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.adminName.ForeColor = System.Drawing.Color.White;
             this.adminName.Location = new System.Drawing.Point(24, 72);
             this.adminName.Name = "adminName";
             this.adminName.Size = new System.Drawing.Size(200, 48);
@@ -109,6 +111,7 @@
             // 
             this.helpAndSupport.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.helpAndSupport.Font = new System.Drawing.Font("Montserrat", 8.5F, System.Drawing.FontStyle.Bold);
+            this.helpAndSupport.ForeColor = System.Drawing.Color.White;
             this.helpAndSupport.Location = new System.Drawing.Point(24, 488);
             this.helpAndSupport.Margin = new System.Windows.Forms.Padding(5);
             this.helpAndSupport.Name = "helpAndSupport";
@@ -134,6 +137,7 @@
             // 
             this.settings.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.settings.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.settings.ForeColor = System.Drawing.Color.White;
             this.settings.Location = new System.Drawing.Point(24, 440);
             this.settings.Margin = new System.Windows.Forms.Padding(5);
             this.settings.Name = "settings";
@@ -148,6 +152,7 @@
             // 
             this.calendarTrackerDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.calendarTrackerDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.calendarTrackerDashboard.ForeColor = System.Drawing.Color.White;
             this.calendarTrackerDashboard.Location = new System.Drawing.Point(24, 360);
             this.calendarTrackerDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.calendarTrackerDashboard.Name = "calendarTrackerDashboard";
@@ -162,6 +167,7 @@
             // 
             this.inventoryDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.inventoryDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.inventoryDashboard.ForeColor = System.Drawing.Color.White;
             this.inventoryDashboard.Location = new System.Drawing.Point(24, 312);
             this.inventoryDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.inventoryDashboard.Name = "inventoryDashboard";
@@ -176,6 +182,7 @@
             // 
             this.emergencyPlanDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.emergencyPlanDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.emergencyPlanDashboard.ForeColor = System.Drawing.Color.White;
             this.emergencyPlanDashboard.Location = new System.Drawing.Point(24, 264);
             this.emergencyPlanDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.emergencyPlanDashboard.Name = "emergencyPlanDashboard";
@@ -190,6 +197,7 @@
             // 
             this.oPRDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.oPRDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.oPRDashboard.ForeColor = System.Drawing.Color.White;
             this.oPRDashboard.Location = new System.Drawing.Point(24, 216);
             this.oPRDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.oPRDashboard.Name = "oPRDashboard";
@@ -204,6 +212,7 @@
             // 
             this.eHRDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.eHRDashboard.Font = new System.Drawing.Font("Montserrat", 8.999999F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.eHRDashboard.ForeColor = System.Drawing.Color.White;
             this.eHRDashboard.Location = new System.Drawing.Point(24, 168);
             this.eHRDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.eHRDashboard.Name = "eHRDashboard";
@@ -221,7 +230,7 @@
             this.mainPanel.Dock = System.Windows.Forms.DockStyle.Fill;
             this.mainPanel.Location = new System.Drawing.Point(256, 0);
             this.mainPanel.Name = "mainPanel";
-            this.mainPanel.Size = new System.Drawing.Size(1195, 779);
+            this.mainPanel.Size = new System.Drawing.Size(1214, 779);
             this.mainPanel.TabIndex = 3;
             // 
             // homePage1
@@ -230,14 +239,14 @@
             this.homePage1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(242)))), ((int)(((byte)(247)))), ((int)(((byte)(255)))));
             this.homePage1.Location = new System.Drawing.Point(0, 0);
             this.homePage1.Name = "homePage1";
-            this.homePage1.Size = new System.Drawing.Size(1195, 779);
+            this.homePage1.Size = new System.Drawing.Size(1208, 779);
             this.homePage1.TabIndex = 0;
             // 
             // Dashboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1451, 779);
+            this.ClientSize = new System.Drawing.Size(1470, 779);
             this.Controls.Add(this.mainPanel);
             this.Controls.Add(this.sideBarPanel);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));

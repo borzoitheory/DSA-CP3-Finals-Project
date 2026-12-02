@@ -86,9 +86,24 @@
     <Compile Include="Main Classes\Calendar and Events\Events.cs" />
     <Compile Include="Main Classes\Calendar and Events\Reminder.cs" />
     <Compile Include="Main Classes\Calendar and Events\ScheduleManagementService.cs" />
-    <Compile Include="Main Classes\For Account\Account.cs" />
-    <Compile Include="Main Classes\For Account\AuthenticationService.cs" />
-    <Compile Include="Main Classes\For Account\IAuthenticationService.cs" />
+    <Compile Include="Main Classes\Accounts\Account.cs" />
+    <Compile Include="Main Classes\Accounts\AuthenticationService.cs" />
+    <Compile Include="Main Classes\Accounts\IAuthenticationService.cs" />
+    <Compile Include="Main Classes\Emergency Plans\EmergencyPlan.cs" />
+    <Compile Include="Main Classes\Emergency Plans\EmergencyPlanService.cs" />
+    <Compile Include="Main Classes\Inventories\Inventory.cs" />
+    <Compile Include="Main Classes\Inventories\InventoryService.cs" />
+    <Compile Include="Main Classes\Inventories\Item.cs" />
+    <Compile Include="Main Classes\Inventories\Items\Category.cs" />
+    <Compile Include="Main Classes\Inventories\Items\Order.cs" />
+    <Compile Include="Main Classes\Inventories\Items\Stock.cs" />
+    <Compile Include="Main Classes\Inventories\Items\Supplier.cs" />
+    <Compile Include="Main Classes\Student Electronic Health Record\EHRService.cs" />
+    <Compile Include="Main Classes\Student Electronic Health Record\FamilyHistory.cs" />
+    <Compile Include="Main Classes\Student Electronic Health Record\HospitalizationRecord.cs" />
+    <Compile Include="Main Classes\Student Electronic Health Record\MedicalHistory.cs" />
+    <Compile Include="Main Classes\Student Electronic Health Record\MedicationBackground.cs" />
+    <Compile Include="Main Classes\Student Electronic Health Record\OperationRecord.cs" />
     <Compile Include="Main Classes\Student Electronic Health Record\StudentEHR.cs" />
     <Compile Include="Menus\Main\HomePage.cs">
       <SubType>UserControl</SubType>

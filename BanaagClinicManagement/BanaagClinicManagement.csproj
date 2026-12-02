@@ -81,6 +81,12 @@
     <Compile Include="Form Designs\Dashboard.Designer.cs">
       <DependentUpon>Dashboard.cs</DependentUpon>
     </Compile>
+    <Compile Include="Form Designs\OutpatientRecord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form Designs\OutpatientRecord.Designer.cs">
+      <DependentUpon>OutpatientRecord.cs</DependentUpon>
+    </Compile>
     <Compile Include="Main Classes\Calendar and Events\Calendar.cs" />
     <Compile Include="Main Classes\Calendar and Events\CalendarService.cs" />
     <Compile Include="Main Classes\Calendar and Events\Events.cs" />
@@ -187,6 +193,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Form Designs\LandingPage.resx">
       <DependentUpon>LandingPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form Designs\OutpatientRecord.resx">
+      <DependentUpon>OutpatientRecord.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Menus\Main\HomePage.resx">
       <DependentUpon>HomePage.cs</DependentUpon>

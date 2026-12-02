@@ -67,6 +67,7 @@ namespace BanaagClinicManagement
             this.panel6.Name = "panel6";
             this.panel6.Size = new System.Drawing.Size(800, 545);
             this.panel6.TabIndex = 21;
+            this.panel6.Paint += new System.Windows.Forms.PaintEventHandler(this.panel6_Paint);
             // 
             // label6
             // 
@@ -76,7 +77,7 @@ namespace BanaagClinicManagement
             this.label6.ForeColor = System.Drawing.SystemColors.Control;
             this.label6.Location = new System.Drawing.Point(128, 24);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(171, 51);
+            this.label6.Size = new System.Drawing.Size(174, 58);
             this.label6.TabIndex = 24;
             this.label6.Text = "Banaag";
             // 
@@ -115,7 +116,7 @@ namespace BanaagClinicManagement
             this.label4.Font = new System.Drawing.Font("Montserrat ExtraBold", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.Location = new System.Drawing.Point(8, 8);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(284, 66);
+            this.label4.Size = new System.Drawing.Size(288, 75);
             this.label4.TabIndex = 5;
             this.label4.Text = "Welcome!";
             // 
@@ -125,7 +126,7 @@ namespace BanaagClinicManagement
             this.label5.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.Location = new System.Drawing.Point(16, 80);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(267, 22);
+            this.label5.Size = new System.Drawing.Size(269, 25);
             this.label5.TabIndex = 2;
             this.label5.Text = "Please select a role to continue";
             // 

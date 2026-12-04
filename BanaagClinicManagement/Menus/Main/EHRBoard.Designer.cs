@@ -31,32 +31,31 @@
             this.label1 = new System.Windows.Forms.Label();
             this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.button2 = new System.Windows.Forms.Button();
+            this.d = new System.Windows.Forms.Panel();
             this.button1 = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
             this.textBox1 = new System.Windows.Forms.TextBox();
-            this.d = new System.Windows.Forms.Panel();
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
             this.panel3 = new System.Windows.Forms.Panel();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.panel5 = new System.Windows.Forms.Panel();
-            this.panel6 = new System.Windows.Forms.Panel();
-            this.panel7 = new System.Windows.Forms.Panel();
-            this.panel8 = new System.Windows.Forms.Panel();
-            this.panel9 = new System.Windows.Forms.Panel();
             this.label2 = new System.Windows.Forms.Label();
+            this.panel4 = new System.Windows.Forms.Panel();
             this.label3 = new System.Windows.Forms.Label();
+            this.panel5 = new System.Windows.Forms.Panel();
             this.label4 = new System.Windows.Forms.Label();
+            this.panel6 = new System.Windows.Forms.Panel();
             this.label5 = new System.Windows.Forms.Label();
+            this.panel7 = new System.Windows.Forms.Panel();
             this.label6 = new System.Windows.Forms.Label();
+            this.panel8 = new System.Windows.Forms.Panel();
+            this.label7 = new System.Windows.Forms.Label();
+            this.panel9 = new System.Windows.Forms.Panel();
             this.label8 = new System.Windows.Forms.Label();
             this.comboBox1 = new System.Windows.Forms.ComboBox();
             this.label9 = new System.Windows.Forms.Label();
-            this.button2 = new System.Windows.Forms.Button();
-            this.label7 = new System.Windows.Forms.Label();
             this.flowLayoutPanel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panel1.SuspendLayout();
-            this.d.SuspendLayout();
             this.tableLayoutPanel1.SuspendLayout();
             this.panel3.SuspendLayout();
             this.panel4.SuspendLayout();
@@ -72,10 +71,9 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 27.75F, System.Drawing.FontStyle.Bold);
             this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(21, 20);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(16, 16);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(589, 54);
+            this.label1.Size = new System.Drawing.Size(475, 42);
             this.label1.TabIndex = 2;
             this.label1.Text = "Electronic Health Records";
             // 
@@ -83,10 +81,9 @@
             // 
             this.flowLayoutPanel1.Controls.Add(this.panel2);
             this.flowLayoutPanel1.Controls.Add(this.d);
-            this.flowLayoutPanel1.Location = new System.Drawing.Point(21, 20);
-            this.flowLayoutPanel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(16, 16);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(1568, 926);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(1176, 752);
             this.flowLayoutPanel1.TabIndex = 3;
             // 
             // panel2
@@ -94,18 +91,38 @@
             this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
             this.panel2.Controls.Add(this.button2);
             this.panel2.Controls.Add(this.label1);
-            this.panel2.Location = new System.Drawing.Point(4, 4);
-            this.panel2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel2.Location = new System.Drawing.Point(3, 3);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1564, 105);
+            this.panel2.Size = new System.Drawing.Size(1173, 85);
             this.panel2.TabIndex = 0;
+            // 
+            // button2
+            // 
+            this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.button2.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
+            this.button2.ForeColor = System.Drawing.Color.White;
+            this.button2.Location = new System.Drawing.Point(744, 15);
+            this.button2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(120, 39);
+            this.button2.TabIndex = 8;
+            this.button2.Text = "Add Student EHR";
+            this.button2.UseVisualStyleBackColor = true;
+            // 
+            // d
+            // 
+            this.d.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(253)))), ((int)(((byte)(235)))), ((int)(((byte)(158)))));
+            this.d.Location = new System.Drawing.Point(3, 94);
+            this.d.Name = "d";
+            this.d.Size = new System.Drawing.Size(1173, 698);
+            this.d.TabIndex = 1;
             // 
             // button1
             // 
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.button1.ForeColor = System.Drawing.Color.White;
-            this.button1.Location = new System.Drawing.Point(1408, 30);
-            this.button1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.button1.Location = new System.Drawing.Point(0, 0);
+            this.button1.Margin = new System.Windows.Forms.Padding(4);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(85, 59);
             this.button1.TabIndex = 6;
@@ -116,7 +133,7 @@
             // 
             this.panel1.Controls.Add(this.textBox1);
             this.panel1.Location = new System.Drawing.Point(864, 30);
-            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(555, 59);
             this.panel1.TabIndex = 5;
@@ -124,21 +141,12 @@
             // textBox1
             // 
             this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(21, 20);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.textBox1.Location = new System.Drawing.Point(10, 10);
+            this.textBox1.Margin = new System.Windows.Forms.Padding(4);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(511, 30);
+            this.textBox1.Size = new System.Drawing.Size(511, 26);
             this.textBox1.TabIndex = 0;
             this.textBox1.Text = "Search by name or ID no.";
-            // 
-            // d
-            // 
-            this.d.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(253)))), ((int)(((byte)(235)))), ((int)(((byte)(158)))));
-            this.d.Location = new System.Drawing.Point(4, 117);
-            this.d.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.d.Name = "d";
-            this.d.Size = new System.Drawing.Size(1564, 859);
-            this.d.TabIndex = 1;
             // 
             // tableLayoutPanel1
             // 
@@ -173,60 +181,6 @@
             this.panel3.Size = new System.Drawing.Size(159, 34);
             this.panel3.TabIndex = 0;
             // 
-            // panel4
-            // 
-            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.panel4.Controls.Add(this.label3);
-            this.panel4.Location = new System.Drawing.Point(168, 3);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(159, 34);
-            this.panel4.TabIndex = 0;
-            // 
-            // panel5
-            // 
-            this.panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.panel5.Controls.Add(this.label4);
-            this.panel5.Location = new System.Drawing.Point(333, 3);
-            this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(159, 34);
-            this.panel5.TabIndex = 0;
-            // 
-            // panel6
-            // 
-            this.panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.panel6.Controls.Add(this.label5);
-            this.panel6.Location = new System.Drawing.Point(498, 3);
-            this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(157, 34);
-            this.panel6.TabIndex = 0;
-            // 
-            // panel7
-            // 
-            this.panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.panel7.Controls.Add(this.label6);
-            this.panel7.Location = new System.Drawing.Point(663, 3);
-            this.panel7.Name = "panel7";
-            this.panel7.Size = new System.Drawing.Size(157, 34);
-            this.panel7.TabIndex = 0;
-            // 
-            // panel8
-            // 
-            this.panel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.panel8.Controls.Add(this.label7);
-            this.panel8.Location = new System.Drawing.Point(828, 3);
-            this.panel8.Name = "panel8";
-            this.panel8.Size = new System.Drawing.Size(157, 34);
-            this.panel8.TabIndex = 0;
-            // 
-            // panel9
-            // 
-            this.panel9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.panel9.Controls.Add(this.label8);
-            this.panel9.Location = new System.Drawing.Point(993, 3);
-            this.panel9.Name = "panel9";
-            this.panel9.Size = new System.Drawing.Size(164, 34);
-            this.panel9.TabIndex = 0;
-            // 
             // label2
             // 
             this.label2.AutoSize = true;
@@ -236,6 +190,15 @@
             this.label2.Size = new System.Drawing.Size(53, 20);
             this.label2.TabIndex = 0;
             this.label2.Text = "Name";
+            // 
+            // panel4
+            // 
+            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.panel4.Controls.Add(this.label3);
+            this.panel4.Location = new System.Drawing.Point(168, 3);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(159, 34);
+            this.panel4.TabIndex = 0;
             // 
             // label3
             // 
@@ -247,6 +210,15 @@
             this.label3.TabIndex = 0;
             this.label3.Text = "ID";
             // 
+            // panel5
+            // 
+            this.panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.panel5.Controls.Add(this.label4);
+            this.panel5.Location = new System.Drawing.Point(333, 3);
+            this.panel5.Name = "panel5";
+            this.panel5.Size = new System.Drawing.Size(159, 34);
+            this.panel5.TabIndex = 0;
+            // 
             // label4
             // 
             this.label4.AutoSize = true;
@@ -256,6 +228,15 @@
             this.label4.Size = new System.Drawing.Size(73, 20);
             this.label4.TabIndex = 0;
             this.label4.Text = "Program";
+            // 
+            // panel6
+            // 
+            this.panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.panel6.Controls.Add(this.label5);
+            this.panel6.Location = new System.Drawing.Point(498, 3);
+            this.panel6.Name = "panel6";
+            this.panel6.Size = new System.Drawing.Size(157, 34);
+            this.panel6.TabIndex = 0;
             // 
             // label5
             // 
@@ -267,6 +248,15 @@
             this.label5.TabIndex = 0;
             this.label5.Text = "Phone No.";
             // 
+            // panel7
+            // 
+            this.panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.panel7.Controls.Add(this.label6);
+            this.panel7.Location = new System.Drawing.Point(663, 3);
+            this.panel7.Name = "panel7";
+            this.panel7.Size = new System.Drawing.Size(157, 34);
+            this.panel7.TabIndex = 0;
+            // 
             // label6
             // 
             this.label6.AutoSize = true;
@@ -276,6 +266,34 @@
             this.label6.Size = new System.Drawing.Size(104, 20);
             this.label6.TabIndex = 0;
             this.label6.Text = "Date of Birth";
+            // 
+            // panel8
+            // 
+            this.panel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.panel8.Controls.Add(this.label7);
+            this.panel8.Location = new System.Drawing.Point(828, 3);
+            this.panel8.Name = "panel8";
+            this.panel8.Size = new System.Drawing.Size(157, 34);
+            this.panel8.TabIndex = 0;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
+            this.label7.Location = new System.Drawing.Point(24, 8);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(105, 20);
+            this.label7.TabIndex = 0;
+            this.label7.Text = "Date Logged";
+            // 
+            // panel9
+            // 
+            this.panel9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.panel9.Controls.Add(this.label8);
+            this.panel9.Location = new System.Drawing.Point(993, 3);
+            this.panel9.Name = "panel9";
+            this.panel9.Size = new System.Drawing.Size(164, 34);
+            this.panel9.TabIndex = 0;
             // 
             // label8
             // 
@@ -289,6 +307,7 @@
             // 
             // comboBox1
             // 
+            this.comboBox1.AccessibleRole = System.Windows.Forms.AccessibleRole.None;
             this.comboBox1.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
             this.comboBox1.FormattingEnabled = true;
             this.comboBox1.Location = new System.Drawing.Point(1016, 40);
@@ -308,44 +327,19 @@
             this.label9.TabIndex = 7;
             this.label9.Text = "Record List";
             // 
-            // button2
-            // 
-            this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.button2.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.button2.ForeColor = System.Drawing.Color.White;
-            this.button2.Location = new System.Drawing.Point(992, 19);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(160, 48);
-            this.button2.TabIndex = 8;
-            this.button2.Text = "Add Student EHR";
-            this.button2.UseVisualStyleBackColor = true;
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label7.Location = new System.Drawing.Point(24, 8);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(105, 20);
-            this.label7.TabIndex = 0;
-            this.label7.Text = "Date Logged";
-            // 
             // EHRBoard
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
             this.Controls.Add(this.flowLayoutPanel1);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "EHRBoard";
-            this.Size = new System.Drawing.Size(1611, 959);
+            this.Size = new System.Drawing.Size(1208, 779);
             this.flowLayoutPanel1.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
-            this.d.ResumeLayout(false);
-            this.d.PerformLayout();
             this.tableLayoutPanel1.ResumeLayout(false);
             this.panel3.ResumeLayout(false);
             this.panel3.PerformLayout();

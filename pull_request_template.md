@@ -1,20 +1,20 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-Fixed EHR Board.
+Working on Database.
 
 
 ## Primary Intent
-- [ ] **feat** (New feature)
-- [x] **fix** (Bug fix)
+- [x] **feat** (New feature)
+- [ ] **fix** (Bug fix)
 - [ ] **docs** (Documentation)
-- [x] **style** (Formatting)
+- [ ] **style** (Formatting)
 - [ ] **refactor** (Code improvement)
 - [ ] **test** (Tests)
 - [ ] **chore** (Maintenance)
 
 ## Mixed Changes (If applicable)
-- [x] Includes minor fixes
+- [ ] Includes minor fixes
 - [ ] Includes documentation updates
 - [ ] Includes styling cleanup
 - [ ] Includes code improvement

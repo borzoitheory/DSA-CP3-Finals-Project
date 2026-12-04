@@ -70,11 +70,12 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Montserrat SemiBold", 27.75F, System.Drawing.FontStyle.Bold);
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 27.75F, System.Drawing.FontStyle.Bold);
             this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(16, 16);
+            this.label1.Location = new System.Drawing.Point(21, 20);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(515, 51);
+            this.label1.Size = new System.Drawing.Size(589, 54);
             this.label1.TabIndex = 2;
             this.label1.Text = "Electronic Health Records";
             // 
@@ -82,9 +83,10 @@
             // 
             this.flowLayoutPanel1.Controls.Add(this.panel2);
             this.flowLayoutPanel1.Controls.Add(this.d);
-            this.flowLayoutPanel1.Location = new System.Drawing.Point(16, 16);
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(21, 20);
+            this.flowLayoutPanel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(1176, 752);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(1568, 926);
             this.flowLayoutPanel1.TabIndex = 3;
             // 
             // panel2
@@ -92,18 +94,20 @@
             this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
             this.panel2.Controls.Add(this.button2);
             this.panel2.Controls.Add(this.label1);
-            this.panel2.Location = new System.Drawing.Point(3, 3);
+            this.panel2.Location = new System.Drawing.Point(4, 4);
+            this.panel2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1173, 85);
+            this.panel2.Size = new System.Drawing.Size(1564, 105);
             this.panel2.TabIndex = 0;
             // 
             // button1
             // 
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.button1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.button1.Location = new System.Drawing.Point(920, 24);
+            this.button1.ForeColor = System.Drawing.Color.White;
+            this.button1.Location = new System.Drawing.Point(1408, 30);
+            this.button1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(64, 48);
+            this.button1.Size = new System.Drawing.Size(85, 59);
             this.button1.TabIndex = 6;
             this.button1.Text = "[enterSearch]";
             this.button1.UseVisualStyleBackColor = true;
@@ -111,31 +115,29 @@
             // panel1
             // 
             this.panel1.Controls.Add(this.textBox1);
-            this.panel1.Location = new System.Drawing.Point(504, 24);
+            this.panel1.Location = new System.Drawing.Point(864, 30);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(416, 48);
+            this.panel1.Size = new System.Drawing.Size(555, 59);
             this.panel1.TabIndex = 5;
             // 
             // textBox1
             // 
-            this.textBox1.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.textBox1.Location = new System.Drawing.Point(16, 16);
+            this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBox1.Location = new System.Drawing.Point(21, 20);
+            this.textBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(384, 24);
+            this.textBox1.Size = new System.Drawing.Size(511, 30);
             this.textBox1.TabIndex = 0;
             this.textBox1.Text = "Search by name or ID no.";
             // 
             // d
             // 
             this.d.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(253)))), ((int)(((byte)(235)))), ((int)(((byte)(158)))));
-            this.d.Controls.Add(this.button1);
-            this.d.Controls.Add(this.label9);
-            this.d.Controls.Add(this.panel1);
-            this.d.Controls.Add(this.comboBox1);
-            this.d.Controls.Add(this.tableLayoutPanel1);
-            this.d.Location = new System.Drawing.Point(3, 94);
+            this.d.Location = new System.Drawing.Point(4, 117);
+            this.d.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.d.Name = "d";
-            this.d.Size = new System.Drawing.Size(1173, 698);
+            this.d.Size = new System.Drawing.Size(1564, 859);
             this.d.TabIndex = 1;
             // 
             // tableLayoutPanel1
@@ -330,12 +332,13 @@
             // 
             // EHRBoard
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
             this.Controls.Add(this.flowLayoutPanel1);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "EHRBoard";
-            this.Size = new System.Drawing.Size(1208, 779);
+            this.Size = new System.Drawing.Size(1611, 959);
             this.flowLayoutPanel1.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();

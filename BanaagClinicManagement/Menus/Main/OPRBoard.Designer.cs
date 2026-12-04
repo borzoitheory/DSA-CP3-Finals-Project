@@ -32,9 +32,9 @@
             this.label1 = new System.Windows.Forms.Label();
             this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
             this.panel2 = new System.Windows.Forms.Panel();
-            this.button1 = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
             this.textBox1 = new System.Windows.Forms.TextBox();
+            this.button1 = new System.Windows.Forms.Button();
             this.flowLayoutPanel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panel1.SuspendLayout();
@@ -79,17 +79,6 @@
             this.panel2.Size = new System.Drawing.Size(1173, 85);
             this.panel2.TabIndex = 0;
             // 
-            // button1
-            // 
-            this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.button1.ForeColor = System.Drawing.Color.White;
-            this.button1.Location = new System.Drawing.Point(1056, 24);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(64, 48);
-            this.button1.TabIndex = 6;
-            this.button1.Text = "[enterSearch]";
-            this.button1.UseVisualStyleBackColor = true;
-            // 
             // panel1
             // 
             this.panel1.Controls.Add(this.textBox1);
@@ -101,10 +90,21 @@
             // textBox1
             // 
             this.textBox1.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(24, 16);
+            this.textBox1.Location = new System.Drawing.Point(24, 8);
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(384, 27);
             this.textBox1.TabIndex = 0;
+            // 
+            // button1
+            // 
+            this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.button1.ForeColor = System.Drawing.Color.White;
+            this.button1.Location = new System.Drawing.Point(1056, 24);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(64, 48);
+            this.button1.TabIndex = 6;
+            this.button1.Text = "[enterSearch]";
+            this.button1.UseVisualStyleBackColor = true;
             // 
             // OPRBoard
             // 

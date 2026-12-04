@@ -38,15 +38,16 @@
             this.label3 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.falseInputsLabel = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
-            // textBox1
+            // usernameTextBox
             // 
             this.usernameTextBox.Font = new System.Drawing.Font("Montserrat", 9.749999F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.usernameTextBox.Location = new System.Drawing.Point(192, 192);
-            this.usernameTextBox.Name = "textBox1";
+            this.usernameTextBox.Name = "usernameTextBox";
             this.usernameTextBox.Size = new System.Drawing.Size(368, 23);
             this.usernameTextBox.TabIndex = 0;
             // 
@@ -60,13 +61,13 @@
             this.label1.TabIndex = 1;
             this.label1.Text = "Username";
             // 
-            // button1
+            // dashBoardBtn
             // 
             this.dashBoardBtn.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(226)))), ((int)(((byte)(207)))));
             this.dashBoardBtn.Font = new System.Drawing.Font("Montserrat", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dashBoardBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.dashBoardBtn.Location = new System.Drawing.Point(456, 328);
-            this.dashBoardBtn.Name = "button1";
+            this.dashBoardBtn.Location = new System.Drawing.Point(456, 336);
+            this.dashBoardBtn.Name = "dashBoardBtn";
             this.dashBoardBtn.Size = new System.Drawing.Size(104, 48);
             this.dashBoardBtn.TabIndex = 2;
             this.dashBoardBtn.Text = "Enter";
@@ -83,13 +84,14 @@
             this.label2.TabIndex = 4;
             this.label2.Text = "Password";
             // 
-            // textBox2
+            // passwordTextBox
             // 
             this.passwordTextBox.Font = new System.Drawing.Font("Montserrat", 9.749999F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.passwordTextBox.Location = new System.Drawing.Point(192, 280);
-            this.passwordTextBox.Name = "textBox2";
+            this.passwordTextBox.Name = "passwordTextBox";
             this.passwordTextBox.Size = new System.Drawing.Size(368, 23);
             this.passwordTextBox.TabIndex = 3;
+            this.passwordTextBox.KeyDown += new System.Windows.Forms.KeyEventHandler(this.passwordTextBox_Keydown);
             // 
             // btnBack
             // 
@@ -137,11 +139,22 @@
             this.pictureBox2.TabIndex = 8;
             this.pictureBox2.TabStop = false;
             // 
+            // falseInputsLabel
+            // 
+            this.falseInputsLabel.AutoSize = true;
+            this.falseInputsLabel.Font = new System.Drawing.Font("Montserrat SemiBold", 9F, System.Drawing.FontStyle.Bold);
+            this.falseInputsLabel.ForeColor = System.Drawing.Color.Tomato;
+            this.falseInputsLabel.Location = new System.Drawing.Point(192, 312);
+            this.falseInputsLabel.Name = "falseInputsLabel";
+            this.falseInputsLabel.Size = new System.Drawing.Size(0, 16);
+            this.falseInputsLabel.TabIndex = 9;
+            // 
             // LogIn
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 545);
+            this.Controls.Add(this.falseInputsLabel);
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.btnBack);
             this.Controls.Add(this.label3);
@@ -173,5 +186,6 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.PictureBox pictureBox2;
+        private System.Windows.Forms.Label falseInputsLabel;
     }
 }

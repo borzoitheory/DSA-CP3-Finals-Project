@@ -24,14 +24,24 @@ namespace BanaagClinicManagement
         {
             InitializeComponent();
             RoundButtons.RoundButton(btnBack, 40);
+            RoundButtons.RoundButton(dashBoardBtn, 25);
 
-            usernameTextBox.Enter += new EventHandler(usernameTextBox_Enter);
-            usernameTextBox.Leave += new EventHandler(usernameTextBox_Leave);
-            usernameTextBox.KeyDown += usernameTextBox_KeyPress;
-            passwordTextBox.KeyDown += passwordTextBox_KeyPress;
+            usernameTextBox.Text = "Username";
+            passwordTextBox.Text = "Password";
+
+            usernameTextBox.TabStop = false;
+            passwordTextBox.TabStop = false;
+
+            this.usernameTextBox.Leave += new EventHandler(usernameTextBox_Leave);
+            this.usernameTextBox.Enter += new EventHandler(usernameTextBox_Enter);
+
             this.usernameTextBox.KeyDown += new KeyEventHandler(usernameTextBox_KeyPress);
-            this.passwordTextBox.KeyDown += new KeyEventHandler(passwordTextBox_KeyPress);
-            passwordTextBox.TextChanged += new EventHandler(passwordTextBox_TextChanged);
+            this.passwordTextBox.KeyDown += new KeyEventHandler(passwordTextBox_Keydown);
+
+            this.passwordTextBox.Leave += new EventHandler(passwordTextBox_Leave);
+            this.passwordTextBox.Enter += new EventHandler(passwordTextBox_Enter);
+
+            this.passwordTextBox.TextChanged += new EventHandler(passwordTextBox_TextChanged);
         }
 
         private void LandingpageBtn(object sender, EventArgs e)
@@ -48,16 +58,47 @@ namespace BanaagClinicManagement
 
             account = new Account(txtUsername, txtPassword);
 
+            foreach (Form form in Application.OpenForms)
+            {
+                if (form is Dashboard)
+                {
+                    form.BringToFront();
+
+                    if (account.Authenticate())
+                    {
+                        form.Show();
+                        this.Hide();
+                    }
+
+                    else
+                    {
+                        falseInputsLabel.Text = "Invalid username or password. first";
+                    }
+                    return;
+                }
+            }
+
             if (account.Authenticate())
             {
-                Dashboard dashBoard = new Dashboard();
-                this.Hide();
-                dashBoard.Show();
+                showForm();
             }
+
             else
             {
-                MessageBox.Show("Invalid username or password. Please try again.", "Login Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                falseInputsLabel.Text = "Invalid username or password. last";
             }
+        }
+
+        private void showForm()
+        {
+            Dashboard dashBoard = new Dashboard();
+            this.Hide();
+            dashBoard.Show();
+        }
+
+        private void initialLoad(object sender, EventArgs e)
+        {
+            this.ActiveControl = null;
         }
 
         private void usernameTextBox_Enter(object sender, EventArgs e)
@@ -66,6 +107,8 @@ namespace BanaagClinicManagement
             {
                 usernameTextBox.Text = "";
                 usernameTextBox.ForeColor = Color.Black;
+                falseInputsLabel.Text = "";
+
             }
         }
 
@@ -78,7 +121,28 @@ namespace BanaagClinicManagement
             }
         }
 
-        private void passwordTextBox_KeyPress(object sender, KeyEventArgs e)
+        private void passwordTextBox_Enter(object sender, EventArgs e)
+        {
+            if (passwordTextBox.Text == "Password")
+            {
+                passwordTextBox.Text = "";
+                passwordTextBox.ForeColor = Color.Black;
+                passwordTextBox.PasswordChar = '*';
+                falseInputsLabel.Text = "";
+            }
+        }
+
+        private void passwordTextBox_Leave(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(passwordTextBox.Text))
+            {
+                passwordTextBox.Text = "Password";
+                passwordTextBox.ForeColor = Color.Gray;
+                passwordTextBox.PasswordChar = '\0';
+            }
+        }
+
+        private void passwordTextBox_Keydown(object sender, KeyEventArgs e)
         {
             if (e.KeyCode == Keys.Enter)
             {
@@ -102,8 +166,9 @@ namespace BanaagClinicManagement
         {
             if (e.KeyCode == Keys.Enter)
             {
-                passwordTextBox.Focus();
-                e.SuppressKeyPress = true; // Prevent the beep sound when pressing Enter
+                // YET TO BE FIXED
+                DashboardBtn(sender, e);
+                e.SuppressKeyPress = true;
             }
         }
     }

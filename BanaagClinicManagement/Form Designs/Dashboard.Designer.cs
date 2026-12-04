@@ -86,7 +86,7 @@
             this.logOut.Location = new System.Drawing.Point(24, 536);
             this.logOut.Margin = new System.Windows.Forms.Padding(5);
             this.logOut.Name = "logOut";
-            this.logOut.Size = new System.Drawing.Size(208, 48);
+            this.logOut.Size = new System.Drawing.Size(232, 48);
             this.logOut.TabIndex = 8;
             this.logOut.Text = "Log Out";
             this.logOut.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -100,7 +100,7 @@
             this.adminName.ForeColor = System.Drawing.Color.White;
             this.adminName.Location = new System.Drawing.Point(24, 72);
             this.adminName.Name = "adminName";
-            this.adminName.Size = new System.Drawing.Size(200, 48);
+            this.adminName.Size = new System.Drawing.Size(232, 48);
             this.adminName.TabIndex = 0;
             this.adminName.Text = "Home Page";
             this.adminName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -115,7 +115,7 @@
             this.helpAndSupport.Location = new System.Drawing.Point(24, 488);
             this.helpAndSupport.Margin = new System.Windows.Forms.Padding(5);
             this.helpAndSupport.Name = "helpAndSupport";
-            this.helpAndSupport.Size = new System.Drawing.Size(208, 48);
+            this.helpAndSupport.Size = new System.Drawing.Size(232, 48);
             this.helpAndSupport.TabIndex = 7;
             this.helpAndSupport.Text = "Help & Support";
             this.helpAndSupport.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -141,7 +141,7 @@
             this.settings.Location = new System.Drawing.Point(24, 440);
             this.settings.Margin = new System.Windows.Forms.Padding(5);
             this.settings.Name = "settings";
-            this.settings.Size = new System.Drawing.Size(208, 48);
+            this.settings.Size = new System.Drawing.Size(232, 48);
             this.settings.TabIndex = 6;
             this.settings.Text = "Settings";
             this.settings.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -156,7 +156,7 @@
             this.calendarTrackerDashboard.Location = new System.Drawing.Point(24, 360);
             this.calendarTrackerDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.calendarTrackerDashboard.Name = "calendarTrackerDashboard";
-            this.calendarTrackerDashboard.Size = new System.Drawing.Size(208, 48);
+            this.calendarTrackerDashboard.Size = new System.Drawing.Size(232, 48);
             this.calendarTrackerDashboard.TabIndex = 5;
             this.calendarTrackerDashboard.Text = "Calendar";
             this.calendarTrackerDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -171,7 +171,7 @@
             this.inventoryDashboard.Location = new System.Drawing.Point(24, 312);
             this.inventoryDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.inventoryDashboard.Name = "inventoryDashboard";
-            this.inventoryDashboard.Size = new System.Drawing.Size(208, 48);
+            this.inventoryDashboard.Size = new System.Drawing.Size(232, 48);
             this.inventoryDashboard.TabIndex = 4;
             this.inventoryDashboard.Text = "Inventory";
             this.inventoryDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -186,7 +186,7 @@
             this.emergencyPlanDashboard.Location = new System.Drawing.Point(24, 264);
             this.emergencyPlanDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.emergencyPlanDashboard.Name = "emergencyPlanDashboard";
-            this.emergencyPlanDashboard.Size = new System.Drawing.Size(208, 48);
+            this.emergencyPlanDashboard.Size = new System.Drawing.Size(232, 48);
             this.emergencyPlanDashboard.TabIndex = 3;
             this.emergencyPlanDashboard.Text = "Emergency Plans";
             this.emergencyPlanDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -201,7 +201,7 @@
             this.oPRDashboard.Location = new System.Drawing.Point(24, 216);
             this.oPRDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.oPRDashboard.Name = "oPRDashboard";
-            this.oPRDashboard.Size = new System.Drawing.Size(208, 48);
+            this.oPRDashboard.Size = new System.Drawing.Size(232, 48);
             this.oPRDashboard.TabIndex = 2;
             this.oPRDashboard.Text = "Out Patient Records";
             this.oPRDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -216,7 +216,7 @@
             this.eHRDashboard.Location = new System.Drawing.Point(24, 168);
             this.eHRDashboard.Margin = new System.Windows.Forms.Padding(5);
             this.eHRDashboard.Name = "eHRDashboard";
-            this.eHRDashboard.Size = new System.Drawing.Size(208, 48);
+            this.eHRDashboard.Size = new System.Drawing.Size(232, 48);
             this.eHRDashboard.TabIndex = 1;
             this.eHRDashboard.Text = "Electronic Health Records";
             this.eHRDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;

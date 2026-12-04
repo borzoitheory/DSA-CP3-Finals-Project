@@ -27,6 +27,17 @@ namespace BanaagClinicManagement.Form_Designs
             DashboardButtons.ButtonStyle(settings);
             DashboardButtons.ButtonStyle(helpAndSupport);
             DashboardButtons.ButtonStyle(logOut);
+
+            RoundButtons.CurvedButtonOnLeft(adminName, 20);
+            RoundButtons.CurvedButtonOnLeft(eHRDashboard, 20);
+            RoundButtons.CurvedButtonOnLeft(oPRDashboard, 20);
+            RoundButtons.CurvedButtonOnLeft(emergencyPlanDashboard, 20);
+            RoundButtons.CurvedButtonOnLeft(inventoryDashboard, 20);
+            RoundButtons.CurvedButtonOnLeft(calendarTrackerDashboard, 20);
+            RoundButtons.CurvedButtonOnLeft(settings, 20);
+            RoundButtons.CurvedButtonOnLeft(helpAndSupport, 20);
+            RoundButtons.CurvedButtonOnLeft(logOut, 20);
+
         }
         private void LoadPage(UserControl page)
         {
@@ -54,6 +65,15 @@ namespace BanaagClinicManagement.Form_Designs
             calendarTrackerDashboard.BackColor = Color.FromArgb(6, 32, 43);
             settings.BackColor = Color.FromArgb(6, 32, 43);
             helpAndSupport.BackColor = Color.FromArgb(6, 32, 43);
+
+            adminName.ForeColor = Color.FromArgb(242, 247, 255);
+            eHRDashboard.ForeColor = Color.FromArgb(242, 247, 255);
+            oPRDashboard.ForeColor = Color.FromArgb(242, 247, 255);
+            emergencyPlanDashboard.ForeColor = Color.FromArgb(242, 247, 255);
+            inventoryDashboard.ForeColor = Color.FromArgb(242, 247, 255);
+            calendarTrackerDashboard.ForeColor = Color.FromArgb(242, 247, 255);
+            settings.ForeColor = Color.FromArgb(242, 247, 255);
+            helpAndSupport.ForeColor = Color.FromArgb(242, 247, 255);
         }
 
         private void HomePage_Click(object sender, EventArgs e)
@@ -61,7 +81,8 @@ namespace BanaagClinicManagement.Form_Designs
             HomePage adminBoard = new HomePage();
             LoadPage(adminBoard);
             ResetButtonColors();
-            adminName.BackColor = Color.FromArgb(57, 127, 168);
+            adminName.BackColor = Color.FromArgb(242, 247, 255);
+            adminName.ForeColor = Color.FromArgb(6, 32, 43);
         }
 
         private void EHRDashboard_Click(object sender, EventArgs e)
@@ -69,7 +90,8 @@ namespace BanaagClinicManagement.Form_Designs
             EHRBoard eHRBoard = new EHRBoard();
             LoadPage(eHRBoard);
             ResetButtonColors();
-            eHRDashboard.BackColor = Color.FromArgb(57, 127, 168);
+            eHRDashboard.BackColor = Color.FromArgb(242, 247, 255);
+            eHRDashboard.ForeColor = Color.FromArgb(6, 32, 43);
 
         }
 
@@ -78,7 +100,8 @@ namespace BanaagClinicManagement.Form_Designs
             OPRBoard oPRBoard = new OPRBoard();
             LoadPage(oPRBoard);
             ResetButtonColors();
-            oPRDashboard.BackColor = Color.FromArgb(57, 127, 168);
+            oPRDashboard.BackColor = Color.FromArgb(242, 247, 255);
+            oPRDashboard.ForeColor = Color.FromArgb(6, 32, 43);
         }
 
         private void EmergencyPlanDashboard_Click(object sender, EventArgs e)
@@ -86,7 +109,8 @@ namespace BanaagClinicManagement.Form_Designs
             EmergencyPlanBoard emergencyPlanBoard = new EmergencyPlanBoard();
             LoadPage(emergencyPlanBoard);
             ResetButtonColors();
-            emergencyPlanDashboard.BackColor = Color.FromArgb(57, 127, 168);
+            emergencyPlanDashboard.BackColor = Color.FromArgb(242, 247, 255);
+            emergencyPlanDashboard.ForeColor = Color.FromArgb(6, 32, 43);
         }
 
         private void InventoryDashboard_Click(object sender, EventArgs e)
@@ -94,7 +118,8 @@ namespace BanaagClinicManagement.Form_Designs
             InventoryBoard inventoryBoard = new InventoryBoard();
             LoadPage(inventoryBoard);
             ResetButtonColors();
-            inventoryDashboard.BackColor = Color.FromArgb(57, 127, 168);
+            inventoryDashboard.BackColor = Color.FromArgb(242, 247, 255);
+            inventoryDashboard.ForeColor = Color.FromArgb(6, 32, 43);
         }
 
         private void CalendarTrackerDashboard_Click(object sender, EventArgs e)
@@ -102,7 +127,8 @@ namespace BanaagClinicManagement.Form_Designs
             CalendarTrackerBoard calendarTrackerBoard = new CalendarTrackerBoard();
             LoadPage(calendarTrackerBoard);
             ResetButtonColors();
-            calendarTrackerDashboard.BackColor = Color.FromArgb(57, 127, 168);
+            calendarTrackerDashboard.BackColor = Color.FromArgb(242, 247, 255);
+            calendarTrackerDashboard.ForeColor = Color.FromArgb(6, 32, 43);
         }
 
         private void DashboardSettings(object sender, EventArgs e)
@@ -110,14 +136,16 @@ namespace BanaagClinicManagement.Form_Designs
             Settings settingsBoard = new Settings();
             LoadPage(settingsBoard);
             ResetButtonColors();
-            settings.BackColor = Color.FromArgb(57, 127, 168);
+            settings.BackColor = Color.FromArgb(242, 247, 255);
+            settings.ForeColor = Color.FromArgb(6, 32, 43);
         }
         private void HelpAndSupport_Click(object sender, EventArgs e)
         {
             Help___Support helpAndSupportBoard = new Help___Support();
             LoadPage(helpAndSupportBoard);
             ResetButtonColors();
-            helpAndSupport.BackColor = Color.FromArgb(57, 127, 168);
+            helpAndSupport.BackColor = Color.FromArgb(242, 247, 255);
+            helpAndSupport.ForeColor = Color.FromArgb(6, 32, 43);
         }
 
         private void LogOut_Click(object sender, EventArgs e)

@@ -15,6 +15,8 @@ namespace BanaagClinicManagement
             button.Dock = System.Windows.Forms.DockStyle.None;
             button.FlatStyle = FlatStyle.Flat;
             button.FlatAppearance.BorderSize = 0;
+            button.FlatAppearance.MouseDownBackColor = Color.FromArgb(30, 60, 80); 
+            button.FlatAppearance.MouseOverBackColor = Color.FromArgb(20, 50, 70);
             button.BackColor = Color.FromArgb(6, 32, 43);
             button.ForeColor = Color.White;
             button.TextAlign = ContentAlignment.MiddleLeft;

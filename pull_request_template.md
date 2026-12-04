@@ -1,8 +1,8 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-Completed the files by following our UML. Reformatted the size of the Main Panel and edited the UserControls according to it.
-Added a feature in Log In form for easier and appropriate navigation between the two textboxes. Removed the beep sound in KeyPress.
+Added layout in EHR Board initially. Fized the Log IN form logics and flow of events or controls, still to be fixed for accurate flow of events.
+Added or edited the buttons in dashboard.
 
 
 ## Primary Intent
@@ -17,7 +17,7 @@ Added a feature in Log In form for easier and appropriate navigation between the
 ## Mixed Changes (If applicable)
 - [x] Includes minor fixes
 - [ ] Includes documentation updates
-- [x] Includes styling cleanup
+- [ ] Includes styling cleanup
 - [ ] Includes code improvement
 
 *Details:* 

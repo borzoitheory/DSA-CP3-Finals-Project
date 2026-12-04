@@ -88,10 +88,9 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 27.75F, System.Drawing.FontStyle.Bold);
             this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(27, 21);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(20, 17);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(226, 54);
+            this.label1.Size = new System.Drawing.Size(180, 42);
             this.label1.TabIndex = 2;
             this.label1.Text = "Inventory";
             // 
@@ -100,10 +99,9 @@
             this.flowLayoutPanel1.BackColor = System.Drawing.Color.White;
             this.flowLayoutPanel1.Controls.Add(this.panel1);
             this.flowLayoutPanel1.Controls.Add(this.d);
-            this.flowLayoutPanel1.Location = new System.Drawing.Point(21, 20);
-            this.flowLayoutPanel1.Margin = new System.Windows.Forms.Padding(4);
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(16, 16);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(1547, 926);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(1160, 752);
             this.flowLayoutPanel1.TabIndex = 3;
             // 
             // panel1
@@ -112,20 +110,18 @@
             this.panel1.Controls.Add(this.button1);
             this.panel1.Controls.Add(this.panel2);
             this.panel1.Controls.Add(this.label1);
-            this.panel1.Location = new System.Drawing.Point(4, 4);
-            this.panel1.Margin = new System.Windows.Forms.Padding(4);
+            this.panel1.Location = new System.Drawing.Point(3, 3);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1543, 98);
+            this.panel1.Size = new System.Drawing.Size(1157, 80);
             this.panel1.TabIndex = 3;
             // 
             // button1
             // 
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.button1.ForeColor = System.Drawing.Color.White;
-            this.button1.Location = new System.Drawing.Point(1407, 21);
-            this.button1.Margin = new System.Windows.Forms.Padding(4);
+            this.button1.Location = new System.Drawing.Point(1055, 17);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(85, 59);
+            this.button1.Size = new System.Drawing.Size(64, 48);
             this.button1.TabIndex = 7;
             this.button1.Text = "[enterSearch]";
             this.button1.UseVisualStyleBackColor = true;
@@ -133,19 +129,17 @@
             // panel2
             // 
             this.panel2.Controls.Add(this.textBox1);
-            this.panel2.Location = new System.Drawing.Point(861, 21);
-            this.panel2.Margin = new System.Windows.Forms.Padding(4);
+            this.panel2.Location = new System.Drawing.Point(646, 17);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(555, 59);
+            this.panel2.Size = new System.Drawing.Size(416, 48);
             this.panel2.TabIndex = 6;
             // 
             // textBox1
             // 
             this.textBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(21, 20);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(4);
+            this.textBox1.Location = new System.Drawing.Point(16, 16);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(511, 30);
+            this.textBox1.Size = new System.Drawing.Size(384, 26);
             this.textBox1.TabIndex = 0;
             // 
             // d
@@ -157,10 +151,9 @@
             this.d.Controls.Add(this.panel3);
             this.d.Controls.Add(this.enrolledStudentsLabelWidget);
             this.d.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.d.Location = new System.Drawing.Point(4, 110);
-            this.d.Margin = new System.Windows.Forms.Padding(4);
+            this.d.Location = new System.Drawing.Point(3, 89);
             this.d.Name = "d";
-            this.d.Size = new System.Drawing.Size(1564, 859);
+            this.d.Size = new System.Drawing.Size(1173, 698);
             this.d.TabIndex = 4;
             // 
             // dataGridView1
@@ -175,11 +168,12 @@
             this.Supplier,
             this.Quantity,
             this.Status});
-            this.dataGridView1.Location = new System.Drawing.Point(36, 280);
+            this.dataGridView1.Location = new System.Drawing.Point(27, 228);
+            this.dataGridView1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.RowHeadersWidth = 51;
             this.dataGridView1.RowTemplate.Height = 24;
-            this.dataGridView1.Size = new System.Drawing.Size(1467, 513);
+            this.dataGridView1.Size = new System.Drawing.Size(1100, 417);
             this.dataGridView1.TabIndex = 6;
             this.dataGridView1.RowPostPaint += new System.Windows.Forms.DataGridViewRowPostPaintEventHandler(this.dgvInventory_RowPostPaint);
             // 
@@ -222,18 +216,18 @@
             this.panel7.Controls.Add(this.panel12);
             this.panel7.Controls.Add(this.panel10);
             this.panel7.Controls.Add(this.panel9);
-            this.panel7.Location = new System.Drawing.Point(36, 158);
-            this.panel7.Margin = new System.Windows.Forms.Padding(4);
+            this.panel7.Location = new System.Drawing.Point(27, 128);
             this.panel7.Name = "panel7";
-            this.panel7.Size = new System.Drawing.Size(1467, 104);
+            this.panel7.Size = new System.Drawing.Size(1100, 84);
             this.panel7.TabIndex = 5;
             // 
             // button3
             // 
             this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Bold);
-            this.button3.Location = new System.Drawing.Point(1304, 28);
+            this.button3.Location = new System.Drawing.Point(968, 23);
+            this.button3.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(138, 50);
+            this.button3.Size = new System.Drawing.Size(126, 41);
             this.button3.TabIndex = 8;
             this.button3.Text = "Add Item";
             this.button3.UseVisualStyleBackColor = true;
@@ -241,9 +235,10 @@
             // button2
             // 
             this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Bold);
-            this.button2.Location = new System.Drawing.Point(1166, 28);
+            this.button2.Location = new System.Drawing.Point(856, 23);
+            this.button2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(132, 50);
+            this.button2.Size = new System.Drawing.Size(104, 41);
             this.button2.TabIndex = 7;
             this.button2.Text = "Refresh";
             this.button2.UseVisualStyleBackColor = true;
@@ -254,10 +249,9 @@
             this.panel14.Controls.Add(this.comboBox3);
             this.panel14.Controls.Add(this.label6);
             this.panel14.Controls.Add(this.panel15);
-            this.panel14.Location = new System.Drawing.Point(781, 7);
-            this.panel14.Margin = new System.Windows.Forms.Padding(4);
+            this.panel14.Location = new System.Drawing.Point(576, 6);
             this.panel14.Name = "panel14";
-            this.panel14.Size = new System.Drawing.Size(367, 90);
+            this.panel14.Size = new System.Drawing.Size(275, 73);
             this.panel14.TabIndex = 6;
             // 
             // comboBox3
@@ -265,10 +259,11 @@
             this.comboBox3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
             this.comboBox3.FormattingEnabled = true;
             this.comboBox3.IntegralHeight = false;
-            this.comboBox3.ItemHeight = 25;
-            this.comboBox3.Location = new System.Drawing.Point(181, 30);
+            this.comboBox3.ItemHeight = 20;
+            this.comboBox3.Location = new System.Drawing.Point(136, 24);
+            this.comboBox3.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.comboBox3.Name = "comboBox3";
-            this.comboBox3.Size = new System.Drawing.Size(166, 33);
+            this.comboBox3.Size = new System.Drawing.Size(126, 28);
             this.comboBox3.TabIndex = 4;
             this.comboBox3.Text = "Select status";
             // 
@@ -277,20 +272,18 @@
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label6.Location = new System.Drawing.Point(27, 33);
-            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label6.Location = new System.Drawing.Point(20, 27);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(135, 25);
+            this.label6.Size = new System.Drawing.Size(113, 20);
             this.label6.TabIndex = 4;
             this.label6.Text = "Stock Status";
             // 
             // panel15
             // 
             this.panel15.BackColor = System.Drawing.Color.LightGray;
-            this.panel15.Location = new System.Drawing.Point(4, 1196);
-            this.panel15.Margin = new System.Windows.Forms.Padding(4);
+            this.panel15.Location = new System.Drawing.Point(3, 972);
             this.panel15.Name = "panel15";
-            this.panel15.Size = new System.Drawing.Size(299, 236);
+            this.panel15.Size = new System.Drawing.Size(224, 192);
             this.panel15.TabIndex = 3;
             // 
             // panel12
@@ -299,10 +292,9 @@
             this.panel12.Controls.Add(this.comboBox2);
             this.panel12.Controls.Add(this.label5);
             this.panel12.Controls.Add(this.panel13);
-            this.panel12.Location = new System.Drawing.Point(406, 7);
-            this.panel12.Margin = new System.Windows.Forms.Padding(4);
+            this.panel12.Location = new System.Drawing.Point(296, 6);
             this.panel12.Name = "panel12";
-            this.panel12.Size = new System.Drawing.Size(367, 90);
+            this.panel12.Size = new System.Drawing.Size(275, 73);
             this.panel12.TabIndex = 6;
             // 
             // comboBox2
@@ -310,10 +302,11 @@
             this.comboBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
             this.comboBox2.FormattingEnabled = true;
             this.comboBox2.IntegralHeight = false;
-            this.comboBox2.ItemHeight = 25;
-            this.comboBox2.Location = new System.Drawing.Point(155, 30);
+            this.comboBox2.ItemHeight = 20;
+            this.comboBox2.Location = new System.Drawing.Point(116, 24);
+            this.comboBox2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(193, 33);
+            this.comboBox2.Size = new System.Drawing.Size(146, 28);
             this.comboBox2.TabIndex = 4;
             this.comboBox2.Text = "Select supplier";
             // 
@@ -322,20 +315,18 @@
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label5.Location = new System.Drawing.Point(27, 33);
-            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label5.Location = new System.Drawing.Point(20, 27);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(92, 25);
+            this.label5.Size = new System.Drawing.Size(75, 20);
             this.label5.TabIndex = 4;
             this.label5.Text = "Supplier";
             // 
             // panel13
             // 
             this.panel13.BackColor = System.Drawing.Color.LightGray;
-            this.panel13.Location = new System.Drawing.Point(4, 1196);
-            this.panel13.Margin = new System.Windows.Forms.Padding(4);
+            this.panel13.Location = new System.Drawing.Point(3, 972);
             this.panel13.Name = "panel13";
-            this.panel13.Size = new System.Drawing.Size(299, 236);
+            this.panel13.Size = new System.Drawing.Size(224, 192);
             this.panel13.TabIndex = 3;
             // 
             // panel10
@@ -344,10 +335,9 @@
             this.panel10.Controls.Add(this.comboBox1);
             this.panel10.Controls.Add(this.label4);
             this.panel10.Controls.Add(this.panel11);
-            this.panel10.Location = new System.Drawing.Point(31, 7);
-            this.panel10.Margin = new System.Windows.Forms.Padding(4);
+            this.panel10.Location = new System.Drawing.Point(16, 6);
             this.panel10.Name = "panel10";
-            this.panel10.Size = new System.Drawing.Size(367, 90);
+            this.panel10.Size = new System.Drawing.Size(275, 73);
             this.panel10.TabIndex = 5;
             // 
             // comboBox1
@@ -355,10 +345,11 @@
             this.comboBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
             this.comboBox1.FormattingEnabled = true;
             this.comboBox1.IntegralHeight = false;
-            this.comboBox1.ItemHeight = 25;
-            this.comboBox1.Location = new System.Drawing.Point(155, 30);
+            this.comboBox1.ItemHeight = 20;
+            this.comboBox1.Location = new System.Drawing.Point(116, 24);
+            this.comboBox1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(194, 33);
+            this.comboBox1.Size = new System.Drawing.Size(146, 28);
             this.comboBox1.TabIndex = 4;
             this.comboBox1.Text = "Select category";
             // 
@@ -367,29 +358,26 @@
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label4.Location = new System.Drawing.Point(27, 33);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Location = new System.Drawing.Point(20, 27);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(100, 25);
+            this.label4.Size = new System.Drawing.Size(81, 20);
             this.label4.TabIndex = 4;
             this.label4.Text = "Category";
             // 
             // panel11
             // 
             this.panel11.BackColor = System.Drawing.Color.LightGray;
-            this.panel11.Location = new System.Drawing.Point(4, 1196);
-            this.panel11.Margin = new System.Windows.Forms.Padding(4);
+            this.panel11.Location = new System.Drawing.Point(3, 972);
             this.panel11.Name = "panel11";
-            this.panel11.Size = new System.Drawing.Size(299, 236);
+            this.panel11.Size = new System.Drawing.Size(224, 192);
             this.panel11.TabIndex = 3;
             // 
             // panel9
             // 
             this.panel9.BackColor = System.Drawing.Color.LightGray;
-            this.panel9.Location = new System.Drawing.Point(4, 1196);
-            this.panel9.Margin = new System.Windows.Forms.Padding(4);
+            this.panel9.Location = new System.Drawing.Point(3, 972);
             this.panel9.Name = "panel9";
-            this.panel9.Size = new System.Drawing.Size(299, 236);
+            this.panel9.Size = new System.Drawing.Size(224, 192);
             this.panel9.TabIndex = 3;
             // 
             // panel5
@@ -398,10 +386,9 @@
             this.panel5.Controls.Add(this.lblOutofStock);
             this.panel5.Controls.Add(this.label3);
             this.panel5.Controls.Add(this.panel6);
-            this.panel5.Location = new System.Drawing.Point(1049, 50);
-            this.panel5.Margin = new System.Windows.Forms.Padding(4);
+            this.panel5.Location = new System.Drawing.Point(787, 41);
             this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(367, 90);
+            this.panel5.Size = new System.Drawing.Size(275, 73);
             this.panel5.TabIndex = 5;
             // 
             // lblOutofStock
@@ -409,10 +396,9 @@
             this.lblOutofStock.AutoSize = true;
             this.lblOutofStock.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblOutofStock.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.lblOutofStock.Location = new System.Drawing.Point(180, 30);
-            this.lblOutofStock.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblOutofStock.Location = new System.Drawing.Point(135, 24);
             this.lblOutofStock.Name = "lblOutofStock";
-            this.lblOutofStock.Size = new System.Drawing.Size(24, 25);
+            this.lblOutofStock.Size = new System.Drawing.Size(19, 20);
             this.lblOutofStock.TabIndex = 7;
             this.lblOutofStock.Text = "0";
             // 
@@ -421,20 +407,18 @@
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label3.Location = new System.Drawing.Point(27, 30);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Location = new System.Drawing.Point(20, 24);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(145, 25);
+            this.label3.Size = new System.Drawing.Size(120, 20);
             this.label3.TabIndex = 4;
             this.label3.Text = "Out of Stock: ";
             // 
             // panel6
             // 
             this.panel6.BackColor = System.Drawing.Color.LightGray;
-            this.panel6.Location = new System.Drawing.Point(4, 1196);
-            this.panel6.Margin = new System.Windows.Forms.Padding(4);
+            this.panel6.Location = new System.Drawing.Point(3, 972);
             this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(299, 236);
+            this.panel6.Size = new System.Drawing.Size(224, 192);
             this.panel6.TabIndex = 3;
             // 
             // panel3
@@ -443,10 +427,9 @@
             this.panel3.Controls.Add(this.lblLowStockItems);
             this.panel3.Controls.Add(this.label2);
             this.panel3.Controls.Add(this.panel4);
-            this.panel3.Location = new System.Drawing.Point(587, 50);
-            this.panel3.Margin = new System.Windows.Forms.Padding(4);
+            this.panel3.Location = new System.Drawing.Point(440, 41);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(367, 90);
+            this.panel3.Size = new System.Drawing.Size(275, 73);
             this.panel3.TabIndex = 5;
             // 
             // lblLowStockItems
@@ -454,10 +437,9 @@
             this.lblLowStockItems.AutoSize = true;
             this.lblLowStockItems.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblLowStockItems.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.lblLowStockItems.Location = new System.Drawing.Point(225, 30);
-            this.lblLowStockItems.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblLowStockItems.Location = new System.Drawing.Point(169, 24);
             this.lblLowStockItems.Name = "lblLowStockItems";
-            this.lblLowStockItems.Size = new System.Drawing.Size(24, 25);
+            this.lblLowStockItems.Size = new System.Drawing.Size(19, 20);
             this.lblLowStockItems.TabIndex = 6;
             this.lblLowStockItems.Text = "0";
             // 
@@ -466,20 +448,18 @@
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label2.Location = new System.Drawing.Point(26, 30);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Location = new System.Drawing.Point(20, 24);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(177, 25);
+            this.label2.Size = new System.Drawing.Size(147, 20);
             this.label2.TabIndex = 4;
             this.label2.Text = "Low Stock Items:";
             // 
             // panel4
             // 
             this.panel4.BackColor = System.Drawing.Color.LightGray;
-            this.panel4.Location = new System.Drawing.Point(4, 1196);
-            this.panel4.Margin = new System.Windows.Forms.Padding(4);
+            this.panel4.Location = new System.Drawing.Point(3, 972);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(299, 236);
+            this.panel4.Size = new System.Drawing.Size(224, 192);
             this.panel4.TabIndex = 3;
             // 
             // enrolledStudentsLabelWidget
@@ -488,10 +468,9 @@
             this.enrolledStudentsLabelWidget.Controls.Add(this.lblTotalItems);
             this.enrolledStudentsLabelWidget.Controls.Add(this.label7);
             this.enrolledStudentsLabelWidget.Controls.Add(this.panel8);
-            this.enrolledStudentsLabelWidget.Location = new System.Drawing.Point(116, 50);
-            this.enrolledStudentsLabelWidget.Margin = new System.Windows.Forms.Padding(4);
+            this.enrolledStudentsLabelWidget.Location = new System.Drawing.Point(87, 41);
             this.enrolledStudentsLabelWidget.Name = "enrolledStudentsLabelWidget";
-            this.enrolledStudentsLabelWidget.Size = new System.Drawing.Size(367, 90);
+            this.enrolledStudentsLabelWidget.Size = new System.Drawing.Size(275, 73);
             this.enrolledStudentsLabelWidget.TabIndex = 4;
             // 
             // lblTotalItems
@@ -499,10 +478,9 @@
             this.lblTotalItems.AutoSize = true;
             this.lblTotalItems.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTotalItems.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.lblTotalItems.Location = new System.Drawing.Point(157, 30);
-            this.lblTotalItems.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblTotalItems.Location = new System.Drawing.Point(118, 24);
             this.lblTotalItems.Name = "lblTotalItems";
-            this.lblTotalItems.Size = new System.Drawing.Size(24, 25);
+            this.lblTotalItems.Size = new System.Drawing.Size(19, 20);
             this.lblTotalItems.TabIndex = 5;
             this.lblTotalItems.Text = "0";
             // 
@@ -511,31 +489,28 @@
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label7.Location = new System.Drawing.Point(23, 30);
-            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label7.Location = new System.Drawing.Point(17, 24);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(126, 25);
+            this.label7.Size = new System.Drawing.Size(104, 20);
             this.label7.TabIndex = 4;
             this.label7.Text = "Total Items:";
             // 
             // panel8
             // 
             this.panel8.BackColor = System.Drawing.Color.LightGray;
-            this.panel8.Location = new System.Drawing.Point(4, 1196);
-            this.panel8.Margin = new System.Windows.Forms.Padding(4);
+            this.panel8.Location = new System.Drawing.Point(3, 972);
             this.panel8.Name = "panel8";
-            this.panel8.Size = new System.Drawing.Size(299, 236);
+            this.panel8.Size = new System.Drawing.Size(224, 192);
             this.panel8.TabIndex = 3;
             // 
             // InventoryBoard
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
             this.Controls.Add(this.flowLayoutPanel1);
-            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "InventoryBoard";
-            this.Size = new System.Drawing.Size(1611, 959);
+            this.Size = new System.Drawing.Size(1208, 779);
             this.flowLayoutPanel1.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();

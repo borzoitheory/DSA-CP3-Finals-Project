@@ -7,7 +7,7 @@ using BanaagClinicManagement.Main_Classes.For_Account;
 
 namespace BanaagClinicManagement.Main_Classes
 {
-    internal class Account 
+    public class Account 
     {
         private int nurseId;
         private string userName;

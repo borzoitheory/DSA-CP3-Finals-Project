@@ -8,31 +8,28 @@ using System.Threading.Tasks;
 
 namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
 {
+    [Table("EmergencyPlans")]
     public class EmergencyPlan
     {
-        [Table("EmergencyPlans")]
-        public class EmergencyPlans
-        {
-            [Key]
-            [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
-            public int PlanID { get; set; }
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public int PlanID { get; set; }
 
-            public int? StudentEHRID { get; set; }
+        public int? StudentEHRID { get; set; }
 
-            [MaxLength(150)]
-            public string EmergencyContact { get; set; } = string.Empty;
+        [MaxLength(150)]
+        public string EmergencyContact { get; set; } = string.Empty;
 
-            [MaxLength(500)]
-            public string EmergencyDescription { get; set; } = string.Empty;
+        [MaxLength(500)]
+        public string EmergencyDescription { get; set; } = string.Empty;
 
-            [MaxLength(500)]
-            public string InitialAssessment { get; set; } = string.Empty;
+        [MaxLength(500)]
+        public string InitialAssessment { get; set; } = string.Empty;
 
-            [MaxLength(500)]
-            public string CaseList { get; set; } = string.Empty;
+        [MaxLength(500)]
+        public string CaseList { get; set; } = string.Empty;
 
-            [ForeignKey(nameof(StudentEHRID))]
-            public virtual StudentEHR StudentEHR { get; set; }
-        }
+        [ForeignKey(nameof(StudentEHRID))]
+        public virtual StudentEHR StudentEHR { get; set; }
     }
 }

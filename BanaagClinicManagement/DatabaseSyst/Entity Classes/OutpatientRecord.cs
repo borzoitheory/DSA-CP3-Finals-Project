@@ -8,30 +8,27 @@ using System.Threading.Tasks;
 
 namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
 {
+    [Table("OutpatientRecords")]
     public class OutpatientRecord
     {
-        [Table("OutpatientRecords")]
-        public class OutpatientRecords
-        {
-            [Key]
-            [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
-            public int OutpatientRecordID { get; set; }
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public int OutpatientRecordID { get; set; }
 
-            public int? StudentEHRID { get; set; }
+        public int? StudentEHRID { get; set; }
 
-            public DateTime LogAt { get; set; }
+        public DateTime LogAt { get; set; }
 
-            [MaxLength(500)]
-            public string Description { get; set; } = string.Empty;
+        [MaxLength(500)]
+        public string Description { get; set; } = string.Empty;
 
-            [MaxLength(300)]
-            public string Diagnosis { get; set; } = string.Empty;
+        [MaxLength(300)]
+        public string Diagnosis { get; set; } = string.Empty;
 
-            [MaxLength(300)]
-            public string Medication { get; set; } = string.Empty;
+        [MaxLength(300)]
+        public string Medication { get; set; } = string.Empty;
 
-            [ForeignKey(nameof(StudentEHRID))]
-            public virtual StudentEHR StudentEHR { get; set; }
-        }
+        [ForeignKey(nameof(StudentEHRID))]
+        public virtual StudentEHR StudentEHR { get; set; }
     }
 }

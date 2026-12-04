@@ -8,24 +8,21 @@ using System.Threading.Tasks;
 
 namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
 {
+    [Table("Reminders")]
     public class Reminder
     {
-        [Table("Reminders")]
-        public class Reminders
-        {
-            [Key]
-            [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
-            public int ReminderID { get; set; }
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public int ReminderID { get; set; }
 
-            public int? EventID { get; set; }
+        public int? EventID { get; set; }
 
-            public DateTime RemindAt { get; set; }
+        public DateTime RemindAt { get; set; }
 
-            [MaxLength(100)]
-            public string MethodChoice { get; set; } = string.Empty;
+        [MaxLength(100)]
+        public string MethodChoice { get; set; } = string.Empty;
 
-            [ForeignKey(nameof(EventID))]
-            public virtual Event Event { get; set; }
-        }
+        [ForeignKey(nameof(EventID))]
+        public virtual Event Event { get; set; }
     }
 }

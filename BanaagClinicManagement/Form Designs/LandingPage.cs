@@ -1,4 +1,6 @@
-﻿using System;
+﻿using BanaagClinicManagement.DatabaseSyst.AppDbContext;
+using Microsoft.EntityFrameworkCore;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -55,9 +57,21 @@ namespace BanaagClinicManagement
             }
         }
 
-        private void panel6_Paint(object sender, PaintEventArgs e)
+        private async void LandingPage_Load(object sender, EventArgs e)
         {
-
+            try
+            {
+                using var db = new AppDbContext();
+                await db.Database.MigrateAsync();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    $"Failed to load student records: {ex.Message}",
+                    "Database Error",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
         }
     }
 }

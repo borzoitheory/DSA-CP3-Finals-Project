@@ -1,7 +1,8 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-Working on Database.
+feat: Added Migration, and scripts as a method that when implemented upon start, it loads the structure or model of the database.
+fixed: changed the sdk to newer version of .NET 8.0.100-preview.7.23376.3.
 
 
 ## Primary Intent

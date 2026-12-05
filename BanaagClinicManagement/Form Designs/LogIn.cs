@@ -55,9 +55,9 @@ namespace BanaagClinicManagement
         {
             txtUsername = usernameTextBox.Text;
             txtPassword = passwordTextBox.Text;
-
+            
             account = new Account(txtUsername, txtPassword);
-
+            
             foreach (Form form in Application.OpenForms)
             {
                 if (form is Dashboard)
@@ -164,10 +164,22 @@ namespace BanaagClinicManagement
         }  
         private void usernameTextBox_KeyPress(object sender, KeyEventArgs e)
         {
+            txtUsername = usernameTextBox.Text;
+            txtPassword = passwordTextBox.Text;
+
+            account = new Account(txtUsername, txtPassword);
             if (e.KeyCode == Keys.Enter)
             {
-                // YET TO BE FIXED
-                DashboardBtn(sender, e);
+                if(string.IsNullOrWhiteSpace(usernameTextBox.Text) || (account.Authenticate()))
+                {
+                    usernameTextBox.Focus();
+                    falseInputsLabel.Text = "Please enter correct username.";
+                }
+                else
+                {
+                    passwordTextBox.Focus();
+                }
+
                 e.SuppressKeyPress = true;
             }
         }

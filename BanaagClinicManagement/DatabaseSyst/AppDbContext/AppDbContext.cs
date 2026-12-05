@@ -237,7 +237,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
                     "DatabaseSyst", "Local", "Banaag_DB.mdf");
 
                 string connectionString =
-                    $@"Server=(localdb)\MSSQLLocalDB;AttachDbFilename={dbPath};Integrated Security=True;Connect Timeout=30;TrustServerCertificate=True;";
+                    "Server=(localdb)\\MSSQLLocalDB;Database=Banaag_DB;Trusted_Connection=True;TrustServerCertificate=True;";
 
                 optionsBuilder.UseSqlServer(connectionString);
             }

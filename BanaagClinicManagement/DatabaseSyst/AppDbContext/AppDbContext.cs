@@ -1,42 +1,33 @@
-﻿using BanaagClinicManagement.DatabaseSyst.Entity_Classes;
-using System;
-using System.Collections.Generic;
-using System.Data.Entity;
-using System.Data.Entity.Infrastructure;
-using Microsoft;
+﻿using System;
 using System.Linq;
-using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
+using Entity = BanaagClinicManagement.DatabaseSyst.Entity_Classes;
 
 namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
 {
     public class AppDbContext : DbContext
     {
-        public AppDbContext(DbContextOptions<AppDbContext> options): base(options)
-        {
-
-        }
-
-        public DbSet<Account> Accounts => Set<Account>();
-        public DbSet<StudentEHR> StudentEHRs => Set<StudentEHR>();
-        public DbSet<EmergencyPlan> EmergencyPlans => Set<EmergencyPlan>();
-        public DbSet<OutpatientRecord> OutpatientRecords => Set<OutpatientRecord>();
-        public DbSet<OperationRecord> OperationRecords => Set<OperationRecord>();
-        public DbSet<HospitalizationRecord> HospitalizationRecords => Set<HospitalizationRecord>();
-        public DbSet<MedicalHistory> MedicalHistories => Set<MedicalHistory>();
-        public DbSet<FamilyHistory> FamilyHistories => Set<FamilyHistory>();
-        public DbSet<MedicationBackground> MedicationBackgrounds => Set<MedicationBackground>();
-        public DbSet<Calendar> Calendars => Set<Calendar>();
-        public DbSet<Event> Events => Set<Event>();
-        public DbSet<Reminder> Reminders => Set<Reminder>();
-        public DbSet<Feedback> Feedbacks => Set<Feedback>();
-        public DbSet<Inventory> Inventories => Set<Inventory>();
-        public DbSet<Item> Items => Set<Item>();
-        public DbSet<Category> Categories => Set<Category>();
-        public DbSet<Supplier> Suppliers => Set<Supplier>();
-        public DbSet<Stock> Stocks => Set<Stock>();
-        public DbSet<Order> Orders => Set<Order>();
+        public DbSet<Entity.Account> Accounts => Set<Entity.Account>();
+        public DbSet<Entity.StudentEHR> StudentEHRs => Set<Entity.StudentEHR>();
+        public DbSet<Entity.EmergencyPlan> EmergencyPlans => Set<Entity.EmergencyPlan>();
+        public DbSet<Entity.OutpatientRecord> OutpatientRecords => Set<Entity.OutpatientRecord>();
+        public DbSet<Entity.OperationRecord> OperationRecords => Set<Entity.OperationRecord>();
+        public DbSet<Entity.HospitalizationRecord> HospitalizationRecords => Set<Entity.HospitalizationRecord>();
+        public DbSet<Entity.MedicalHistory> MedicalHistories => Set<Entity.MedicalHistory>();
+        public DbSet<Entity.FamilyHistory> FamilyHistories => Set<Entity.FamilyHistory>();
+        public DbSet<Entity.MedicationBackground> MedicationBackgrounds => Set<Entity.MedicationBackground>();
+        public DbSet<Entity.Calendar> Calendars => Set<Entity.Calendar>();
+        public DbSet<Entity.Event> Events => Set<Entity.Event>();
+        public DbSet<Entity.Reminder> Reminders => Set<Entity.Reminder>();
+        public DbSet<Entity.Feedback> Feedbacks => Set<Entity.Feedback>();
+        public DbSet<Entity.Inventory> Inventories => Set<Entity.Inventory>();
+        public DbSet<Entity.Item> Items => Set<Entity.Item>();
+        public DbSet<Entity.Category> Categories => Set<Entity.Category>();
+        public DbSet<Entity.Supplier> Suppliers => Set<Entity.Supplier>();
+        public DbSet<Entity.Stock> Stocks => Set<Entity.Stock>();
+        public DbSet<Entity.Order> Orders => Set<Entity.Order>();
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -50,7 +41,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
 
         private static void ConfigureAccount(ModelBuilder modelBuilder)
         {
-            modelBuilder.Entity<Account>(entity =>
+            modelBuilder.Entity<Entity.Account>(entity =>
             {
                 entity.HasIndex(e => e.UserName).IsUnique();
                 entity.HasQueryFilter(e => e.DeletedAt == null);
@@ -59,7 +50,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
 
         private static void ConfigureStudentEHR(ModelBuilder modelBuilder)
         {
-            modelBuilder.Entity<StudentEHR>(entity =>
+            modelBuilder.Entity<Entity.StudentEHR>(entity =>
             {
                 entity.HasMany(s => s.EmergencyPlans)
                       .WithOne(e => e.StudentEHR)
@@ -100,7 +91,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
 
         private static void ConfigureCalendarAndEvents(ModelBuilder modelBuilder)
         {
-            modelBuilder.Entity<Calendar>(entity =>
+            modelBuilder.Entity<Entity.Calendar>(entity =>
             {
                 entity.HasMany(c => c.Events)
                       .WithOne(e => e.Calendar)
@@ -108,7 +99,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
                       .OnDelete(DeleteBehavior.Cascade);
             });
 
-            modelBuilder.Entity<Event>(entity =>
+            modelBuilder.Entity<Entity.Event>(entity =>
             {
                 entity.HasMany(e => e.Reminders)
                       .WithOne(r => r.Event)
@@ -119,7 +110,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
 
         private static void ConfigureInventoryAndOrders(ModelBuilder modelBuilder)
         {
-            modelBuilder.Entity<Inventory>(entity =>
+            modelBuilder.Entity<Entity.Inventory>(entity =>
             {
                 entity.HasMany(inv => inv.Items)
                       .WithOne(item => item.Inventory)
@@ -127,7 +118,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
                       .OnDelete(DeleteBehavior.SetNull);
             });
 
-            modelBuilder.Entity<Category>(entity =>
+            modelBuilder.Entity<Entity.Category>(entity =>
             {
                 entity.HasMany(cat => cat.Items)
                       .WithOne(item => item.Category)
@@ -135,7 +126,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
                       .OnDelete(DeleteBehavior.SetNull);
             });
 
-            modelBuilder.Entity<Supplier>(entity =>
+            modelBuilder.Entity<Entity.Supplier>(entity =>
             {
                 entity.HasMany(sup => sup.Items)
                       .WithOne(item => item.Supplier)
@@ -148,7 +139,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
                       .OnDelete(DeleteBehavior.Restrict);
             });
 
-            modelBuilder.Entity<Item>(entity =>
+            modelBuilder.Entity<Entity.Item>(entity =>
             {
                 entity.Property(i => i.ItemUnitPrice)
                       .HasPrecision(18, 2);
@@ -181,7 +172,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
         {
             DateTime now = DateTime.UtcNow;
 
-            foreach (var entry in ChangeTracker.Entries<Account>())
+            foreach (var entry in ChangeTracker.Entries<Entity.Account>())
             {
                 if (entry.State == EntityState.Added)
                 {
@@ -194,7 +185,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
                 }
             }
 
-            foreach (var entry in ChangeTracker.Entries<Calendar>())
+            foreach (var entry in ChangeTracker.Entries<Entity.Calendar>())
             {
                 if (entry.State == EntityState.Added && entry.Entity.CreatedAt == default)
                 {
@@ -202,7 +193,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
                 }
             }
 
-            foreach (var entry in ChangeTracker.Entries<Event>())
+            foreach (var entry in ChangeTracker.Entries<Entity.Event>())
             {
                 if (entry.State == EntityState.Added)
                 {
@@ -215,7 +206,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
                 }
             }
 
-            foreach (var entry in ChangeTracker.Entries<Stock>())
+            foreach (var entry in ChangeTracker.Entries<Entity.Stock>())
             {
                 if (entry.State == EntityState.Added)
                 {
@@ -226,6 +217,29 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
                 {
                     entry.Entity.UpdatedAt = now;
                 }
+            }
+        }
+
+        public AppDbContext()
+        {
+        }
+
+        public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
+        {
+        }
+
+        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        {
+            if (!optionsBuilder.IsConfigured)
+            {
+                string dbPath = Path.Combine(
+                    AppContext.BaseDirectory,
+                    "DatabaseSyst", "Local", "Banaag_DB.mdf");
+
+                string connectionString =
+                    $@"Server=(localdb)\MSSQLLocalDB;AttachDbFilename={dbPath};Integrated Security=True;Connect Timeout=30;TrustServerCertificate=True;";
+
+                optionsBuilder.UseSqlServer(connectionString);
             }
         }
     }

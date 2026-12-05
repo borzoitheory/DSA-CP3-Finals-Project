@@ -8,25 +8,22 @@ using System.Threading.Tasks;
 
 namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
 {
+    [Table("MedicationBackgrounds")]
     public class MedicationBackground
     {
-        [Table("MedicationBackgrounds")]
-        public class MedicationBackgrounds
-        {
-            [Key]
-            [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
-            public int MedicationBackgroundID { get; set; }
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public int MedicationBackgroundID { get; set; }
 
-            public int? StudentEHRID { get; set; }
+        public int? StudentEHRID { get; set; }
 
-            [MaxLength(150)]
-            public string MedicationStatus { get; set; } = string.Empty;
+        [MaxLength(150)]
+        public string MedicationStatus { get; set; } = string.Empty;
 
-            [MaxLength(250)]
-            public string MedicationAllergy { get; set; } = string.Empty;
+        [MaxLength(250)]
+        public string MedicationAllergy { get; set; } = string.Empty;
 
-            [ForeignKey(nameof(StudentEHRID))]
-            public virtual StudentEHR StudentEHR { get; set; }
-        }
+        [ForeignKey(nameof(StudentEHRID))]
+        public virtual StudentEHR StudentEHR { get; set; }
     }
 }

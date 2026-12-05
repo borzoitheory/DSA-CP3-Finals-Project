@@ -31,198 +31,211 @@ namespace BanaagClinicManagement
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LandingPage));
-            this.panel6 = new System.Windows.Forms.Panel();
-            this.label6 = new System.Windows.Forms.Label();
-            this.pictureBox8 = new System.Windows.Forms.PictureBox();
-            this.pictureBox9 = new System.Windows.Forms.PictureBox();
-            this.panel7 = new System.Windows.Forms.Panel();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.panel8 = new System.Windows.Forms.Panel();
-            this.pictureBox5 = new System.Windows.Forms.PictureBox();
-            this.btnStudent = new System.Windows.Forms.Button();
-            this.panel9 = new System.Windows.Forms.Panel();
-            this.pictureBox6 = new System.Windows.Forms.PictureBox();
-            this.btnNurse = new System.Windows.Forms.Button();
-            this.panel6.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox9)).BeginInit();
-            this.panel7.SuspendLayout();
-            this.panel8.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
-            this.panel9.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
-            this.SuspendLayout();
+            panel6 = new Panel();
+            label6 = new Label();
+            pictureBox8 = new PictureBox();
+            pictureBox9 = new PictureBox();
+            panel7 = new Panel();
+            label4 = new Label();
+            label5 = new Label();
+            panel8 = new Panel();
+            pictureBox5 = new PictureBox();
+            btnStudent = new Button();
+            panel9 = new Panel();
+            pictureBox6 = new PictureBox();
+            btnNurse = new Button();
+            panel6.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
+            panel7.SuspendLayout();
+            panel8.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
+            panel9.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
+            SuspendLayout();
             // 
             // panel6
             // 
-            this.panel6.Controls.Add(this.label6);
-            this.panel6.Controls.Add(this.pictureBox8);
-            this.panel6.Controls.Add(this.pictureBox9);
-            this.panel6.Controls.Add(this.panel7);
-            this.panel6.Controls.Add(this.panel8);
-            this.panel6.Controls.Add(this.panel9);
-            this.panel6.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel6.Location = new System.Drawing.Point(0, 0);
-            this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(800, 545);
-            this.panel6.TabIndex = 21;
-            this.panel6.Paint += new System.Windows.Forms.PaintEventHandler(this.panel6_Paint);
+            panel6.Controls.Add(label6);
+            panel6.Controls.Add(pictureBox8);
+            panel6.Controls.Add(pictureBox9);
+            panel6.Controls.Add(panel7);
+            panel6.Controls.Add(panel8);
+            panel6.Controls.Add(panel9);
+            panel6.Dock = DockStyle.Fill;
+            panel6.Location = new Point(0, 0);
+            panel6.Margin = new Padding(4, 3, 4, 3);
+            panel6.Name = "panel6";
+            panel6.Size = new Size(933, 629);
+            panel6.TabIndex = 21;
             // 
             // label6
             // 
-            this.label6.AutoSize = true;
-            this.label6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label6.Font = new System.Drawing.Font("Montserrat", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = System.Drawing.SystemColors.Control;
-            this.label6.Location = new System.Drawing.Point(128, 24);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(174, 58);
-            this.label6.TabIndex = 24;
-            this.label6.Text = "Banaag";
+            label6.AutoSize = true;
+            label6.BackColor = Color.FromArgb(6, 32, 43);
+            label6.Font = new Font("Montserrat", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.ForeColor = SystemColors.Control;
+            label6.Location = new Point(149, 28);
+            label6.Margin = new Padding(4, 0, 4, 0);
+            label6.Name = "label6";
+            label6.Size = new Size(171, 51);
+            label6.TabIndex = 24;
+            label6.Text = "Banaag";
             // 
             // pictureBox8
             // 
-            this.pictureBox8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.pictureBox8.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox8.Image")));
-            this.pictureBox8.Location = new System.Drawing.Point(32, 8);
-            this.pictureBox8.Name = "pictureBox8";
-            this.pictureBox8.Size = new System.Drawing.Size(168, 80);
-            this.pictureBox8.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox8.TabIndex = 25;
-            this.pictureBox8.TabStop = false;
+            pictureBox8.BackColor = Color.FromArgb(6, 32, 43);
+            pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
+            pictureBox8.Location = new Point(37, 9);
+            pictureBox8.Margin = new Padding(4, 3, 4, 3);
+            pictureBox8.Name = "pictureBox8";
+            pictureBox8.Size = new Size(196, 92);
+            pictureBox8.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox8.TabIndex = 25;
+            pictureBox8.TabStop = false;
             // 
             // pictureBox9
             // 
-            this.pictureBox9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.pictureBox9.Location = new System.Drawing.Point(0, 0);
-            this.pictureBox9.Name = "pictureBox9";
-            this.pictureBox9.Size = new System.Drawing.Size(800, 88);
-            this.pictureBox9.TabIndex = 26;
-            this.pictureBox9.TabStop = false;
+            pictureBox9.BackColor = Color.FromArgb(6, 32, 43);
+            pictureBox9.Location = new Point(0, 0);
+            pictureBox9.Margin = new Padding(4, 3, 4, 3);
+            pictureBox9.Name = "pictureBox9";
+            pictureBox9.Size = new Size(933, 102);
+            pictureBox9.TabIndex = 26;
+            pictureBox9.TabStop = false;
             // 
             // panel7
             // 
-            this.panel7.Controls.Add(this.label4);
-            this.panel7.Controls.Add(this.label5);
-            this.panel7.Location = new System.Drawing.Point(248, 96);
-            this.panel7.Name = "panel7";
-            this.panel7.Size = new System.Drawing.Size(296, 112);
-            this.panel7.TabIndex = 16;
+            panel7.Controls.Add(label4);
+            panel7.Controls.Add(label5);
+            panel7.Location = new Point(289, 111);
+            panel7.Margin = new Padding(4, 3, 4, 3);
+            panel7.Name = "panel7";
+            panel7.Size = new Size(345, 129);
+            panel7.TabIndex = 16;
             // 
             // label4
             // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Montserrat ExtraBold", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(8, 8);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(288, 75);
-            this.label4.TabIndex = 5;
-            this.label4.Text = "Welcome!";
+            label4.AutoSize = true;
+            label4.Font = new Font("Montserrat ExtraBold", 36F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.Location = new Point(9, 9);
+            label4.Margin = new Padding(4, 0, 4, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(284, 66);
+            label4.TabIndex = 5;
+            label4.Text = "Welcome!";
             // 
             // label5
             // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(16, 80);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(269, 25);
-            this.label5.TabIndex = 2;
-            this.label5.Text = "Please select a role to continue";
+            label5.AutoSize = true;
+            label5.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.Location = new Point(19, 92);
+            label5.Margin = new Padding(4, 0, 4, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(267, 22);
+            label5.TabIndex = 2;
+            label5.Text = "Please select a role to continue";
             // 
             // panel8
             // 
-            this.panel8.Controls.Add(this.pictureBox5);
-            this.panel8.Controls.Add(this.btnStudent);
-            this.panel8.Location = new System.Drawing.Point(464, 224);
-            this.panel8.Name = "panel8";
-            this.panel8.Size = new System.Drawing.Size(144, 208);
-            this.panel8.TabIndex = 15;
+            panel8.Controls.Add(pictureBox5);
+            panel8.Controls.Add(btnStudent);
+            panel8.Location = new Point(541, 258);
+            panel8.Margin = new Padding(4, 3, 4, 3);
+            panel8.Name = "panel8";
+            panel8.Size = new Size(168, 240);
+            panel8.TabIndex = 15;
             // 
             // pictureBox5
             // 
-            this.pictureBox5.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox5.Image")));
-            this.pictureBox5.Location = new System.Drawing.Point(8, 8);
-            this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(128, 124);
-            this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox5.TabIndex = 7;
-            this.pictureBox5.TabStop = false;
+            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
+            pictureBox5.Location = new Point(9, 9);
+            pictureBox5.Margin = new Padding(4, 3, 4, 3);
+            pictureBox5.Name = "pictureBox5";
+            pictureBox5.Size = new Size(149, 143);
+            pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox5.TabIndex = 7;
+            pictureBox5.TabStop = false;
             // 
             // btnStudent
             // 
-            this.btnStudent.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(226)))), ((int)(((byte)(207)))));
-            this.btnStudent.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.btnStudent.FlatAppearance.BorderSize = 0;
-            this.btnStudent.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnStudent.Font = new System.Drawing.Font("Montserrat SemiBold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnStudent.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.btnStudent.Location = new System.Drawing.Point(8, 143);
-            this.btnStudent.Margin = new System.Windows.Forms.Padding(0);
-            this.btnStudent.Name = "btnStudent";
-            this.btnStudent.Size = new System.Drawing.Size(128, 55);
-            this.btnStudent.TabIndex = 3;
-            this.btnStudent.Text = "Student";
-            this.btnStudent.UseVisualStyleBackColor = false;
-            this.btnStudent.Click += new System.EventHandler(this.btnStudent_Click);
+            btnStudent.BackColor = Color.FromArgb(122, 226, 207);
+            btnStudent.BackgroundImageLayout = ImageLayout.None;
+            btnStudent.FlatAppearance.BorderSize = 0;
+            btnStudent.FlatStyle = FlatStyle.Flat;
+            btnStudent.Font = new Font("Montserrat SemiBold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnStudent.ForeColor = Color.FromArgb(6, 32, 43);
+            btnStudent.Location = new Point(9, 165);
+            btnStudent.Margin = new Padding(0);
+            btnStudent.Name = "btnStudent";
+            btnStudent.Size = new Size(149, 63);
+            btnStudent.TabIndex = 3;
+            btnStudent.Text = "Student";
+            btnStudent.UseVisualStyleBackColor = false;
+            btnStudent.Click += btnStudent_Click;
             // 
             // panel9
             // 
-            this.panel9.Controls.Add(this.pictureBox6);
-            this.panel9.Controls.Add(this.btnNurse);
-            this.panel9.Location = new System.Drawing.Point(184, 224);
-            this.panel9.Name = "panel9";
-            this.panel9.Size = new System.Drawing.Size(144, 208);
-            this.panel9.TabIndex = 14;
+            panel9.Controls.Add(pictureBox6);
+            panel9.Controls.Add(btnNurse);
+            panel9.Location = new Point(215, 258);
+            panel9.Margin = new Padding(4, 3, 4, 3);
+            panel9.Name = "panel9";
+            panel9.Size = new Size(168, 240);
+            panel9.TabIndex = 14;
             // 
             // pictureBox6
             // 
-            this.pictureBox6.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox6.Image")));
-            this.pictureBox6.InitialImage = null;
-            this.pictureBox6.Location = new System.Drawing.Point(8, 8);
-            this.pictureBox6.Name = "pictureBox6";
-            this.pictureBox6.Size = new System.Drawing.Size(130, 124);
-            this.pictureBox6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox6.TabIndex = 6;
-            this.pictureBox6.TabStop = false;
+            pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
+            pictureBox6.InitialImage = null;
+            pictureBox6.Location = new Point(9, 9);
+            pictureBox6.Margin = new Padding(4, 3, 4, 3);
+            pictureBox6.Name = "pictureBox6";
+            pictureBox6.Size = new Size(152, 143);
+            pictureBox6.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox6.TabIndex = 6;
+            pictureBox6.TabStop = false;
             // 
             // btnNurse
             // 
-            this.btnNurse.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(226)))), ((int)(((byte)(207)))));
-            this.btnNurse.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.btnNurse.FlatAppearance.BorderSize = 0;
-            this.btnNurse.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNurse.Font = new System.Drawing.Font("Montserrat SemiBold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnNurse.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.btnNurse.Location = new System.Drawing.Point(8, 143);
-            this.btnNurse.Name = "btnNurse";
-            this.btnNurse.Size = new System.Drawing.Size(130, 55);
-            this.btnNurse.TabIndex = 1;
-            this.btnNurse.Text = "Nurse";
-            this.btnNurse.UseVisualStyleBackColor = false;
-            this.btnNurse.Click += new System.EventHandler(this.btnNurse_Click);
+            btnNurse.BackColor = Color.FromArgb(122, 226, 207);
+            btnNurse.BackgroundImageLayout = ImageLayout.None;
+            btnNurse.FlatAppearance.BorderSize = 0;
+            btnNurse.FlatStyle = FlatStyle.Flat;
+            btnNurse.Font = new Font("Montserrat SemiBold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnNurse.ForeColor = Color.FromArgb(6, 32, 43);
+            btnNurse.Location = new Point(9, 165);
+            btnNurse.Margin = new Padding(4, 3, 4, 3);
+            btnNurse.Name = "btnNurse";
+            btnNurse.Size = new Size(152, 63);
+            btnNurse.TabIndex = 1;
+            btnNurse.Text = "Nurse";
+            btnNurse.UseVisualStyleBackColor = false;
+            btnNurse.Click += btnNurse_Click;
             // 
             // LandingPage
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 545);
-            this.Controls.Add(this.panel6);
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.Name = "LandingPage";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Banaag: Clinic Management System";
-            this.panel6.ResumeLayout(false);
-            this.panel6.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox9)).EndInit();
-            this.panel7.ResumeLayout(false);
-            this.panel7.PerformLayout();
-            this.panel8.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
-            this.panel9.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
-            this.ResumeLayout(false);
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(933, 629);
+            Controls.Add(panel6);
+            Icon = (Icon)resources.GetObject("$this.Icon");
+            Margin = new Padding(4, 3, 4, 3);
+            Name = "LandingPage";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Banaag: Clinic Management System";
+            Load += LandingPage_Load;
+            panel6.ResumeLayout(false);
+            panel6.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox9).EndInit();
+            panel7.ResumeLayout(false);
+            panel7.PerformLayout();
+            panel8.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
+            panel9.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
+            ResumeLayout(false);
 
         }
 

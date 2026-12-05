@@ -7,24 +7,21 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
-{
+
+{[Table("Inventories")]
     public class Inventory
     {
-        [Table("Inventories")]
-        public class Inventories
-        {
-            [Key]
-            [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
-            public int InventoryID { get; set; }
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public int InventoryID { get; set; }
 
-            [MaxLength(100)]
-            public string QuantityStatus { get; set; } = string.Empty;
+        [MaxLength(100)]
+        public string QuantityStatus { get; set; } = string.Empty;
 
-            public DateTime LogAt { get; set; }
+        public DateTime LogAt { get; set; }
 
-            public DateTime AccessedAt { get; set; }
+        public DateTime AccessedAt { get; set; }
 
-            public virtual ICollection<Item> Items { get; set; } = new List<Item>();
-        }
+        public virtual ICollection<Item> Items { get; set; } = new List<Item>();
     }
 }

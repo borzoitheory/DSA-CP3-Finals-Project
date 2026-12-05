@@ -8,28 +8,25 @@ using System.Threading.Tasks;
 
 namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
 {
+    [Table("Stocks")]
     public class Stock
     {
-        [Table("Stocks")]
-        public class Stocks
-        {
-            [Key]
-            [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
-            public int StockID { get; set; }
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public int StockID { get; set; }
 
-            public int? ItemID { get; set; }
+        public int? ItemID { get; set; }
 
-            public int ItemUnitInStock { get; set; }
+        public int ItemUnitInStock { get; set; }
 
-            [Column(TypeName = "date")]
-            public DateTime DateProcured { get; set; }
+        [Column(TypeName = "date")]
+        public DateTime DateProcured { get; set; }
 
-            public DateTime CreatedAt { get; set; }
+        public DateTime CreatedAt { get; set; }
 
-            public DateTime UpdatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
 
-            [ForeignKey(nameof(ItemID))]
-            public virtual Item Item { get; set; }
-        }
+        [ForeignKey(nameof(ItemID))]
+        public virtual Item Item { get; set; }
     }
 }

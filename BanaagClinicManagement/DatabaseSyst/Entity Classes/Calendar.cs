@@ -9,28 +9,26 @@ using System.Threading.Tasks;
 
 namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
 {
+    [Table("Calendars")]
     public class Calendar
     {
-        [Table("Calendars")]
-        public class Calendars
-        {
-            [Key]
-            [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
-            public int CalendarID { get; set; }
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public int CalendarID { get; set; }
 
-            [Required]
-            [MaxLength(150)]
-            public string Name { get; set; } = string.Empty;
+        [Required]
+        [MaxLength(150)]
+        public string Name { get; set; } = string.Empty;
 
-            [MaxLength(500)]
-            public string EventDescription { get; set; } = string.Empty;
+        [MaxLength(500)]
+        public string EventDescription { get; set; } = string.Empty;
 
-            public DateTime CreatedAt { get; set; }
+        public DateTime CreatedAt { get; set; }
 
-            [MaxLength(100)]
-            public string TimeZone { get; set; } = string.Empty;
+        [MaxLength(100)]
+        public string TimeZone { get; set; } = string.Empty;
 
-            public virtual ICollection<Event> Events { get; set; } = new List<Event>();
-        }
+        public virtual ICollection<Event> Events { get; set; } = new List<Event>();
+        
     }
 }

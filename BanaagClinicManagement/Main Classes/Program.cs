@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using BanaagClinicManagement.Main_Classes;
 
 namespace BanaagClinicManagement
 {
@@ -16,7 +17,7 @@ namespace BanaagClinicManagement
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new LandingPage());
+            Application.Run(new BanaagAppContext());
         }
     }
 }

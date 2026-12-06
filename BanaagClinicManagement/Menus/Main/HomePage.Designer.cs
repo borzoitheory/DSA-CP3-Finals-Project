@@ -99,7 +99,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Montserrat SemiBold", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.White;
-            label1.Location = new Point(28, 28);
+            label1.Location = new Point(28, 24);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(223, 51);

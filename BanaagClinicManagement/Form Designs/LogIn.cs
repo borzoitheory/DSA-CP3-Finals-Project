@@ -44,62 +44,45 @@ namespace BanaagClinicManagement
             this.passwordTextBox.TextChanged += new EventHandler(passwordTextBox_TextChanged);
         }
 
+        public enum LogInAction { None, GoToDashboard, GoToLandingPage, Exit }
+        public LogInAction NextAction { get; private set; } = LogInAction.Exit;
         private void LandingpageBtn(object sender, EventArgs e)
         {
-            LandingPage landingPage = new LandingPage();
-            this.Hide();
-            landingPage.Show();
+            NextAction = LogInAction.GoToLandingPage;
+            this.DialogResult = DialogResult.Cancel;
+            this.Close();
         }
 
         private void DashboardBtn(object sender, EventArgs e)
         {
             txtUsername = usernameTextBox.Text;
             txtPassword = passwordTextBox.Text;
-            
+
             account = new Account(txtUsername, txtPassword);
-            
-            foreach (Form form in Application.OpenForms)
-            {
-                if (form is Dashboard)
-                {
-                    form.BringToFront();
-
-                    if (account.Authenticate())
-                    {
-                        form.Show();
-                        this.Hide();
-                    }
-
-                    else
-                    {
-                        falseInputsLabel.Text = "Invalid username or password. first";
-                    }
-                    return;
-                }
-            }
 
             if (account.Authenticate())
             {
-                showForm();
+                NextAction = LogInAction.GoToDashboard;
+                this.DialogResult = DialogResult.OK;
+                this.Close();
             }
-
             else
             {
-                falseInputsLabel.Text = "Invalid username or password. last";
+                falseInputsLabel.Text = "Invalid username or password.";
             }
         }
 
-        private void showForm()
-        {
-            Dashboard dashBoard = new Dashboard();
-            this.Hide();
-            dashBoard.Show();
-        }
+        //private void showForm()
+        //{
+        //    Dashboard dashBoard = new Dashboard();
+        //    this.Hide();
+        //    dashBoard.Show();
+        //}
 
-        private void initialLoad(object sender, EventArgs e)
-        {
-            this.ActiveControl = null;
-        }
+        //private void initialLoad(object sender, EventArgs e)
+        //{
+        //    this.ActiveControl = null;
+        //}
 
         private void usernameTextBox_Enter(object sender, EventArgs e)
         {

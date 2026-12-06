@@ -73,12 +73,12 @@ namespace BanaagClinicManagement
             // 
             label6.AutoSize = true;
             label6.BackColor = Color.FromArgb(6, 32, 43);
-            label6.Font = new Font("Montserrat", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.Font = new Font("Montserrat", 56F, FontStyle.Bold);
             label6.ForeColor = SystemColors.Control;
-            label6.Location = new Point(149, 28);
+            label6.Location = new Point(376, 24);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
-            label6.Size = new Size(171, 51);
+            label6.Size = new Size(343, 103);
             label6.TabIndex = 24;
             label6.Text = "Banaag";
             // 
@@ -86,10 +86,10 @@ namespace BanaagClinicManagement
             // 
             pictureBox8.BackColor = Color.FromArgb(6, 32, 43);
             pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
-            pictureBox8.Location = new Point(37, 9);
+            pictureBox8.Location = new Point(160, 0);
             pictureBox8.Margin = new Padding(4, 3, 4, 3);
             pictureBox8.Name = "pictureBox8";
-            pictureBox8.Size = new Size(196, 92);
+            pictureBox8.Size = new Size(400, 136);
             pictureBox8.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox8.TabIndex = 25;
             pictureBox8.TabStop = false;
@@ -97,10 +97,10 @@ namespace BanaagClinicManagement
             // pictureBox9
             // 
             pictureBox9.BackColor = Color.FromArgb(6, 32, 43);
-            pictureBox9.Location = new Point(0, 0);
+            pictureBox9.Location = new Point(0, -8);
             pictureBox9.Margin = new Padding(4, 3, 4, 3);
             pictureBox9.Name = "pictureBox9";
-            pictureBox9.Size = new Size(933, 102);
+            pictureBox9.Size = new Size(933, 144);
             pictureBox9.TabIndex = 26;
             pictureBox9.TabStop = false;
             // 
@@ -108,10 +108,10 @@ namespace BanaagClinicManagement
             // 
             panel7.Controls.Add(label4);
             panel7.Controls.Add(label5);
-            panel7.Location = new Point(289, 111);
+            panel7.Location = new Point(304, 160);
             panel7.Margin = new Padding(4, 3, 4, 3);
             panel7.Name = "panel7";
-            panel7.Size = new Size(345, 129);
+            panel7.Size = new Size(303, 129);
             panel7.TabIndex = 16;
             // 
             // label4
@@ -140,7 +140,7 @@ namespace BanaagClinicManagement
             // 
             panel8.Controls.Add(pictureBox5);
             panel8.Controls.Add(btnStudent);
-            panel8.Location = new Point(541, 258);
+            panel8.Location = new Point(541, 307);
             panel8.Margin = new Padding(4, 3, 4, 3);
             panel8.Name = "panel8";
             panel8.Size = new Size(168, 240);
@@ -156,6 +156,7 @@ namespace BanaagClinicManagement
             pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox5.TabIndex = 7;
             pictureBox5.TabStop = false;
+            pictureBox5.Click += studentPictureBox_Click;
             // 
             // btnStudent
             // 
@@ -178,7 +179,7 @@ namespace BanaagClinicManagement
             // 
             panel9.Controls.Add(pictureBox6);
             panel9.Controls.Add(btnNurse);
-            panel9.Location = new Point(215, 258);
+            panel9.Location = new Point(215, 307);
             panel9.Margin = new Padding(4, 3, 4, 3);
             panel9.Name = "panel9";
             panel9.Size = new Size(168, 240);
@@ -195,6 +196,7 @@ namespace BanaagClinicManagement
             pictureBox6.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox6.TabIndex = 6;
             pictureBox6.TabStop = false;
+            pictureBox6.Click += nursePictureBox_Click;
             // 
             // btnNurse
             // 

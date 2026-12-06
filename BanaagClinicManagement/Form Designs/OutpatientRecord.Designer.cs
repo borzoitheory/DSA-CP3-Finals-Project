@@ -28,231 +28,250 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.btnBack = new System.Windows.Forms.Button();
-            this.label1 = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.label16 = new System.Windows.Forms.Label();
-            this.txtMedication = new System.Windows.Forms.TextBox();
-            this.label7 = new System.Windows.Forms.Label();
-            this.txtDiagnosis = new System.Windows.Forms.TextBox();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.txtID = new System.Windows.Forms.TextBox();
-            this.txtPatientName = new System.Windows.Forms.TextBox();
-            this.dateVisitLog = new System.Windows.Forms.DateTimePicker();
-            this.btnSubmitOPR = new System.Windows.Forms.Button();
-            this.label2 = new System.Windows.Forms.Label();
-            this.txtDescription = new System.Windows.Forms.TextBox();
-            this.panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            this.SuspendLayout();
+            panel1 = new Panel();
+            label2 = new Label();
+            txtDescription = new TextBox();
+            btnSubmitOPR = new Button();
+            dateVisitLog = new DateTimePicker();
+            label16 = new Label();
+            txtMedication = new TextBox();
+            label7 = new Label();
+            txtDiagnosis = new TextBox();
+            label5 = new Label();
+            label4 = new Label();
+            label3 = new Label();
+            txtID = new TextBox();
+            txtPatientName = new TextBox();
+            btnBack = new Button();
+            label1 = new Label();
+            pictureBox1 = new PictureBox();
+            panel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            SuspendLayout();
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(122)))), ((int)(((byte)(125)))));
-            this.panel1.Controls.Add(this.label2);
-            this.panel1.Controls.Add(this.txtDescription);
-            this.panel1.Controls.Add(this.btnSubmitOPR);
-            this.panel1.Controls.Add(this.dateVisitLog);
-            this.panel1.Controls.Add(this.label16);
-            this.panel1.Controls.Add(this.txtMedication);
-            this.panel1.Controls.Add(this.label7);
-            this.panel1.Controls.Add(this.txtDiagnosis);
-            this.panel1.Controls.Add(this.label5);
-            this.panel1.Controls.Add(this.label4);
-            this.panel1.Controls.Add(this.label3);
-            this.panel1.Controls.Add(this.txtID);
-            this.panel1.Controls.Add(this.txtPatientName);
-            this.panel1.Controls.Add(this.btnBack);
-            this.panel1.Controls.Add(this.label1);
-            this.panel1.Controls.Add(this.pictureBox1);
-            this.panel1.Location = new System.Drawing.Point(4, 4);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(917, 407);
-            this.panel1.TabIndex = 0;
-            this.panel1.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
-            // 
-            // btnBack
-            // 
-            this.btnBack.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(226)))), ((int)(((byte)(207)))));
-            this.btnBack.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.btnBack.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnBack.FlatAppearance.BorderSize = 0;
-            this.btnBack.Font = new System.Drawing.Font("Montserrat", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnBack.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.btnBack.Location = new System.Drawing.Point(32, 16);
-            this.btnBack.Name = "btnBack";
-            this.btnBack.Size = new System.Drawing.Size(48, 48);
-            this.btnBack.TabIndex = 5;
-            this.btnBack.Text = "<";
-            this.btnBack.UseVisualStyleBackColor = false;
-            this.btnBack.Click += new System.EventHandler(this.btnBack_Click);
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label1.Font = new System.Drawing.Font("Montserrat SemiBold", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.label1.Location = new System.Drawing.Point(88, 16);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(380, 58);
-            this.label1.TabIndex = 4;
-            this.label1.Text = "Outpatient Record";
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.pictureBox1.Location = new System.Drawing.Point(0, 0);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(1456, 80);
-            this.pictureBox1.TabIndex = 3;
-            this.pictureBox1.TabStop = false;
-            // 
-            // label16
-            // 
-            this.label16.AutoSize = true;
-            this.label16.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label16.ForeColor = System.Drawing.Color.White;
-            this.label16.Location = new System.Drawing.Point(18, 293);
-            this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(105, 25);
-            this.label16.TabIndex = 73;
-            this.label16.Text = "Medication";
-            // 
-            // txtMedication
-            // 
-            this.txtMedication.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtMedication.Location = new System.Drawing.Point(16, 318);
-            this.txtMedication.Name = "txtMedication";
-            this.txtMedication.Size = new System.Drawing.Size(381, 27);
-            this.txtMedication.TabIndex = 72;
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.ForeColor = System.Drawing.Color.White;
-            this.label7.Location = new System.Drawing.Point(16, 227);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(93, 25);
-            this.label7.TabIndex = 63;
-            this.label7.Text = "Diagnosis";
-            // 
-            // txtDiagnosis
-            // 
-            this.txtDiagnosis.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDiagnosis.Location = new System.Drawing.Point(16, 253);
-            this.txtDiagnosis.Name = "txtDiagnosis";
-            this.txtDiagnosis.Size = new System.Drawing.Size(890, 27);
-            this.txtDiagnosis.TabIndex = 62;
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.White;
-            this.label5.Location = new System.Drawing.Point(573, 92);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(52, 25);
-            this.label5.TabIndex = 61;
-            this.label5.Text = "Date";
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.White;
-            this.label4.Location = new System.Drawing.Point(296, 92);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(229, 25);
-            this.label4.TabIndex = 60;
-            this.label4.Text = "Student / Employee ID No.";
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(14, 91);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(128, 25);
-            this.label3.TabIndex = 59;
-            this.label3.Text = "Patient Name";
-            // 
-            // txtID
-            // 
-            this.txtID.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtID.Location = new System.Drawing.Point(296, 118);
-            this.txtID.Name = "txtID";
-            this.txtID.Size = new System.Drawing.Size(256, 27);
-            this.txtID.TabIndex = 57;
-            // 
-            // txtPatientName
-            // 
-            this.txtPatientName.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPatientName.Location = new System.Drawing.Point(16, 117);
-            this.txtPatientName.Name = "txtPatientName";
-            this.txtPatientName.Size = new System.Drawing.Size(256, 27);
-            this.txtPatientName.TabIndex = 56;
-            // 
-            // dateVisitLog
-            // 
-            this.dateVisitLog.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateVisitLog.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateVisitLog.Location = new System.Drawing.Point(578, 118);
-            this.dateVisitLog.Name = "dateVisitLog";
-            this.dateVisitLog.Size = new System.Drawing.Size(328, 27);
-            this.dateVisitLog.TabIndex = 76;
-            // 
-            // btnSubmitOPR
-            // 
-            this.btnSubmitOPR.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(226)))), ((int)(((byte)(207)))));
-            this.btnSubmitOPR.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.btnSubmitOPR.FlatAppearance.BorderSize = 0;
-            this.btnSubmitOPR.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSubmitOPR.Font = new System.Drawing.Font("Montserrat SemiBold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSubmitOPR.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.btnSubmitOPR.Location = new System.Drawing.Point(744, 339);
-            this.btnSubmitOPR.Name = "btnSubmitOPR";
-            this.btnSubmitOPR.Size = new System.Drawing.Size(162, 55);
-            this.btnSubmitOPR.TabIndex = 101;
-            this.btnSubmitOPR.Text = "Submit";
-            this.btnSubmitOPR.UseVisualStyleBackColor = false;
+            panel1.BackColor = Color.FromArgb(7, 122, 125);
+            panel1.Controls.Add(label2);
+            panel1.Controls.Add(txtDescription);
+            panel1.Controls.Add(btnSubmitOPR);
+            panel1.Controls.Add(dateVisitLog);
+            panel1.Controls.Add(label16);
+            panel1.Controls.Add(txtMedication);
+            panel1.Controls.Add(label7);
+            panel1.Controls.Add(txtDiagnosis);
+            panel1.Controls.Add(label5);
+            panel1.Controls.Add(label4);
+            panel1.Controls.Add(label3);
+            panel1.Controls.Add(txtID);
+            panel1.Controls.Add(txtPatientName);
+            panel1.Controls.Add(btnBack);
+            panel1.Controls.Add(label1);
+            panel1.Controls.Add(pictureBox1);
+            panel1.Location = new Point(5, 5);
+            panel1.Margin = new Padding(4, 3, 4, 3);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(1195, 571);
+            panel1.TabIndex = 0;
+            panel1.Paint += panel1_Paint;
             // 
             // label2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(16, 159);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(108, 25);
-            this.label2.TabIndex = 103;
-            this.label2.Text = "Description";
+            label2.AutoSize = true;
+            label2.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.ForeColor = Color.White;
+            label2.Location = new Point(48, 208);
+            label2.Margin = new Padding(4, 0, 4, 0);
+            label2.Name = "label2";
+            label2.Size = new Size(106, 22);
+            label2.TabIndex = 103;
+            label2.Text = "Description";
             // 
             // txtDescription
             // 
-            this.txtDescription.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDescription.Location = new System.Drawing.Point(16, 185);
-            this.txtDescription.Name = "txtDescription";
-            this.txtDescription.Size = new System.Drawing.Size(890, 27);
-            this.txtDescription.TabIndex = 102;
+            txtDescription.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtDescription.Location = new Point(56, 238);
+            txtDescription.Margin = new Padding(4, 3, 4, 3);
+            txtDescription.Multiline = true;
+            txtDescription.Name = "txtDescription";
+            txtDescription.Size = new Size(1112, 51);
+            txtDescription.TabIndex = 102;
+            // 
+            // btnSubmitOPR
+            // 
+            btnSubmitOPR.BackColor = Color.FromArgb(122, 226, 207);
+            btnSubmitOPR.BackgroundImageLayout = ImageLayout.None;
+            btnSubmitOPR.FlatAppearance.BorderSize = 0;
+            btnSubmitOPR.FlatStyle = FlatStyle.Flat;
+            btnSubmitOPR.Font = new Font("Montserrat SemiBold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSubmitOPR.ForeColor = Color.FromArgb(6, 32, 43);
+            btnSubmitOPR.Location = new Point(976, 464);
+            btnSubmitOPR.Margin = new Padding(4, 3, 4, 3);
+            btnSubmitOPR.Name = "btnSubmitOPR";
+            btnSubmitOPR.Size = new Size(189, 63);
+            btnSubmitOPR.TabIndex = 101;
+            btnSubmitOPR.Text = "Submit";
+            btnSubmitOPR.UseVisualStyleBackColor = false;
+            // 
+            // dateVisitLog
+            // 
+            dateVisitLog.CalendarFont = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dateVisitLog.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dateVisitLog.Location = new Point(744, 161);
+            dateVisitLog.Margin = new Padding(4, 3, 4, 3);
+            dateVisitLog.Name = "dateVisitLog";
+            dateVisitLog.Size = new Size(424, 27);
+            dateVisitLog.TabIndex = 76;
+            // 
+            // label16
+            // 
+            label16.AutoSize = true;
+            label16.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label16.ForeColor = Color.White;
+            label16.Location = new Point(56, 400);
+            label16.Margin = new Padding(4, 0, 4, 0);
+            label16.Name = "label16";
+            label16.Size = new Size(103, 22);
+            label16.TabIndex = 73;
+            label16.Text = "Medication";
+            // 
+            // txtMedication
+            // 
+            txtMedication.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtMedication.Location = new Point(54, 429);
+            txtMedication.Margin = new Padding(4, 3, 4, 3);
+            txtMedication.Name = "txtMedication";
+            txtMedication.Size = new Size(466, 27);
+            txtMedication.TabIndex = 72;
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label7.ForeColor = Color.White;
+            label7.Location = new Point(56, 312);
+            label7.Margin = new Padding(4, 0, 4, 0);
+            label7.Name = "label7";
+            label7.Size = new Size(91, 22);
+            label7.TabIndex = 63;
+            label7.Text = "Diagnosis";
+            // 
+            // txtDiagnosis
+            // 
+            txtDiagnosis.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtDiagnosis.Location = new Point(56, 342);
+            txtDiagnosis.Margin = new Padding(4, 3, 4, 3);
+            txtDiagnosis.Name = "txtDiagnosis";
+            txtDiagnosis.Size = new Size(1112, 27);
+            txtDiagnosis.TabIndex = 62;
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.White;
+            label5.Location = new Point(738, 131);
+            label5.Margin = new Padding(4, 0, 4, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(50, 22);
+            label5.TabIndex = 61;
+            label5.Text = "Date";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.White;
+            label4.Location = new Point(398, 131);
+            label4.Margin = new Padding(4, 0, 4, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(227, 22);
+            label4.TabIndex = 60;
+            label4.Text = "Student / Employee ID No.";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.White;
+            label3.Location = new Point(48, 130);
+            label3.Margin = new Padding(4, 0, 4, 0);
+            label3.Name = "label3";
+            label3.Size = new Size(126, 22);
+            label3.TabIndex = 59;
+            label3.Text = "Patient Name";
+            // 
+            // txtID
+            // 
+            txtID.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtID.Location = new Point(398, 161);
+            txtID.Margin = new Padding(4, 3, 4, 3);
+            txtID.Name = "txtID";
+            txtID.Size = new Size(298, 27);
+            txtID.TabIndex = 57;
+            // 
+            // txtPatientName
+            // 
+            txtPatientName.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtPatientName.Location = new Point(51, 160);
+            txtPatientName.Margin = new Padding(4, 3, 4, 3);
+            txtPatientName.Name = "txtPatientName";
+            txtPatientName.Size = new Size(298, 27);
+            txtPatientName.TabIndex = 56;
+            // 
+            // btnBack
+            // 
+            btnBack.BackColor = Color.FromArgb(122, 226, 207);
+            btnBack.BackgroundImageLayout = ImageLayout.None;
+            btnBack.Cursor = Cursors.Hand;
+            btnBack.FlatAppearance.BorderSize = 0;
+            btnBack.Font = new Font("Montserrat", 21.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnBack.ForeColor = Color.FromArgb(6, 32, 43);
+            btnBack.Location = new Point(37, 18);
+            btnBack.Margin = new Padding(4, 3, 4, 3);
+            btnBack.Name = "btnBack";
+            btnBack.Size = new Size(56, 55);
+            btnBack.TabIndex = 5;
+            btnBack.Text = "<";
+            btnBack.UseVisualStyleBackColor = false;
+            btnBack.Click += btnBack_Click;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = Color.FromArgb(6, 32, 43);
+            label1.Font = new Font("Montserrat SemiBold", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = SystemColors.ButtonFace;
+            label1.Location = new Point(103, 18);
+            label1.Margin = new Padding(4, 0, 4, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(377, 51);
+            label1.TabIndex = 4;
+            label1.Text = "Outpatient Record";
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.FromArgb(6, 32, 43);
+            pictureBox1.Location = new Point(0, 0);
+            pictureBox1.Margin = new Padding(4, 3, 4, 3);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(1200, 92);
+            pictureBox1.TabIndex = 3;
+            pictureBox1.TabStop = false;
             // 
             // OutpatientRecord
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(927, 415);
-            this.Controls.Add(this.panel1);
-            this.Name = "OutpatientRecord";
-            this.Text = "Outpatient Record";
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            this.ResumeLayout(false);
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(1205, 582);
+            Controls.Add(panel1);
+            Margin = new Padding(4, 3, 4, 3);
+            Name = "OutpatientRecord";
+            Text = "Outpatient Record";
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ResumeLayout(false);
 
         }
 

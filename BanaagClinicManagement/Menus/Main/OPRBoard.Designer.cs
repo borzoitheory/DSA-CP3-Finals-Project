@@ -32,9 +32,9 @@
             label1 = new Label();
             flowLayoutPanel1 = new FlowLayoutPanel();
             panel2 = new Panel();
-            button1 = new Button();
-            textBox1 = new TextBox();
             panel1 = new Panel();
+            textBox1 = new TextBox();
+            button1 = new Button();
             flowLayoutPanel1.SuspendLayout();
             panel2.SuspendLayout();
             panel1.SuspendLayout();
@@ -54,7 +54,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Montserrat SemiBold", 27.75F, FontStyle.Bold);
             label1.ForeColor = Color.White;
-            label1.Location = new Point(19, 18);
+            label1.Location = new Point(28, 24);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
             label1.Size = new Size(407, 51);
@@ -83,6 +83,25 @@
             panel2.Size = new Size(1368, 98);
             panel2.TabIndex = 0;
             // 
+            // panel1
+            // 
+            panel1.Controls.Add(textBox1);
+            panel1.Location = new Point(784, 28);
+            panel1.Margin = new Padding(5);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(441, 53);
+            panel1.TabIndex = 7;
+            // 
+            // textBox1
+            // 
+            textBox1.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox1.Location = new Point(9, 12);
+            textBox1.Margin = new Padding(5);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(419, 26);
+            textBox1.TabIndex = 0;
+            textBox1.Text = "Search by name or ID no.";
+            // 
             // button1
             // 
             button1.FlatStyle = FlatStyle.Popup;
@@ -95,25 +114,6 @@
             button1.TabIndex = 6;
             button1.Text = "[enterSearch]";
             button1.UseVisualStyleBackColor = true;
-            // 
-            // textBox1
-            // 
-            textBox1.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(9, 12);
-            textBox1.Margin = new Padding(5);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(419, 26);
-            textBox1.TabIndex = 0;
-            textBox1.Text = "Search by name or ID no.";
-            // 
-            // panel1
-            // 
-            panel1.Controls.Add(textBox1);
-            panel1.Location = new Point(784, 28);
-            panel1.Margin = new Padding(5);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(441, 53);
-            panel1.TabIndex = 7;
             // 
             // OPRBoard
             // 

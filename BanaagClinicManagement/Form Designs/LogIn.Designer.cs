@@ -29,149 +29,160 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LogIn));
-            this.usernameTextBox = new System.Windows.Forms.TextBox();
-            this.label1 = new System.Windows.Forms.Label();
-            this.dashBoardBtn = new System.Windows.Forms.Button();
-            this.label2 = new System.Windows.Forms.Label();
-            this.passwordTextBox = new System.Windows.Forms.TextBox();
-            this.btnBack = new System.Windows.Forms.Button();
-            this.label3 = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
-            this.falseInputsLabel = new System.Windows.Forms.Label();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
-            this.SuspendLayout();
+            usernameTextBox = new TextBox();
+            label1 = new Label();
+            dashBoardBtn = new Button();
+            label2 = new Label();
+            passwordTextBox = new TextBox();
+            btnBack = new Button();
+            label3 = new Label();
+            pictureBox1 = new PictureBox();
+            pictureBox2 = new PictureBox();
+            falseInputsLabel = new Label();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            SuspendLayout();
             // 
             // usernameTextBox
             // 
-            this.usernameTextBox.Font = new System.Drawing.Font("Montserrat", 9.749999F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.usernameTextBox.Location = new System.Drawing.Point(192, 192);
-            this.usernameTextBox.Name = "usernameTextBox";
-            this.usernameTextBox.Size = new System.Drawing.Size(368, 23);
-            this.usernameTextBox.TabIndex = 0;
+            usernameTextBox.Font = new Font("Montserrat", 12F);
+            usernameTextBox.Location = new Point(224, 222);
+            usernameTextBox.Margin = new Padding(4, 3, 4, 3);
+            usernameTextBox.Name = "usernameTextBox";
+            usernameTextBox.Size = new Size(429, 27);
+            usernameTextBox.TabIndex = 0;
             // 
             // label1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Montserrat SemiBold", 12.25F, System.Drawing.FontStyle.Bold);
-            this.label1.Location = new System.Drawing.Point(192, 160);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(101, 24);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "Username";
+            label1.AutoSize = true;
+            label1.Font = new Font("Montserrat SemiBold", 12.25F, FontStyle.Bold);
+            label1.Location = new Point(224, 185);
+            label1.Margin = new Padding(4, 0, 4, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(101, 24);
+            label1.TabIndex = 1;
+            label1.Text = "Username";
             // 
             // dashBoardBtn
             // 
-            this.dashBoardBtn.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(226)))), ((int)(((byte)(207)))));
-            this.dashBoardBtn.Font = new System.Drawing.Font("Montserrat", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dashBoardBtn.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.dashBoardBtn.Location = new System.Drawing.Point(456, 336);
-            this.dashBoardBtn.Name = "dashBoardBtn";
-            this.dashBoardBtn.Size = new System.Drawing.Size(104, 48);
-            this.dashBoardBtn.TabIndex = 2;
-            this.dashBoardBtn.Text = "Enter";
-            this.dashBoardBtn.UseVisualStyleBackColor = false;
-            this.dashBoardBtn.Click += new System.EventHandler(this.DashboardBtn);
+            dashBoardBtn.BackColor = Color.FromArgb(122, 226, 207);
+            dashBoardBtn.Font = new Font("Montserrat", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dashBoardBtn.ForeColor = Color.FromArgb(6, 32, 43);
+            dashBoardBtn.Location = new Point(532, 388);
+            dashBoardBtn.Margin = new Padding(4, 3, 4, 3);
+            dashBoardBtn.Name = "dashBoardBtn";
+            dashBoardBtn.Size = new Size(121, 55);
+            dashBoardBtn.TabIndex = 2;
+            dashBoardBtn.Text = "Enter";
+            dashBoardBtn.UseVisualStyleBackColor = false;
+            dashBoardBtn.Click += DashboardBtn;
             // 
             // label2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Montserrat SemiBold", 12.25F, System.Drawing.FontStyle.Bold);
-            this.label2.Location = new System.Drawing.Point(192, 248);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(96, 24);
-            this.label2.TabIndex = 4;
-            this.label2.Text = "Password";
+            label2.AutoSize = true;
+            label2.Font = new Font("Montserrat SemiBold", 12.25F, FontStyle.Bold);
+            label2.Location = new Point(224, 286);
+            label2.Margin = new Padding(4, 0, 4, 0);
+            label2.Name = "label2";
+            label2.Size = new Size(96, 24);
+            label2.TabIndex = 4;
+            label2.Text = "Password";
             // 
             // passwordTextBox
             // 
-            this.passwordTextBox.Font = new System.Drawing.Font("Montserrat", 9.749999F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.passwordTextBox.Location = new System.Drawing.Point(192, 280);
-            this.passwordTextBox.Name = "passwordTextBox";
-            this.passwordTextBox.Size = new System.Drawing.Size(368, 23);
-            this.passwordTextBox.TabIndex = 3;
-            this.passwordTextBox.KeyDown += new System.Windows.Forms.KeyEventHandler(this.passwordTextBox_Keydown);
+            passwordTextBox.Font = new Font("Montserrat", 12F);
+            passwordTextBox.Location = new Point(224, 323);
+            passwordTextBox.Margin = new Padding(4, 3, 4, 3);
+            passwordTextBox.Name = "passwordTextBox";
+            passwordTextBox.Size = new Size(429, 27);
+            passwordTextBox.TabIndex = 3;
+            passwordTextBox.KeyDown += passwordTextBox_Keydown;
             // 
             // btnBack
             // 
-            this.btnBack.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(226)))), ((int)(((byte)(207)))));
-            this.btnBack.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.btnBack.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnBack.FlatAppearance.BorderSize = 0;
-            this.btnBack.Font = new System.Drawing.Font("Montserrat", 21.75F, System.Drawing.FontStyle.Bold);
-            this.btnBack.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.btnBack.Location = new System.Drawing.Point(32, 16);
-            this.btnBack.Name = "btnBack";
-            this.btnBack.Size = new System.Drawing.Size(48, 48);
-            this.btnBack.TabIndex = 7;
-            this.btnBack.Text = "<";
-            this.btnBack.UseVisualStyleBackColor = false;
-            this.btnBack.Click += new System.EventHandler(this.LandingpageBtn);
+            btnBack.BackColor = Color.FromArgb(122, 226, 207);
+            btnBack.BackgroundImageLayout = ImageLayout.None;
+            btnBack.Cursor = Cursors.Hand;
+            btnBack.FlatAppearance.BorderSize = 0;
+            btnBack.Font = new Font("Montserrat", 21.75F, FontStyle.Bold);
+            btnBack.ForeColor = Color.FromArgb(6, 32, 43);
+            btnBack.Location = new Point(37, 18);
+            btnBack.Margin = new Padding(4, 3, 4, 3);
+            btnBack.Name = "btnBack";
+            btnBack.Size = new Size(56, 55);
+            btnBack.TabIndex = 7;
+            btnBack.Text = "<";
+            btnBack.UseVisualStyleBackColor = false;
+            btnBack.Click += LandingpageBtn;
             // 
             // label3
             // 
-            this.label3.AutoSize = true;
-            this.label3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label3.Font = new System.Drawing.Font("Montserrat SemiBold", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.label3.Location = new System.Drawing.Point(88, 16);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(141, 51);
-            this.label3.TabIndex = 6;
-            this.label3.Text = "Log In";
+            label3.AutoSize = true;
+            label3.BackColor = Color.FromArgb(6, 32, 43);
+            label3.Font = new Font("Montserrat SemiBold", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = SystemColors.ButtonFace;
+            label3.Location = new Point(103, 18);
+            label3.Margin = new Padding(4, 0, 4, 0);
+            label3.Name = "label3";
+            label3.Size = new Size(141, 51);
+            label3.TabIndex = 6;
+            label3.Text = "Log In";
             // 
             // pictureBox1
             // 
-            this.pictureBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.pictureBox1.Location = new System.Drawing.Point(0, 0);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(800, 80);
-            this.pictureBox1.TabIndex = 5;
-            this.pictureBox1.TabStop = false;
+            pictureBox1.BackColor = Color.FromArgb(6, 32, 43);
+            pictureBox1.Location = new Point(0, 0);
+            pictureBox1.Margin = new Padding(4, 3, 4, 3);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(933, 92);
+            pictureBox1.TabIndex = 5;
+            pictureBox1.TabStop = false;
             // 
             // pictureBox2
             // 
-            this.pictureBox2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.pictureBox2.Location = new System.Drawing.Point(0, 488);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(800, 64);
-            this.pictureBox2.TabIndex = 8;
-            this.pictureBox2.TabStop = false;
+            pictureBox2.BackColor = Color.FromArgb(6, 32, 43);
+            pictureBox2.Location = new Point(0, 563);
+            pictureBox2.Margin = new Padding(4, 3, 4, 3);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(933, 74);
+            pictureBox2.TabIndex = 8;
+            pictureBox2.TabStop = false;
             // 
             // falseInputsLabel
             // 
-            this.falseInputsLabel.AutoSize = true;
-            this.falseInputsLabel.Font = new System.Drawing.Font("Montserrat SemiBold", 9F, System.Drawing.FontStyle.Bold);
-            this.falseInputsLabel.ForeColor = System.Drawing.Color.Tomato;
-            this.falseInputsLabel.Location = new System.Drawing.Point(192, 312);
-            this.falseInputsLabel.Name = "falseInputsLabel";
-            this.falseInputsLabel.Size = new System.Drawing.Size(0, 16);
-            this.falseInputsLabel.TabIndex = 9;
+            falseInputsLabel.AutoSize = true;
+            falseInputsLabel.Font = new Font("Montserrat SemiBold", 9F, FontStyle.Bold);
+            falseInputsLabel.ForeColor = Color.Tomato;
+            falseInputsLabel.Location = new Point(232, 368);
+            falseInputsLabel.Margin = new Padding(4, 0, 4, 0);
+            falseInputsLabel.Name = "falseInputsLabel";
+            falseInputsLabel.Size = new Size(0, 16);
+            falseInputsLabel.TabIndex = 9;
             // 
             // LogIn
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 545);
-            this.Controls.Add(this.falseInputsLabel);
-            this.Controls.Add(this.pictureBox2);
-            this.Controls.Add(this.btnBack);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.pictureBox1);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.passwordTextBox);
-            this.Controls.Add(this.dashBoardBtn);
-            this.Controls.Add(this.label1);
-            this.Controls.Add(this.usernameTextBox);
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.Name = "LogIn";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Log In";
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(933, 629);
+            Controls.Add(falseInputsLabel);
+            Controls.Add(pictureBox2);
+            Controls.Add(btnBack);
+            Controls.Add(label3);
+            Controls.Add(pictureBox1);
+            Controls.Add(label2);
+            Controls.Add(passwordTextBox);
+            Controls.Add(dashBoardBtn);
+            Controls.Add(label1);
+            Controls.Add(usernameTextBox);
+            Icon = (Icon)resources.GetObject("$this.Icon");
+            Margin = new Padding(4, 3, 4, 3);
+            Name = "LogIn";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Log In";
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

@@ -1,14 +1,17 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-fixed: the login form to focus on the correct text box when the user presses enter and the username is empty or incorrect.
-feat and style: added rounded corners to the panels in the home page for a more modern and visually appealing design. started implementing similar design of emplanboard to the home page.
-
+fixed: flow and navigation; reason is the forms that are hidden are still running when you close the current shown form.
+feat: created a class for the said navigation;
+modified the logics in the button events;
+added bevel or round corners in the image (picture box) in the dashboard form;
+minor edits in UI designs sa UserControls of mainPanel;
+docs: added few comments regarding the class itself and the methods.
 
 ## Primary Intent
 - [x] **feat** (New feature)
 - [x] **fix** (Bug fix)
-- [ ] **docs** (Documentation)
+- [x] **docs** (Documentation)
 - [x] **style** (Formatting)
 - [ ] **refactor** (Code improvement)
 - [ ] **test** (Tests)
@@ -16,7 +19,7 @@ feat and style: added rounded corners to the panels in the home page for a more 
 
 ## Mixed Changes (If applicable)
 - [x] Includes minor fixes
-- [ ] Includes documentation updates
+- [x] Includes documentation updates
 - [ ] Includes styling cleanup
 - [ ] Includes code improvement
 

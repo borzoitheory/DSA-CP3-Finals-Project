@@ -206,7 +206,6 @@
             this.label1.Size = new System.Drawing.Size(408, 58);
             this.label1.TabIndex = 1;
             this.label1.Text = "Health Record Form";
-            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // btnBack
             // 
@@ -294,7 +293,6 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(1413, 397);
             this.panel1.TabIndex = 0;
-            this.panel1.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
             // 
             // label55
             // 
@@ -419,7 +417,6 @@
             this.label34.Size = new System.Drawing.Size(137, 25);
             this.label34.TabIndex = 42;
             this.label34.Text = "Blood Pressure";
-            this.label34.Click += new System.EventHandler(this.label34_Click);
             // 
             // textBox1
             // 
@@ -439,7 +436,6 @@
             this.label35.Size = new System.Drawing.Size(106, 25);
             this.label35.TabIndex = 40;
             this.label35.Text = "Blood Type";
-            this.label35.Click += new System.EventHandler(this.label35_Click);
             // 
             // label33
             // 
@@ -487,7 +483,6 @@
             this.label11.Size = new System.Drawing.Size(59, 25);
             this.label11.TabIndex = 35;
             this.label11.Text = "[AGE]";
-            this.label11.Click += new System.EventHandler(this.label11_Click);
             // 
             // label31
             // 
@@ -499,7 +494,6 @@
             this.label31.Size = new System.Drawing.Size(45, 25);
             this.label31.TabIndex = 35;
             this.label31.Text = "Age";
-            this.label31.Click += new System.EventHandler(this.label31_Click);
             // 
             // label29
             // 
@@ -595,7 +589,6 @@
             this.label18.Size = new System.Drawing.Size(260, 25);
             this.label18.TabIndex = 33;
             this.label18.Text = "Parent / Guardian Contact No.";
-            this.label18.Click += new System.EventHandler(this.label18_Click);
             // 
             // textBox8
             // 
@@ -615,7 +608,6 @@
             this.label17.Size = new System.Drawing.Size(222, 25);
             this.label17.TabIndex = 31;
             this.label17.Text = "Parents / Guardian Name";
-            this.label17.Click += new System.EventHandler(this.label17_Click);
             // 
             // textBox7
             // 
@@ -635,7 +627,6 @@
             this.label16.Size = new System.Drawing.Size(185, 25);
             this.label16.TabIndex = 29;
             this.label16.Text = "Personal Contact No.";
-            this.label16.Click += new System.EventHandler(this.label16_Click);
             // 
             // textBox6
             // 
@@ -655,7 +646,6 @@
             this.label13.Size = new System.Drawing.Size(110, 25);
             this.label13.TabIndex = 23;
             this.label13.Text = "Weight (kg)";
-            this.label13.Click += new System.EventHandler(this.label13_Click);
             // 
             // textBox3
             // 
@@ -675,7 +665,6 @@
             this.label12.Size = new System.Drawing.Size(111, 25);
             this.label12.TabIndex = 21;
             this.label12.Text = "Height (cm)";
-            this.label12.Click += new System.EventHandler(this.label12_Click);
             // 
             // textBox2
             // 
@@ -752,7 +741,6 @@
             this.label9.Size = new System.Drawing.Size(41, 25);
             this.label9.TabIndex = 15;
             this.label9.Text = "Sex";
-            this.label9.Click += new System.EventHandler(this.label9_Click);
             // 
             // radioButton2
             // 
@@ -766,7 +754,6 @@
             this.radioButton2.TabStop = true;
             this.radioButton2.Text = "Female";
             this.radioButton2.UseVisualStyleBackColor = true;
-            this.radioButton2.CheckedChanged += new System.EventHandler(this.radioButton2_CheckedChanged);
             // 
             // radioButton1
             // 
@@ -780,7 +767,6 @@
             this.radioButton1.TabStop = true;
             this.radioButton1.Text = "Male";
             this.radioButton1.UseVisualStyleBackColor = true;
-            this.radioButton1.CheckedChanged += new System.EventHandler(this.radioButton1_CheckedChanged);
             // 
             // label8
             // 
@@ -792,7 +778,6 @@
             this.label8.Size = new System.Drawing.Size(118, 25);
             this.label8.TabIndex = 12;
             this.label8.Text = "Date of Birth";
-            this.label8.Click += new System.EventHandler(this.label8_Click);
             // 
             // dateBirthday
             // 
@@ -813,7 +798,6 @@
             this.label7.Size = new System.Drawing.Size(178, 25);
             this.label7.TabIndex = 10;
             this.label7.Text = "Permanent Address";
-            this.label7.Click += new System.EventHandler(this.label7_Click);
             // 
             // txtAddress
             // 
@@ -944,7 +928,6 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(1413, 1209);
             this.panel2.TabIndex = 1;
-            this.panel2.Paint += new System.Windows.Forms.PaintEventHandler(this.panel2_Paint);
             // 
             // panel3
             // 
@@ -955,7 +938,6 @@
             this.panel3.Name = "panel3";
             this.panel3.Size = new System.Drawing.Size(240, 72);
             this.panel3.TabIndex = 73;
-            this.panel3.Paint += new System.Windows.Forms.PaintEventHandler(this.panel3_Paint);
             // 
             // radioButton3
             // 
@@ -1236,7 +1218,6 @@
             this.label22.Size = new System.Drawing.Size(391, 25);
             this.label22.TabIndex = 37;
             this.label22.Text = "Other serious illnesses not included in the list:";
-            this.label22.Click += new System.EventHandler(this.label22_Click);
             // 
             // textBox10
             // 
@@ -1245,7 +1226,6 @@
             this.textBox10.Name = "textBox10";
             this.textBox10.Size = new System.Drawing.Size(733, 27);
             this.textBox10.TabIndex = 36;
-            this.textBox10.TextChanged += new System.EventHandler(this.textBox10_TextChanged);
             // 
             // tableLayoutPanel2
             // 
@@ -1546,7 +1526,6 @@
             this.checkBox12.TabIndex = 43;
             this.checkBox12.Text = "Typhoid";
             this.checkBox12.UseVisualStyleBackColor = true;
-            this.checkBox12.CheckedChanged += new System.EventHandler(this.checkBox12_CheckedChanged);
             // 
             // checkBox11
             // 
@@ -1560,7 +1539,6 @@
             this.checkBox11.TabIndex = 42;
             this.checkBox11.Text = "High / Low Blood Pressure";
             this.checkBox11.UseVisualStyleBackColor = true;
-            this.checkBox11.CheckedChanged += new System.EventHandler(this.checkBox11_CheckedChanged);
             // 
             // checkBox10
             // 
@@ -1574,7 +1552,6 @@
             this.checkBox10.TabIndex = 41;
             this.checkBox10.Text = "Chickenpox";
             this.checkBox10.UseVisualStyleBackColor = true;
-            this.checkBox10.CheckedChanged += new System.EventHandler(this.checkBox10_CheckedChanged);
             // 
             // checkBox9
             // 
@@ -1601,7 +1578,6 @@
             this.checkBox8.TabIndex = 39;
             this.checkBox8.Text = "Heart Disease";
             this.checkBox8.UseVisualStyleBackColor = true;
-            this.checkBox8.CheckedChanged += new System.EventHandler(this.checkBox8_CheckedChanged);
             // 
             // checkBox7
             // 
@@ -1615,7 +1591,6 @@
             this.checkBox7.TabIndex = 38;
             this.checkBox7.Text = "Covid-19";
             this.checkBox7.UseVisualStyleBackColor = true;
-            this.checkBox7.CheckedChanged += new System.EventHandler(this.checkBox7_CheckedChanged);
             // 
             // checkBox6
             // 
@@ -1629,7 +1604,6 @@
             this.checkBox6.TabIndex = 37;
             this.checkBox6.Text = "Seizures";
             this.checkBox6.UseVisualStyleBackColor = true;
-            this.checkBox6.CheckedChanged += new System.EventHandler(this.checkBox6_CheckedChanged);
             // 
             // checkBox5
             // 
@@ -1643,7 +1617,6 @@
             this.checkBox5.TabIndex = 36;
             this.checkBox5.Text = "Goiter, Thyroid Disease";
             this.checkBox5.UseVisualStyleBackColor = true;
-            this.checkBox5.CheckedChanged += new System.EventHandler(this.checkBox5_CheckedChanged);
             // 
             // checkBox4
             // 
@@ -1657,7 +1630,6 @@
             this.checkBox4.TabIndex = 35;
             this.checkBox4.Text = "Allergies";
             this.checkBox4.UseVisualStyleBackColor = true;
-            this.checkBox4.CheckedChanged += new System.EventHandler(this.checkBox4_CheckedChanged);
             // 
             // checkBox3
             // 
@@ -1775,7 +1747,6 @@
             this.pictureBox1.Size = new System.Drawing.Size(1456, 80);
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
-            this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
             // 
             // panel6
             // 

@@ -148,11 +148,12 @@ namespace BanaagClinicManagement.Form_Designs
             helpAndSupport.ForeColor = Color.FromArgb(6, 32, 43);
         }
 
+        public bool LoggingOut { get; private set; }
         private void LogOut_Click(object sender, EventArgs e)
         {
-            LandingPage landingPage = new LandingPage();
-            this.Hide();
-            landingPage.Show();
+            LoggingOut = true;
+            this.DialogResult = DialogResult.OK;
+            this.Close();
         }
     }
 }

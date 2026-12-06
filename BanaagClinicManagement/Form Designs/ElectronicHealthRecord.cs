@@ -17,13 +17,13 @@ namespace BanaagClinicManagement
             InitializeComponent();
             RoundButtons.RoundButton(btnBack, 40);
         }
-
+        public bool goingBack { get; private set; }
         private void btnBack_Click(object sender, EventArgs e)
         {
-            LandingPage landingPage = new LandingPage();
-            this.Hide();
-            landingPage.Show();
-
+            goingBack = true;
+            this.DialogResult = DialogResult.OK;
+            this.Close();
         }
     }
 }
+

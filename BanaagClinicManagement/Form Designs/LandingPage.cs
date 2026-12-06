@@ -86,10 +86,5 @@ namespace BanaagClinicManagement
                     MessageBoxIcon.Error);
             }
         }
-
-        private void pictureBox8_Click(object sender, EventArgs e)
-        {
-
-        }
     }
 }

@@ -75,7 +75,7 @@ namespace BanaagClinicManagement
             label6.BackColor = Color.FromArgb(6, 32, 43);
             label6.Font = new Font("Montserrat", 56F, FontStyle.Bold);
             label6.ForeColor = SystemColors.Control;
-            label6.Location = new Point(376, 24);
+            label6.Location = new Point(376, 8);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.Size = new Size(343, 103);

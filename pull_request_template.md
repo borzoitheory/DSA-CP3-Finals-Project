@@ -1,31 +1,27 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-fixed: flow and navigation; reason is the forms that are hidden are still running when you close the current shown form.
-feat: created a class for the said navigation;
-modified the logics in the button events;
-added bevel or round corners in the image (picture box) in the dashboard form;
-minor edits in UI designs sa UserControls of mainPanel;
-docs: added few comments regarding the class itself and the methods.
+fixed: flow in EHR Design.
+style: reformatted the height of Banaag label.
 
 ## Primary Intent
-- [x] **feat** (New feature)
+- [ ] **feat** (New feature)
 - [x] **fix** (Bug fix)
-- [x] **docs** (Documentation)
+- [ ] **docs** (Documentation)
 - [x] **style** (Formatting)
 - [ ] **refactor** (Code improvement)
 - [ ] **test** (Tests)
 - [ ] **chore** (Maintenance)
 
 ## Mixed Changes (If applicable)
-- [x] Includes minor fixes
+- [ ] Includes minor fixes
 - [x] Includes documentation updates
-- [ ] Includes styling cleanup
+- [x] Includes styling cleanup
 - [ ] Includes code improvement
 
 *Details:* 
 
 ## Related Issue
-Resolves: mamaaaaaaaaaaa
+Resolves: Flow issues and vv minor style in label positioning of the Title Name.
 
 ## Screenshots (Optional)

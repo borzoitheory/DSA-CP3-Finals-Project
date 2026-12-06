@@ -77,10 +77,6 @@ namespace BanaagClinicManagement.Main_Classes
                 {
                     ShowLandingPage();
                 }
-                else if (dashboard.DialogResult == DialogResult.Cancel)
-                {
-                    ShowLogIn();
-                }
                 else
                 {
                     ExitThread();
@@ -95,6 +91,10 @@ namespace BanaagClinicManagement.Main_Classes
             studentEHR.FormClosed += (s, args) =>
             {
                 if (studentEHR.DialogResult == DialogResult.OK)
+                {
+                    studentEHR.Show();
+                }
+                if (studentEHR.goingBack)
                 {
                     ShowLandingPage();
                 }

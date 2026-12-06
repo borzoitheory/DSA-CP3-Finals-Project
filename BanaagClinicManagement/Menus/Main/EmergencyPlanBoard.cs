@@ -17,5 +17,6 @@ namespace BanaagClinicManagement.Menus
             InitializeComponent();
         }
 
+
     }
 }

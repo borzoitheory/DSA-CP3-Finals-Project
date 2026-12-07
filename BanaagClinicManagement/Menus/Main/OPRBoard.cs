@@ -8,6 +8,10 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using static BanaagClinicManagement.LandingPage;
+using BanaagClinicManagement.Form_Designs;
+using BanaagClinicManagement.Main_Classes;
+using Microsoft.EntityFrameworkCore.Query.SqlExpressions;
+using BanaagClinicManagement.Menus.Main;
 
 namespace BanaagClinicManagement.Menus
 {
@@ -17,18 +21,23 @@ namespace BanaagClinicManagement.Menus
         {
             InitializeComponent();
         }
-        public enum OPRBoardAction { None, GoToAddOPR }
-        public OPRBoardAction SelectedAction { get; private set; } = OPRBoardAction.None;
-        private void OpenStudentEhr()
-        {
-            SelectedAction = LandingAction.GoToAddOPR;
-            this.DialogResult = DialogResult.Yes;
-            this.Close();
-        }
+        private OutpatientRecord? _outpatientRecord;
 
         private void addOPR_Click(object sender, EventArgs e)
         {
+            if (_outpatientRecord == null || _outpatientRecord.IsDisposed)
+            {
+                _outpatientRecord = new OutpatientRecord();
+            }
 
+            if (_outpatientRecord.WindowState == FormWindowState.Minimized)
+            {
+                _outpatientRecord.WindowState = FormWindowState.Normal;
+            }
+
+            _outpatientRecord.Show();
+            _outpatientRecord.BringToFront();
+            _outpatientRecord.Focus();
         }
     }
 }

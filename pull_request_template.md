@@ -1,7 +1,7 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-feat: started working on OPRBoard.
+feat and fixed: flow of OPRBoard and its OutpatientRecord Form.
 
 ## Primary Intent
 - [x] **feat** (New feature)
@@ -13,7 +13,7 @@ feat: started working on OPRBoard.
 - [ ] **chore** (Maintenance)
 
 ## Mixed Changes (If applicable)
-- [ ] Includes minor fixes
+- [x] Includes minor fixes
 - [ ] Includes documentation updates
 - [x] Includes styling cleanup
 - [ ] Includes code improvement
@@ -21,6 +21,6 @@ feat: started working on OPRBoard.
 *Details:* 
 
 ## Related Issue
-Resolves: Flow issues and vv minor style in label positioning of the Title Name.
+Resolves: OPRBoard Flow and OutpatientRecord for adding an OPR.
 
 ## Screenshots (Optional)

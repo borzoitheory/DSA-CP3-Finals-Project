@@ -23,7 +23,7 @@ namespace BanaagClinicManagement
         public LogIn()
         {
             InitializeComponent();
-            RoundButtons.RoundButton(btnBack, 40);
+            RoundButtons.RoundButton(btnBack, 45);
             RoundButtons.RoundButton(dashBoardBtn, 25);
 
             usernameTextBox.Text = "Username";

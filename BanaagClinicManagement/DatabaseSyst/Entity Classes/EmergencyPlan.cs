@@ -30,6 +30,6 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
         public string CaseList { get; set; } = string.Empty;
 
         [ForeignKey(nameof(StudentEHRID))]
-        public virtual StudentEHR StudentEHR { get; set; }
+        public virtual StudentEHR? StudentEHR { get; set; }
     }
 }

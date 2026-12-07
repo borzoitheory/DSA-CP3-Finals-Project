@@ -1,12 +1,11 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-fixed: flow in EHR Design.
-style: reformatted the height of Banaag label.
+feat: started working on OPRBoard.
 
 ## Primary Intent
-- [ ] **feat** (New feature)
-- [x] **fix** (Bug fix)
+- [x] **feat** (New feature)
+- [ ] **fix** (Bug fix)
 - [ ] **docs** (Documentation)
 - [x] **style** (Formatting)
 - [ ] **refactor** (Code improvement)
@@ -15,7 +14,7 @@ style: reformatted the height of Banaag label.
 
 ## Mixed Changes (If applicable)
 - [ ] Includes minor fixes
-- [x] Includes documentation updates
+- [ ] Includes documentation updates
 - [x] Includes styling cleanup
 - [ ] Includes code improvement
 

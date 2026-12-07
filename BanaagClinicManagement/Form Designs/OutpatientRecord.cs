@@ -27,7 +27,13 @@ namespace BanaagClinicManagement.Form_Designs
             LandingPage landingPage = new LandingPage();
             this.Hide();
             landingPage.Show();
+        }
 
+        private void goingBack_Click(object sender, EventArgs e)
+        {
+            LandingPage landingPage = new LandingPage();
+            this.Hide();
+            landingPage.Show();
         }
     }
 }

@@ -106,5 +106,26 @@ namespace BanaagClinicManagement.Main_Classes
             studentEHR.Show();
         }
 
+        public void ShowOutpatientRecord()
+        {
+            var oPRBoard = new OutpatientRecord();
+            oPRBoard.FormClosed += (s, args) =>
+            {
+                if (oPRBoard.DialogResult == DialogResult.OK)
+                {
+                    oPRBoard.Show();
+                }
+                if (oPRBoard.goingBack)
+                {
+                    ShowDashboard();
+                }
+                else
+                {
+                    ExitThread();
+                }
+            };
+            oPRBoard.Show();
+        }
+
     }
 }

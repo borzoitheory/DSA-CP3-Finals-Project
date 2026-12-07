@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static BanaagClinicManagement.LandingPage;
 
 namespace BanaagClinicManagement.Menus
 {
@@ -15,6 +16,19 @@ namespace BanaagClinicManagement.Menus
         public OPRBoard()
         {
             InitializeComponent();
+        }
+        public enum OPRBoardAction { None, GoToAddOPR }
+        public OPRBoardAction SelectedAction { get; private set; } = OPRBoardAction.None;
+        private void OpenStudentEhr()
+        {
+            SelectedAction = LandingAction.GoToAddOPR;
+            this.DialogResult = DialogResult.Yes;
+            this.Close();
+        }
+
+        private void addOPR_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

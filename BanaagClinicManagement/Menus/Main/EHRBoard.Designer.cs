@@ -148,7 +148,7 @@
             // button1
             // 
             button1.FlatStyle = FlatStyle.Popup;
-            button1.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold);
+            button1.Font = new Font("Microsoft Sans Serif", 8.999999F, FontStyle.Bold);
             button1.ForeColor = Color.White;
             button1.Location = new Point(1248, 20);
             button1.Margin = new Padding(5);
@@ -164,7 +164,7 @@
             d.Controls.Add(panel10);
             d.Controls.Add(label9);
             d.Controls.Add(tableLayoutPanel1);
-            d.Font = new Font("Montserrat SemiBold", 9.749999F, FontStyle.Bold);
+            d.Font = new Font("Microsoft Sans Serif", 9.749999F, FontStyle.Bold);
             d.Location = new Point(4, 107);
             d.Margin = new Padding(4, 3, 4, 3);
             d.Name = "d";
@@ -184,7 +184,7 @@
             // 
             // panel13
             // 
-            panel13.BackColor = Color.White;
+            panel13.BackColor = Color.FromArgb(255, 255, 192);
             panel13.Controls.Add(label5);
             panel13.Controls.Add(panel14);
             panel13.Controls.Add(comboBox1);
@@ -197,12 +197,12 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            label5.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label5.ForeColor = Color.FromArgb(6, 32, 43);
             label5.Location = new Point(23, 31);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
-            label5.Size = new Size(121, 22);
+            label5.Size = new Size(117, 20);
             label5.TabIndex = 4;
             label5.Text = "Recent in the";
             // 
@@ -218,18 +218,18 @@
             // comboBox1
             // 
             comboBox1.AccessibleRole = AccessibleRole.None;
-            comboBox1.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            comboBox1.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             comboBox1.FormattingEnabled = true;
             comboBox1.Location = new Point(160, 28);
             comboBox1.Margin = new Padding(4, 3, 4, 3);
             comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(176, 30);
+            comboBox1.Size = new Size(176, 28);
             comboBox1.TabIndex = 1;
             comboBox1.Text = "last 30 days";
             // 
             // panel11
             // 
-            panel11.BackColor = Color.White;
+            panel11.BackColor = Color.FromArgb(255, 255, 192);
             panel11.Controls.Add(comboBox2);
             panel11.Controls.Add(label4);
             panel11.Controls.Add(panel12);
@@ -241,26 +241,26 @@
             // 
             // comboBox2
             // 
-            comboBox2.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            comboBox2.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             comboBox2.FormattingEnabled = true;
             comboBox2.IntegralHeight = false;
-            comboBox2.ItemHeight = 22;
+            comboBox2.ItemHeight = 20;
             comboBox2.Location = new Point(135, 28);
             comboBox2.Margin = new Padding(2);
             comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(170, 30);
+            comboBox2.Size = new Size(170, 28);
             comboBox2.TabIndex = 4;
             comboBox2.Text = "Select program";
             // 
             // label4
             // 
             label4.AutoSize = true;
-            label4.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            label4.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label4.ForeColor = Color.FromArgb(6, 32, 43);
             label4.Location = new Point(23, 31);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
-            label4.Size = new Size(83, 22);
+            label4.Size = new Size(76, 20);
             label4.TabIndex = 4;
             label4.Text = "Program";
             // 
@@ -348,10 +348,10 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            label3.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label3.Location = new Point(64, 16);
             label3.Name = "label3";
-            label3.Size = new Size(28, 22);
+            label3.Size = new Size(28, 20);
             label3.TabIndex = 10;
             label3.Text = "ID";
             // 
@@ -378,10 +378,10 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            label6.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label6.Location = new Point(40, 16);
             label6.Name = "label6";
-            label6.Size = new Size(83, 22);
+            label6.Size = new Size(76, 20);
             label6.TabIndex = 10;
             label6.Text = "Program";
             // 
@@ -408,10 +408,10 @@
             // label8
             // 
             label8.AutoSize = true;
-            label8.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            label8.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label8.Location = new Point(23, 16);
             label8.Name = "label8";
-            label8.Size = new Size(116, 22);
+            label8.Size = new Size(112, 20);
             label8.TabIndex = 10;
             label8.Text = "Date of Birth";
             // 
@@ -438,10 +438,10 @@
             // label11
             // 
             label11.AutoSize = true;
-            label11.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            label11.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label11.Location = new Point(48, 16);
             label11.Name = "label11";
-            label11.Size = new Size(64, 22);
+            label11.Size = new Size(60, 20);
             label11.TabIndex = 10;
             label11.Text = "Action";
             // 
@@ -468,10 +468,10 @@
             // label10
             // 
             label10.AutoSize = true;
-            label10.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            label10.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label10.Location = new Point(39, 16);
             label10.Name = "label10";
-            label10.Size = new Size(75, 22);
+            label10.Size = new Size(73, 20);
             label10.TabIndex = 10;
             label10.Text = "Last log";
             // 
@@ -498,10 +498,10 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            label7.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label7.Location = new Point(31, 16);
             label7.Name = "label7";
-            label7.Size = new Size(95, 22);
+            label7.Size = new Size(92, 20);
             label7.TabIndex = 10;
             label7.Text = "Phone No.";
             // 
@@ -528,10 +528,10 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            label2.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label2.Location = new Point(48, 16);
             label2.Name = "label2";
-            label2.Size = new Size(60, 22);
+            label2.Size = new Size(55, 20);
             label2.TabIndex = 10;
             label2.Text = "Name";
             // 

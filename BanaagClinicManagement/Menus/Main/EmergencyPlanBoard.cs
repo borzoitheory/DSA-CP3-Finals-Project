@@ -17,7 +17,19 @@ namespace BanaagClinicManagement.Menus
             InitializeComponent();
         }
 
-
-
+        private void dtvEmergencyPlan_RowPostPaint(object sender, DataGridViewCellPaintingEventArgs e)
+        {
+            string rowNumber = (e.RowIndex + 1).ToString();
+            using (SolidBrush brush = new SolidBrush(Color.Black))
+            {
+                e.Graphics.DrawString(
+                    rowNumber,
+                    this.Font,
+                    brush,
+                    e.RowBounds.Left + 10,
+                    e.RowBounds.Top + 4
+                );
+            }
+        }
     }
 }

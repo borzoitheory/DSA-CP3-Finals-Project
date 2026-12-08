@@ -35,20 +35,20 @@
             button1 = new Button();
             label2 = new Label();
             d = new Panel();
+            panel7 = new Panel();
+            panel9 = new Panel();
             dataGridView1 = new DataGridView();
             Item_name = new DataGridViewTextBoxColumn();
             Category = new DataGridViewTextBoxColumn();
             Supplier = new DataGridViewTextBoxColumn();
             Quantity = new DataGridViewTextBoxColumn();
             Status = new DataGridViewTextBoxColumn();
-            panel7 = new Panel();
-            panel9 = new Panel();
             flowLayoutPanel1.SuspendLayout();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
             d.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             panel7.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
             // flowLayoutPanel1
@@ -130,6 +130,25 @@
             d.Size = new Size(1372, 805);
             d.TabIndex = 4;
             // 
+            // panel7
+            // 
+            panel7.BackColor = Color.FromArgb(242, 247, 255);
+            panel7.Controls.Add(panel9);
+            panel7.Location = new Point(32, 32);
+            panel7.Margin = new Padding(4, 3, 4, 3);
+            panel7.Name = "panel7";
+            panel7.Size = new Size(512, 112);
+            panel7.TabIndex = 5;
+            // 
+            // panel9
+            // 
+            panel9.BackColor = Color.LightGray;
+            panel9.Location = new Point(4, 1122);
+            panel9.Margin = new Padding(4, 3, 4, 3);
+            panel9.Name = "panel9";
+            panel9.Size = new Size(261, 222);
+            panel9.TabIndex = 3;
+            // 
             // dataGridView1
             // 
             dataGridView1.AllowUserToAddRows = false;
@@ -137,13 +156,13 @@
             dataGridView1.BackgroundColor = SystemColors.ButtonHighlight;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Item_name, Category, Supplier, Quantity, Status });
-            dataGridView1.Location = new Point(40, 263);
+            dataGridView1.Location = new Point(32, 160);
             dataGridView1.Margin = new Padding(2);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.RowTemplate.Height = 24;
-            dataGridView1.Size = new Size(1296, 481);
-            dataGridView1.TabIndex = 6;
+            dataGridView1.Size = new Size(506, 481);
+            dataGridView1.TabIndex = 7;
             // 
             // Item_name
             // 
@@ -175,25 +194,6 @@
             Status.MinimumWidth = 6;
             Status.Name = "Status";
             // 
-            // panel7
-            // 
-            panel7.BackColor = Color.FromArgb(242, 247, 255);
-            panel7.Controls.Add(panel9);
-            panel7.Location = new Point(32, 136);
-            panel7.Margin = new Padding(4, 3, 4, 3);
-            panel7.Name = "panel7";
-            panel7.Size = new Size(1312, 112);
-            panel7.TabIndex = 5;
-            // 
-            // panel9
-            // 
-            panel9.BackColor = Color.LightGray;
-            panel9.Location = new Point(4, 1122);
-            panel9.Margin = new Padding(4, 3, 4, 3);
-            panel9.Name = "panel9";
-            panel9.Size = new Size(261, 222);
-            panel9.TabIndex = 3;
-            // 
             // EmergencyPlanBoard
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -209,8 +209,8 @@
             panel2.ResumeLayout(false);
             panel2.PerformLayout();
             d.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             panel7.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
 
         }
@@ -223,13 +223,13 @@
         private Button button1;
         private Label label2;
         private Panel d;
+        private Panel panel7;
+        private Panel panel9;
         private DataGridView dataGridView1;
         private DataGridViewTextBoxColumn Item_name;
         private DataGridViewTextBoxColumn Category;
         private DataGridViewTextBoxColumn Supplier;
         private DataGridViewTextBoxColumn Quantity;
         private DataGridViewTextBoxColumn Status;
-        private Panel panel7;
-        private Panel panel9;
     }
 }

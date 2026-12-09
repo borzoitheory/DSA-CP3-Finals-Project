@@ -25,12 +25,16 @@ namespace BanaagClinicManagement.Menus.Main
         {
             try
             {
-                await _itemService.AddItemAsync(textBox1.Text, textBox2.Text, textBox3.Text);
+                int? categoryId = comboBoxCategory.SelectedValue is int cId ? cId : (int?)null;
+                int? supplierId = comboBoxSupplier.SelectedValue is int sId ? sId : (int?)null;
 
-                textBox1.Clear();
-                textBox2.Clear();
-                textBox3.Clear();
-                textBox1.Focus();
+                await _itemService.AddItemAsync(itemNameTxBx.Text, itemPriceTxBx.Text, itemTresholdTxBx.Text, itemQuantityTxBx.Text, categoryId, supplierId);
+
+                itemNameTxBx.Clear();
+                itemPriceTxBx.Clear();
+                itemTresholdTxBx.Clear();
+                itemQuantityTxBx.Clear();
+                itemNameTxBx.Focus();
             }
             catch (Exception ex)
             {

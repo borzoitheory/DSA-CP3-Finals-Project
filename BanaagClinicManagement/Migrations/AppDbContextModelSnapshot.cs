@@ -357,6 +357,9 @@ namespace BanaagClinicManagement.Migrations
                     b.Property<int?>("CategoryID")
                         .HasColumnType("int");
 
+                    b.Property<DateTime?>("DateRemove")
+                        .HasColumnType("datetime2");
+
                     b.Property<int?>("InventoryID")
                         .HasColumnType("int");
 

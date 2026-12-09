@@ -1,13 +1,15 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-feat and fixed: flow of OPRBoard and its OutpatientRecord Form.
+feat and fixed: added lolcaldbinitializer for checking existing db; can add and delete items (used HasMap) in 
+Inventory menu; major fixes on DB MIgration, script, and AppDbContext,
+also I added removeItem in migration for trying to work on the core
 
 ## Primary Intent
 - [x] **feat** (New feature)
-- [ ] **fix** (Bug fix)
+- [x] **fix** (Bug fix)
 - [ ] **docs** (Documentation)
-- [x] **style** (Formatting)
+- [ ] **style** (Formatting)
 - [ ] **refactor** (Code improvement)
 - [ ] **test** (Tests)
 - [ ] **chore** (Maintenance)

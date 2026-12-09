@@ -14,14 +14,16 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContextClasses
         {
             var optionsBuilder = new DbContextOptionsBuilder<AppDbContext>();
 
-            string dbPath = Path.Combine(
-                Directory.GetCurrentDirectory(),
-                "DatabaseSyst", "Local", "Banaag_DB.mdf");
-
             string connectionString =
                     "Server=(localdb)\\MSSQLLocalDB;Database=Banaag_DB;Trusted_Connection=True;TrustServerCertificate=True;";
 
-            optionsBuilder.UseSqlServer(connectionString);
+            optionsBuilder.UseSqlServer(connectionString, sqlOptions =>
+            {
+                sqlOptions.EnableRetryOnFailure(
+                    maxRetryCount: 5,
+                    maxRetryDelay: TimeSpan.FromSeconds(10),
+                    errorNumbersToAdd: null);
+            });
 
             return new AppDbContext(optionsBuilder.Options);
         }

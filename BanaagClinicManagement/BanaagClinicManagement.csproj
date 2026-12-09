@@ -22,12 +22,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Content Include="DatabaseSyst\Local\Banaag_DB.mdf">
-			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
-		</Content>
-		<Content Include="DatabaseSyst\Local\Banaag_DB_log.ldf">
-			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
-		</Content>
+	  <Folder Include="DatabaseSyst\Local\" />
 	</ItemGroup>
 
 </Project>

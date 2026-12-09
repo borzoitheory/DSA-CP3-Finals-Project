@@ -237,7 +237,7 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContextClasses
                     "DatabaseSyst", "Local", "Banaag_DB.mdf");
 
                 string connectionString =
-                    "Server=.\\SQLEXPRESS;Database=Banaag_DB;Trusted_Connection=True;TrustServerCertificate=True;";
+                    "Server=(localdb)\\MSSQLLocalDB;Database=Banaag_DB;Trusted_Connection=True;TrustServerCertificate=True;";
                 optionsBuilder.UseSqlServer(connectionString);
             }
         }

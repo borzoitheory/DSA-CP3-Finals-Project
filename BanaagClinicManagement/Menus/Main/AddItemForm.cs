@@ -17,8 +17,6 @@ namespace BanaagClinicManagement.Menus.Main
         public AddItemForm()
         {
             InitializeComponent();
-            this.Load += AddItemForm_Load;
-            button1.Click += btnAddItem_Click;
         }
 
         private readonly ItemServiceDB _itemService = new ItemServiceDB();
@@ -33,25 +31,10 @@ namespace BanaagClinicManagement.Menus.Main
                 textBox2.Clear();
                 textBox3.Clear();
                 textBox1.Focus();
-
-                await _itemService.RefreshGridAsync(dataGridView1);
             }
             catch (Exception ex)
             {
                 MessageBox.Show(ex.Message, "Save Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-            }
-        }
-        private async void AddItemForm_Load(object sender, EventArgs e)
-        {
-            try
-            {
-                await _itemService.RefreshGridAsync(dataGridView1);
-            }
-
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Failed to load items: {ex.Message}", "Database Error",
-                    MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }

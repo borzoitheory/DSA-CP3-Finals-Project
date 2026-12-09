@@ -64,8 +64,6 @@ namespace BanaagClinicManagement.DatabaseSyst.Services
                 })
                 .ToListAsync();
 
-            db.Items.Add(item);
-            await db.SaveChangesAsync();
             dataGridView1.DataSource = rows;
         }
     }

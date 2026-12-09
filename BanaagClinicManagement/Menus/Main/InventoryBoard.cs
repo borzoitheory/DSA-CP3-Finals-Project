@@ -42,5 +42,26 @@ namespace BanaagClinicManagement.Menus
             AddItemForm addItem = new AddItemForm();
             addItem.Show();
         }
+        private readonly ItemServiceDB _itemService = new ItemServiceDB();
+
+
+        private async void InventoryBoard_Load(object sender, EventArgs e)
+        {
+            try
+            {
+                await _itemService.RefreshGridAsync(dataGridView1);
+            }
+
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Failed to load items: {ex.Message}", "Database Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private async void button2_Click(object sender, EventArgs e)
+        {
+            await _itemService.RefreshGridAsync(dataGridView1);
+        }
     }
 }

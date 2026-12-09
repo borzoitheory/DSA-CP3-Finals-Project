@@ -1,4 +1,4 @@
-﻿using BanaagClinicManagement.DatabaseSyst.AppDbContext;
+﻿using BanaagClinicManagement.DatabaseSyst.AppDbContextClasses;
 using BanaagClinicManagement.UI_Classes;
 using Microsoft.EntityFrameworkCore;
 using System;

@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
+namespace BanaagClinicManagement.DatabaseSyst.AppDbContextClasses
 {
     public class AppDbContextFactory : IDesignTimeDbContextFactory<AppDbContext>
     {

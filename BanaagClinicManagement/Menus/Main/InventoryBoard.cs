@@ -1,4 +1,8 @@
-﻿using System;
+﻿using BanaagClinicManagement.DatabaseSyst.AppDbContextClasses;
+using BanaagClinicManagement.DatabaseSyst.Services;
+using BanaagClinicManagement.Menus.Main;
+using Microsoft.EntityFrameworkCore;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -7,6 +11,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace BanaagClinicManagement.Menus
 {
@@ -30,6 +35,12 @@ namespace BanaagClinicManagement.Menus
                     e.RowBounds.Top + 4
                 );
             }
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            AddItemForm addItem = new AddItemForm();
+            addItem.Show();
         }
     }
 }

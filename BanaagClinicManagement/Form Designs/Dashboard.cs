@@ -1,5 +1,4 @@
 ﻿using BanaagClinicManagement.Menus;
-using BanaagClinicManagement.Menus.Setting;
 using BanaagClinicManagement.UI_Classes;
 using System;
 using System.Collections.Generic;
@@ -131,22 +130,22 @@ namespace BanaagClinicManagement.Form_Designs
             calendarTrackerDashboard.ForeColor = Color.FromArgb(6, 32, 43);
         }
 
-        private void DashboardSettings(object sender, EventArgs e)
-        {
-            Settings settingsBoard = new Settings();
-            LoadPage(settingsBoard);
-            ResetButtonColors();
-            settings.BackColor = Color.FromArgb(242, 247, 255);
-            settings.ForeColor = Color.FromArgb(6, 32, 43);
-        }
-        private void HelpAndSupport_Click(object sender, EventArgs e)
-        {
-            Help___Support helpAndSupportBoard = new Help___Support();
-            LoadPage(helpAndSupportBoard);
-            ResetButtonColors();
-            helpAndSupport.BackColor = Color.FromArgb(242, 247, 255);
-            helpAndSupport.ForeColor = Color.FromArgb(6, 32, 43);
-        }
+        //private void DashboardSettings(object sender, EventArgs e)
+        //{
+        //    Settings settingsBoard = new Settings();
+        //    LoadPage(settingsBoard);
+        //    ResetButtonColors();
+        //    settings.BackColor = Color.FromArgb(242, 247, 255);
+        //    settings.ForeColor = Color.FromArgb(6, 32, 43);
+        //}
+        //private void HelpAndSupport_Click(object sender, EventArgs e)
+        //{
+        //    Help___Support helpAndSupportBoard = new Help___Support();
+        //    LoadPage(helpAndSupportBoard);
+        //    ResetButtonColors();
+        //    helpAndSupport.BackColor = Color.FromArgb(242, 247, 255);
+        //    helpAndSupport.ForeColor = Color.FromArgb(6, 32, 43);
+        //}
 
         public bool LoggingOut { get; private set; }
         private void LogOut_Click(object sender, EventArgs e)

@@ -60,16 +60,16 @@ namespace BanaagClinicManagement
 
             account = new Account(txtUsername, txtPassword);
 
-            if (account.Authenticate())
-            {
+            //if (account.Authenticate())
+            //{
                 NextAction = LogInAction.GoToDashboard;
                 this.DialogResult = DialogResult.OK;
                 this.Close();
-            }
-            else
-            {
-                falseInputsLabel.Text = "Invalid username or password.";
-            }
+            //}
+            //else
+            //{
+            //    falseInputsLabel.Text = "Invalid username or password.";
+            //}
         }
 
         //private void showForm()

@@ -109,21 +109,7 @@
             adminName.TextAlign = ContentAlignment.MiddleLeft;
             adminName.UseVisualStyleBackColor = true;
             adminName.Click += HomePage_Click;
-            // 
-            // helpAndSupport
-            // 
-            helpAndSupport.FlatStyle = FlatStyle.Popup;
-            helpAndSupport.Font = new Font("Montserrat", 8.5F, FontStyle.Bold);
-            helpAndSupport.ForeColor = Color.White;
-            helpAndSupport.Location = new Point(28, 563);
-            helpAndSupport.Margin = new Padding(6, 6, 6, 6);
-            helpAndSupport.Name = "helpAndSupport";
-            helpAndSupport.Size = new Size(271, 55);
-            helpAndSupport.TabIndex = 7;
-            helpAndSupport.Text = "Help & Support";
-            helpAndSupport.TextAlign = ContentAlignment.MiddleLeft;
-            helpAndSupport.UseVisualStyleBackColor = true;
-            helpAndSupport.Click += HelpAndSupport_Click;
+
             // 
             // label2
             // 
@@ -136,21 +122,7 @@
             label2.Size = new Size(60, 15);
             label2.TabIndex = 7;
             label2.Text = "SETTINGS";
-            // 
-            // settings
-            // 
-            settings.FlatStyle = FlatStyle.Popup;
-            settings.Font = new Font("Montserrat", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            settings.ForeColor = Color.White;
-            settings.Location = new Point(28, 508);
-            settings.Margin = new Padding(6, 6, 6, 6);
-            settings.Name = "settings";
-            settings.Size = new Size(271, 55);
-            settings.TabIndex = 6;
-            settings.Text = "Settings";
-            settings.TextAlign = ContentAlignment.MiddleLeft;
-            settings.UseVisualStyleBackColor = true;
-            settings.Click += DashboardSettings;
+
             // 
             // calendarTrackerDashboard
             // 

@@ -45,7 +45,10 @@ namespace BanaagClinicManagement.Menus
             RoundCards.RoundCard(panelForActivityPreview2, 30);
             RoundCards.RoundCard(panelForStudentLogPreview1, 30);
             RoundCards.RoundCard(panelForStudentLogPreview2, 30);
-
+            RoundCards.RoundCard(panel1, 30);
+            RoundCards.RoundCard(panel5, 30);
+            RoundCards.RoundCard(panel4, 30);
+            RoundCards.RoundCard(panel6, 30);
         }
     }
 }

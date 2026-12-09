@@ -1,13 +1,13 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-feat: Added Migration, and scripts as a method that when implemented upon start, it loads the structure or model of the database.
-fixed: changed the sdk to newer version of .NET 8.0.100-preview.7.23376.3.
-
+feat and fixed: added lolcaldbinitializer for checking existing db; can add and delete items (used HasMap) in 
+Inventory menu; major fixes on DB MIgration, script, and AppDbContext,
+also I added removeItem in migration for trying to work on the core
 
 ## Primary Intent
 - [x] **feat** (New feature)
-- [ ] **fix** (Bug fix)
+- [x] **fix** (Bug fix)
 - [ ] **docs** (Documentation)
 - [ ] **style** (Formatting)
 - [ ] **refactor** (Code improvement)
@@ -15,14 +15,14 @@ fixed: changed the sdk to newer version of .NET 8.0.100-preview.7.23376.3.
 - [ ] **chore** (Maintenance)
 
 ## Mixed Changes (If applicable)
-- [ ] Includes minor fixes
+- [x] Includes minor fixes
 - [ ] Includes documentation updates
-- [ ] Includes styling cleanup
+- [x] Includes styling cleanup
 - [ ] Includes code improvement
 
 *Details:* 
 
 ## Related Issue
-Resolves: mamaaaaaaaaaaa
+Resolves: OPRBoard Flow and OutpatientRecord for adding an OPR.
 
 ## Screenshots (Optional)

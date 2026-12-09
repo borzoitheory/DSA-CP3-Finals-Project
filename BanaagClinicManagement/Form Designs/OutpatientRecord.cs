@@ -1,4 +1,5 @@
-﻿using System;
+﻿using BanaagClinicManagement.Menus;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -15,19 +16,14 @@ namespace BanaagClinicManagement.Form_Designs
         public OutpatientRecord()
         {
             InitializeComponent();
-        }
-
-        private void panel1_Paint(object sender, PaintEventArgs e)
-        {
-
+            RoundButtons.RoundButton(btnBack, 45);
         }
 
         private void btnBack_Click(object sender, EventArgs e)
         {
-            LandingPage landingPage = new LandingPage();
             this.Hide();
-            landingPage.Show();
-
+            OPRBoard opr = new OPRBoard();
+            opr.ResumeLayout();
         }
     }
 }

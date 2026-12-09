@@ -1,4 +1,5 @@
-﻿using BanaagClinicManagement.DatabaseSyst.AppDbContext;
+﻿using BanaagClinicManagement.DatabaseSyst.AppDbContextClasses;
+using BanaagClinicManagement.UI_Classes;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
@@ -19,23 +20,35 @@ namespace BanaagClinicManagement
             InitializeComponent();
             RoundButtons.RoundButton(btnNurse, 30);
             RoundButtons.RoundButton(btnStudent, 30);
+            RoundCards.RoundCardPB(pictureBox5, 60);
+            RoundCards.RoundCardPB(pictureBox6, 60);
             this.Resize += new EventHandler(Form1_Resize);
         }
 
 
-        private void btnStudent_Click(object sender, EventArgs e)
+        // Inside LandingPage.cs
+        public enum LandingAction { None, GoToLogIn, GoToStudentEHR }
+        public LandingAction SelectedAction { get; private set; } = LandingAction.None;
+
+        private void OpenLogIn()
         {
-            ElectronicHealthRecord ehrForm = new ElectronicHealthRecord();
-            this.Hide();
-            ehrForm.Show();
+            SelectedAction = LandingAction.GoToLogIn;
+            this.DialogResult = DialogResult.OK;
+            this.Close();
         }
 
-        private void btnNurse_Click(object sender, EventArgs e)
+        private void OpenStudentEhr()
         {
-            LogIn logInForm = new LogIn();
-            this.Hide();
-            logInForm.Show();
+            SelectedAction = LandingAction.GoToStudentEHR;
+            this.DialogResult = DialogResult.Yes;
+            this.Close();
         }
+
+        private void btnStudent_Click(object sender, EventArgs e) => OpenStudentEhr();
+        private void studentPictureBox_Click(object sender, EventArgs e) => OpenStudentEhr();
+
+        private void btnNurse_Click(object sender, EventArgs e) => OpenLogIn();
+        private void nursePictureBox_Click(object sender, EventArgs e) => OpenLogIn();
 
         private void Form1_Resize(object sender, EventArgs e)
         {

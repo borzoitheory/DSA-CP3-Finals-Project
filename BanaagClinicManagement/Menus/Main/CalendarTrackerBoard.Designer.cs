@@ -28,1234 +28,1332 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
-            this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.lblMonthYear = new System.Windows.Forms.Label();
-            this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
-            this.forwardMonth = new System.Windows.Forms.Button();
-            this.backMonth = new System.Windows.Forms.Button();
-            this.addEventBtn = new System.Windows.Forms.Button();
-            this.panel2 = new System.Windows.Forms.Panel();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
-            this.tuesday6 = new System.Windows.Forms.Label();
-            this.wednesday6 = new System.Windows.Forms.Label();
-            this.thursday6 = new System.Windows.Forms.Label();
-            this.friday6 = new System.Windows.Forms.Label();
-            this.saturday6 = new System.Windows.Forms.Label();
-            this.date21 = new System.Windows.Forms.Panel();
-            this.saturday3 = new System.Windows.Forms.Label();
-            this.date34 = new System.Windows.Forms.Panel();
-            this.friday5 = new System.Windows.Forms.Label();
-            this.date35 = new System.Windows.Forms.Panel();
-            this.saturday5 = new System.Windows.Forms.Label();
-            this.date33 = new System.Windows.Forms.Panel();
-            this.thursday5 = new System.Windows.Forms.Label();
-            this.date28 = new System.Windows.Forms.Panel();
-            this.saturday4 = new System.Windows.Forms.Label();
-            this.date14 = new System.Windows.Forms.Panel();
-            this.saturday2 = new System.Windows.Forms.Label();
-            this.date7 = new System.Windows.Forms.Panel();
-            this.saturday1 = new System.Windows.Forms.Label();
-            this.date27 = new System.Windows.Forms.Panel();
-            this.friday4 = new System.Windows.Forms.Label();
-            this.date20 = new System.Windows.Forms.Panel();
-            this.friday3 = new System.Windows.Forms.Label();
-            this.date13 = new System.Windows.Forms.Panel();
-            this.friday2 = new System.Windows.Forms.Label();
-            this.date6 = new System.Windows.Forms.Panel();
-            this.friday1 = new System.Windows.Forms.Label();
-            this.date25 = new System.Windows.Forms.Panel();
-            this.wednesday4 = new System.Windows.Forms.Label();
-            this.date18 = new System.Windows.Forms.Panel();
-            this.wednesday3 = new System.Windows.Forms.Label();
-            this.date11 = new System.Windows.Forms.Panel();
-            this.wednesday2 = new System.Windows.Forms.Label();
-            this.date4 = new System.Windows.Forms.Panel();
-            this.wednesday1 = new System.Windows.Forms.Label();
-            this.date37 = new System.Windows.Forms.Panel();
-            this.monday6 = new System.Windows.Forms.Label();
-            this.date30 = new System.Windows.Forms.Panel();
-            this.monday5 = new System.Windows.Forms.Label();
-            this.date23 = new System.Windows.Forms.Panel();
-            this.monday4 = new System.Windows.Forms.Label();
-            this.date16 = new System.Windows.Forms.Panel();
-            this.monday3 = new System.Windows.Forms.Label();
-            this.date9 = new System.Windows.Forms.Panel();
-            this.monday2 = new System.Windows.Forms.Label();
-            this.date2 = new System.Windows.Forms.Panel();
-            this.monday1 = new System.Windows.Forms.Label();
-            this.date26 = new System.Windows.Forms.Panel();
-            this.thursday4 = new System.Windows.Forms.Label();
-            this.date19 = new System.Windows.Forms.Panel();
-            this.thursday3 = new System.Windows.Forms.Label();
-            this.date12 = new System.Windows.Forms.Panel();
-            this.thursday2 = new System.Windows.Forms.Label();
-            this.date5 = new System.Windows.Forms.Panel();
-            this.thursday1 = new System.Windows.Forms.Label();
-            this.date31 = new System.Windows.Forms.Panel();
-            this.tuesday5 = new System.Windows.Forms.Label();
-            this.date24 = new System.Windows.Forms.Panel();
-            this.tuesday4 = new System.Windows.Forms.Label();
-            this.date17 = new System.Windows.Forms.Panel();
-            this.tuesday3 = new System.Windows.Forms.Label();
-            this.date10 = new System.Windows.Forms.Panel();
-            this.tuesday2 = new System.Windows.Forms.Label();
-            this.date3 = new System.Windows.Forms.Panel();
-            this.tuesday1 = new System.Windows.Forms.Label();
-            this.date32 = new System.Windows.Forms.Panel();
-            this.wednesday5 = new System.Windows.Forms.Label();
-            this.date36 = new System.Windows.Forms.Panel();
-            this.sunday6 = new System.Windows.Forms.Label();
-            this.date29 = new System.Windows.Forms.Panel();
-            this.sunday5 = new System.Windows.Forms.Label();
-            this.date22 = new System.Windows.Forms.Panel();
-            this.sunday4 = new System.Windows.Forms.Label();
-            this.date15 = new System.Windows.Forms.Panel();
-            this.sunday3 = new System.Windows.Forms.Label();
-            this.date8 = new System.Windows.Forms.Panel();
-            this.sunday2 = new System.Windows.Forms.Label();
-            this.date1 = new System.Windows.Forms.Panel();
-            this.sunday1 = new System.Windows.Forms.Label();
-            this.flowLayoutPanel1.SuspendLayout();
-            this.panel1.SuspendLayout();
-            this.panel2.SuspendLayout();
-            this.panel4.SuspendLayout();
-            this.date21.SuspendLayout();
-            this.date34.SuspendLayout();
-            this.date35.SuspendLayout();
-            this.date33.SuspendLayout();
-            this.date28.SuspendLayout();
-            this.date14.SuspendLayout();
-            this.date7.SuspendLayout();
-            this.date27.SuspendLayout();
-            this.date20.SuspendLayout();
-            this.date13.SuspendLayout();
-            this.date6.SuspendLayout();
-            this.date25.SuspendLayout();
-            this.date18.SuspendLayout();
-            this.date11.SuspendLayout();
-            this.date4.SuspendLayout();
-            this.date37.SuspendLayout();
-            this.date30.SuspendLayout();
-            this.date23.SuspendLayout();
-            this.date16.SuspendLayout();
-            this.date9.SuspendLayout();
-            this.date2.SuspendLayout();
-            this.date26.SuspendLayout();
-            this.date19.SuspendLayout();
-            this.date12.SuspendLayout();
-            this.date5.SuspendLayout();
-            this.date31.SuspendLayout();
-            this.date24.SuspendLayout();
-            this.date17.SuspendLayout();
-            this.date10.SuspendLayout();
-            this.date3.SuspendLayout();
-            this.date32.SuspendLayout();
-            this.date36.SuspendLayout();
-            this.date29.SuspendLayout();
-            this.date22.SuspendLayout();
-            this.date15.SuspendLayout();
-            this.date8.SuspendLayout();
-            this.date1.SuspendLayout();
-            this.SuspendLayout();
+            label1 = new Label();
+            flowLayoutPanel1 = new FlowLayoutPanel();
+            panel1 = new Panel();
+            lblMonthYear = new Label();
+            dateTimePicker1 = new DateTimePicker();
+            forwardMonth = new Button();
+            backMonth = new Button();
+            addEventBtn = new Button();
+            panel2 = new Panel();
+            panel4 = new Panel();
+            label9 = new Label();
+            label5 = new Label();
+            label4 = new Label();
+            label2 = new Label();
+            label3 = new Label();
+            label6 = new Label();
+            label8 = new Label();
+            label7 = new Label();
+            tuesday6 = new Label();
+            wednesday6 = new Label();
+            thursday6 = new Label();
+            friday6 = new Label();
+            saturday6 = new Label();
+            date21 = new Panel();
+            saturday3 = new Label();
+            date34 = new Panel();
+            friday5 = new Label();
+            date35 = new Panel();
+            saturday5 = new Label();
+            date33 = new Panel();
+            thursday5 = new Label();
+            date28 = new Panel();
+            saturday4 = new Label();
+            date14 = new Panel();
+            saturday2 = new Label();
+            date7 = new Panel();
+            saturday1 = new Label();
+            date27 = new Panel();
+            friday4 = new Label();
+            date20 = new Panel();
+            friday3 = new Label();
+            date13 = new Panel();
+            friday2 = new Label();
+            date6 = new Panel();
+            friday1 = new Label();
+            date25 = new Panel();
+            wednesday4 = new Label();
+            date18 = new Panel();
+            wednesday3 = new Label();
+            date11 = new Panel();
+            wednesday2 = new Label();
+            date4 = new Panel();
+            wednesday1 = new Label();
+            date37 = new Panel();
+            monday6 = new Label();
+            date30 = new Panel();
+            monday5 = new Label();
+            date23 = new Panel();
+            monday4 = new Label();
+            date16 = new Panel();
+            monday3 = new Label();
+            date9 = new Panel();
+            monday2 = new Label();
+            date2 = new Panel();
+            monday1 = new Label();
+            date26 = new Panel();
+            thursday4 = new Label();
+            date19 = new Panel();
+            thursday3 = new Label();
+            date12 = new Panel();
+            thursday2 = new Label();
+            date5 = new Panel();
+            thursday1 = new Label();
+            date31 = new Panel();
+            tuesday5 = new Label();
+            date24 = new Panel();
+            tuesday4 = new Label();
+            date17 = new Panel();
+            tuesday3 = new Label();
+            date10 = new Panel();
+            tuesday2 = new Label();
+            date3 = new Panel();
+            tuesday1 = new Label();
+            date32 = new Panel();
+            wednesday5 = new Label();
+            date36 = new Panel();
+            sunday6 = new Label();
+            date29 = new Panel();
+            sunday5 = new Label();
+            date22 = new Panel();
+            sunday4 = new Label();
+            date15 = new Panel();
+            sunday3 = new Label();
+            date8 = new Panel();
+            sunday2 = new Label();
+            date1 = new Panel();
+            sunday1 = new Label();
+            flowLayoutPanel1.SuspendLayout();
+            panel1.SuspendLayout();
+            panel2.SuspendLayout();
+            panel4.SuspendLayout();
+            date21.SuspendLayout();
+            date34.SuspendLayout();
+            date35.SuspendLayout();
+            date33.SuspendLayout();
+            date28.SuspendLayout();
+            date14.SuspendLayout();
+            date7.SuspendLayout();
+            date27.SuspendLayout();
+            date20.SuspendLayout();
+            date13.SuspendLayout();
+            date6.SuspendLayout();
+            date25.SuspendLayout();
+            date18.SuspendLayout();
+            date11.SuspendLayout();
+            date4.SuspendLayout();
+            date37.SuspendLayout();
+            date30.SuspendLayout();
+            date23.SuspendLayout();
+            date16.SuspendLayout();
+            date9.SuspendLayout();
+            date2.SuspendLayout();
+            date26.SuspendLayout();
+            date19.SuspendLayout();
+            date12.SuspendLayout();
+            date5.SuspendLayout();
+            date31.SuspendLayout();
+            date24.SuspendLayout();
+            date17.SuspendLayout();
+            date10.SuspendLayout();
+            date3.SuspendLayout();
+            date32.SuspendLayout();
+            date36.SuspendLayout();
+            date29.SuspendLayout();
+            date22.SuspendLayout();
+            date15.SuspendLayout();
+            date8.SuspendLayout();
+            date1.SuspendLayout();
+            SuspendLayout();
             // 
             // label1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Montserrat SemiBold", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(24, 24);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(193, 51);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "Calendar";
+            label1.AutoSize = true;
+            label1.Font = new Font("Montserrat SemiBold", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.White;
+            label1.Location = new Point(28, 24);
+            label1.Margin = new Padding(4, 0, 4, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(193, 51);
+            label1.TabIndex = 1;
+            label1.Text = "Calendar";
             // 
             // flowLayoutPanel1
             // 
-            this.flowLayoutPanel1.Controls.Add(this.panel1);
-            this.flowLayoutPanel1.Controls.Add(this.panel2);
-            this.flowLayoutPanel1.Location = new System.Drawing.Point(16, 16);
-            this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(1176, 752);
-            this.flowLayoutPanel1.TabIndex = 2;
+            flowLayoutPanel1.Controls.Add(panel1);
+            flowLayoutPanel1.Controls.Add(panel2);
+            flowLayoutPanel1.Location = new Point(8, 8);
+            flowLayoutPanel1.Margin = new Padding(4, 3, 4, 3);
+            flowLayoutPanel1.Name = "flowLayoutPanel1";
+            flowLayoutPanel1.Size = new Size(1372, 868);
+            flowLayoutPanel1.TabIndex = 2;
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.panel1.Controls.Add(this.lblMonthYear);
-            this.panel1.Controls.Add(this.dateTimePicker1);
-            this.panel1.Controls.Add(this.forwardMonth);
-            this.panel1.Controls.Add(this.backMonth);
-            this.panel1.Controls.Add(this.addEventBtn);
-            this.panel1.Controls.Add(this.label1);
-            this.panel1.Location = new System.Drawing.Point(3, 3);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1173, 117);
-            this.panel1.TabIndex = 2;
+            panel1.BackColor = Color.FromArgb(6, 32, 43);
+            panel1.Controls.Add(lblMonthYear);
+            panel1.Controls.Add(dateTimePicker1);
+            panel1.Controls.Add(forwardMonth);
+            panel1.Controls.Add(backMonth);
+            panel1.Controls.Add(addEventBtn);
+            panel1.Controls.Add(label1);
+            panel1.Location = new Point(4, 3);
+            panel1.Margin = new Padding(4, 3, 4, 3);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(1368, 135);
+            panel1.TabIndex = 2;
             // 
             // lblMonthYear
             // 
-            this.lblMonthYear.AutoSize = true;
-            this.lblMonthYear.Font = new System.Drawing.Font("Montserrat SemiBold", 24F, System.Drawing.FontStyle.Bold);
-            this.lblMonthYear.ForeColor = System.Drawing.Color.White;
-            this.lblMonthYear.Location = new System.Drawing.Point(440, 32);
-            this.lblMonthYear.Name = "lblMonthYear";
-            this.lblMonthYear.Size = new System.Drawing.Size(209, 44);
-            this.lblMonthYear.TabIndex = 7;
-            this.lblMonthYear.Text = "Month Year";
+            lblMonthYear.AutoSize = true;
+            lblMonthYear.Font = new Font("Montserrat SemiBold", 24F, FontStyle.Bold);
+            lblMonthYear.ForeColor = Color.White;
+            lblMonthYear.Location = new Point(513, 37);
+            lblMonthYear.Margin = new Padding(4, 0, 4, 0);
+            lblMonthYear.Name = "lblMonthYear";
+            lblMonthYear.Size = new Size(209, 44);
+            lblMonthYear.TabIndex = 7;
+            lblMonthYear.Text = "Month Year";
             // 
             // dateTimePicker1
             // 
-            this.dateTimePicker1.CalendarFont = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateTimePicker1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.dateTimePicker1.Location = new System.Drawing.Point(376, 80);
-            this.dateTimePicker1.Name = "dateTimePicker1";
-            this.dateTimePicker1.Size = new System.Drawing.Size(360, 26);
-            this.dateTimePicker1.TabIndex = 6;
-            this.dateTimePicker1.ValueChanged += new System.EventHandler(this.dateTimePicker1_ValueChanged);
+            dateTimePicker1.CalendarFont = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dateTimePicker1.Font = new Font("Microsoft Sans Serif", 12F);
+            dateTimePicker1.Location = new Point(439, 92);
+            dateTimePicker1.Margin = new Padding(4, 3, 4, 3);
+            dateTimePicker1.Name = "dateTimePicker1";
+            dateTimePicker1.Size = new Size(419, 26);
+            dateTimePicker1.TabIndex = 6;
+            dateTimePicker1.ValueChanged += dateTimePicker1_ValueChanged;
             // 
             // forwardMonth
             // 
-            this.forwardMonth.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.forwardMonth.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.forwardMonth.Font = new System.Drawing.Font("Montserrat Black", 36F, System.Drawing.FontStyle.Bold);
-            this.forwardMonth.ForeColor = System.Drawing.Color.White;
-            this.forwardMonth.Location = new System.Drawing.Point(928, 8);
-            this.forwardMonth.Name = "forwardMonth";
-            this.forwardMonth.Size = new System.Drawing.Size(88, 88);
-            this.forwardMonth.TabIndex = 5;
-            this.forwardMonth.Text = ">";
-            this.forwardMonth.UseVisualStyleBackColor = true;
-            this.forwardMonth.Click += new System.EventHandler(this.forwardMonth_Click);
+            forwardMonth.BackgroundImageLayout = ImageLayout.None;
+            forwardMonth.FlatStyle = FlatStyle.Popup;
+            forwardMonth.Font = new Font("Montserrat Black", 36F, FontStyle.Bold);
+            forwardMonth.ForeColor = Color.White;
+            forwardMonth.Location = new Point(1083, 9);
+            forwardMonth.Margin = new Padding(4, 3, 4, 3);
+            forwardMonth.Name = "forwardMonth";
+            forwardMonth.Size = new Size(103, 102);
+            forwardMonth.TabIndex = 5;
+            forwardMonth.Text = ">";
+            forwardMonth.UseVisualStyleBackColor = true;
+            forwardMonth.Click += forwardMonth_Click;
             // 
             // backMonth
             // 
-            this.backMonth.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.backMonth.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.backMonth.Font = new System.Drawing.Font("Montserrat Black", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.backMonth.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.backMonth.Location = new System.Drawing.Point(824, 8);
-            this.backMonth.Name = "backMonth";
-            this.backMonth.Size = new System.Drawing.Size(88, 88);
-            this.backMonth.TabIndex = 4;
-            this.backMonth.Text = "<";
-            this.backMonth.UseVisualStyleBackColor = true;
-            this.backMonth.Click += new System.EventHandler(this.backMonth_Click);
+            backMonth.BackgroundImageLayout = ImageLayout.None;
+            backMonth.FlatStyle = FlatStyle.Popup;
+            backMonth.Font = new Font("Montserrat Black", 36F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            backMonth.ForeColor = Color.WhiteSmoke;
+            backMonth.Location = new Point(961, 9);
+            backMonth.Margin = new Padding(4, 3, 4, 3);
+            backMonth.Name = "backMonth";
+            backMonth.Size = new Size(103, 102);
+            backMonth.TabIndex = 4;
+            backMonth.Text = "<";
+            backMonth.UseVisualStyleBackColor = true;
+            backMonth.Click += backMonth_Click;
             // 
             // addEventBtn
             // 
-            this.addEventBtn.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.addEventBtn.Font = new System.Drawing.Font("Montserrat SemiBold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.addEventBtn.ForeColor = System.Drawing.Color.White;
-            this.addEventBtn.Location = new System.Drawing.Point(1032, 8);
-            this.addEventBtn.Name = "addEventBtn";
-            this.addEventBtn.Size = new System.Drawing.Size(96, 88);
-            this.addEventBtn.TabIndex = 0;
-            this.addEventBtn.Text = "Add Event";
-            this.addEventBtn.UseVisualStyleBackColor = true;
+            addEventBtn.FlatStyle = FlatStyle.Popup;
+            addEventBtn.Font = new Font("Montserrat SemiBold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            addEventBtn.ForeColor = Color.White;
+            addEventBtn.Location = new Point(1204, 9);
+            addEventBtn.Margin = new Padding(4, 3, 4, 3);
+            addEventBtn.Name = "addEventBtn";
+            addEventBtn.Size = new Size(112, 102);
+            addEventBtn.TabIndex = 0;
+            addEventBtn.Text = "Add Event";
+            addEventBtn.UseVisualStyleBackColor = true;
             // 
             // panel2
             // 
-            this.panel2.AutoScroll = true;
-            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(253)))), ((int)(((byte)(235)))), ((int)(((byte)(158)))));
-            this.panel2.Controls.Add(this.panel4);
-            this.panel2.Controls.Add(this.label5);
-            this.panel2.Controls.Add(this.label4);
-            this.panel2.Controls.Add(this.label2);
-            this.panel2.Controls.Add(this.label3);
-            this.panel2.Controls.Add(this.label6);
-            this.panel2.Controls.Add(this.label8);
-            this.panel2.Controls.Add(this.label7);
-            this.panel2.Controls.Add(this.tuesday6);
-            this.panel2.Controls.Add(this.wednesday6);
-            this.panel2.Controls.Add(this.thursday6);
-            this.panel2.Controls.Add(this.friday6);
-            this.panel2.Controls.Add(this.saturday6);
-            this.panel2.Controls.Add(this.date21);
-            this.panel2.Controls.Add(this.date34);
-            this.panel2.Controls.Add(this.date35);
-            this.panel2.Controls.Add(this.date33);
-            this.panel2.Controls.Add(this.date28);
-            this.panel2.Controls.Add(this.date14);
-            this.panel2.Controls.Add(this.date7);
-            this.panel2.Controls.Add(this.date27);
-            this.panel2.Controls.Add(this.date20);
-            this.panel2.Controls.Add(this.date13);
-            this.panel2.Controls.Add(this.date6);
-            this.panel2.Controls.Add(this.date25);
-            this.panel2.Controls.Add(this.date18);
-            this.panel2.Controls.Add(this.date11);
-            this.panel2.Controls.Add(this.date4);
-            this.panel2.Controls.Add(this.date37);
-            this.panel2.Controls.Add(this.date30);
-            this.panel2.Controls.Add(this.date23);
-            this.panel2.Controls.Add(this.date16);
-            this.panel2.Controls.Add(this.date9);
-            this.panel2.Controls.Add(this.date2);
-            this.panel2.Controls.Add(this.date26);
-            this.panel2.Controls.Add(this.date19);
-            this.panel2.Controls.Add(this.date12);
-            this.panel2.Controls.Add(this.date5);
-            this.panel2.Controls.Add(this.date31);
-            this.panel2.Controls.Add(this.date24);
-            this.panel2.Controls.Add(this.date17);
-            this.panel2.Controls.Add(this.date10);
-            this.panel2.Controls.Add(this.date3);
-            this.panel2.Controls.Add(this.date32);
-            this.panel2.Controls.Add(this.date36);
-            this.panel2.Controls.Add(this.date29);
-            this.panel2.Controls.Add(this.date22);
-            this.panel2.Controls.Add(this.date15);
-            this.panel2.Controls.Add(this.date8);
-            this.panel2.Controls.Add(this.date1);
-            this.panel2.Location = new System.Drawing.Point(3, 126);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1173, 766);
-            this.panel2.TabIndex = 3;
+            panel2.AutoScroll = true;
+            panel2.BackColor = Color.FromArgb(253, 235, 158);
+            panel2.Controls.Add(panel4);
+            panel2.Controls.Add(label5);
+            panel2.Controls.Add(label4);
+            panel2.Controls.Add(label2);
+            panel2.Controls.Add(label3);
+            panel2.Controls.Add(label6);
+            panel2.Controls.Add(label8);
+            panel2.Controls.Add(label7);
+            panel2.Controls.Add(tuesday6);
+            panel2.Controls.Add(wednesday6);
+            panel2.Controls.Add(thursday6);
+            panel2.Controls.Add(friday6);
+            panel2.Controls.Add(saturday6);
+            panel2.Controls.Add(date21);
+            panel2.Controls.Add(date34);
+            panel2.Controls.Add(date35);
+            panel2.Controls.Add(date33);
+            panel2.Controls.Add(date28);
+            panel2.Controls.Add(date14);
+            panel2.Controls.Add(date7);
+            panel2.Controls.Add(date27);
+            panel2.Controls.Add(date20);
+            panel2.Controls.Add(date13);
+            panel2.Controls.Add(date6);
+            panel2.Controls.Add(date25);
+            panel2.Controls.Add(date18);
+            panel2.Controls.Add(date11);
+            panel2.Controls.Add(date4);
+            panel2.Controls.Add(date37);
+            panel2.Controls.Add(date30);
+            panel2.Controls.Add(date23);
+            panel2.Controls.Add(date16);
+            panel2.Controls.Add(date9);
+            panel2.Controls.Add(date2);
+            panel2.Controls.Add(date26);
+            panel2.Controls.Add(date19);
+            panel2.Controls.Add(date12);
+            panel2.Controls.Add(date5);
+            panel2.Controls.Add(date31);
+            panel2.Controls.Add(date24);
+            panel2.Controls.Add(date17);
+            panel2.Controls.Add(date10);
+            panel2.Controls.Add(date3);
+            panel2.Controls.Add(date32);
+            panel2.Controls.Add(date36);
+            panel2.Controls.Add(date29);
+            panel2.Controls.Add(date22);
+            panel2.Controls.Add(date15);
+            panel2.Controls.Add(date8);
+            panel2.Controls.Add(date1);
+            panel2.Location = new Point(4, 144);
+            panel2.Margin = new Padding(4, 3, 4, 3);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(1368, 884);
+            panel2.TabIndex = 3;
             // 
             // panel4
             // 
-            this.panel4.BackColor = System.Drawing.Color.White;
-            this.panel4.Controls.Add(this.label9);
-            this.panel4.Location = new System.Drawing.Point(816, 24);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(328, 712);
-            this.panel4.TabIndex = 32;
+            panel4.BackColor = Color.White;
+            panel4.Controls.Add(label9);
+            panel4.Location = new Point(952, 28);
+            panel4.Margin = new Padding(4, 3, 4, 3);
+            panel4.Name = "panel4";
+            panel4.Size = new Size(383, 822);
+            panel4.TabIndex = 32;
             // 
             // label9
             // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Montserrat SemiBold", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(16, 16);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(86, 29);
-            this.label9.TabIndex = 0;
-            this.label9.Text = "Events";
+            label9.AutoSize = true;
+            label9.Font = new Font("Montserrat SemiBold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label9.Location = new Point(19, 18);
+            label9.Margin = new Padding(4, 0, 4, 0);
+            label9.Name = "label9";
+            label9.Size = new Size(86, 29);
+            label9.TabIndex = 0;
+            label9.Text = "Events";
             // 
             // label5
             // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label5.Location = new System.Drawing.Point(376, 48);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(96, 20);
-            this.label5.TabIndex = 2;
-            this.label5.Text = "Wednesday";
+            label5.AutoSize = true;
+            label5.Font = new Font("Montserrat SemiBold", 10F, FontStyle.Bold);
+            label5.ForeColor = Color.FromArgb(6, 32, 43);
+            label5.Location = new Point(439, 55);
+            label5.Margin = new Padding(4, 0, 4, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(96, 20);
+            label5.TabIndex = 2;
+            label5.Text = "Wednesday";
             // 
             // label4
             // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label4.Location = new System.Drawing.Point(272, 48);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(70, 20);
-            this.label4.TabIndex = 2;
-            this.label4.Text = "Tuesday";
+            label4.AutoSize = true;
+            label4.Font = new Font("Montserrat SemiBold", 10F, FontStyle.Bold);
+            label4.ForeColor = Color.FromArgb(6, 32, 43);
+            label4.Location = new Point(317, 55);
+            label4.Margin = new Padding(4, 0, 4, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(70, 20);
+            label4.TabIndex = 2;
+            label4.Text = "Tuesday";
             // 
             // label2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label2.Location = new System.Drawing.Point(48, 48);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(65, 20);
-            this.label2.TabIndex = 2;
-            this.label2.Text = "Sunday";
+            label2.AutoSize = true;
+            label2.Font = new Font("Montserrat SemiBold", 10F, FontStyle.Bold);
+            label2.ForeColor = Color.FromArgb(6, 32, 43);
+            label2.Location = new Point(56, 55);
+            label2.Margin = new Padding(4, 0, 4, 0);
+            label2.Name = "label2";
+            label2.Size = new Size(65, 20);
+            label2.TabIndex = 2;
+            label2.Text = "Sunday";
             // 
             // label3
             // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label3.Location = new System.Drawing.Point(152, 48);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(68, 20);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "Monday";
+            label3.AutoSize = true;
+            label3.Font = new Font("Montserrat SemiBold", 10F, FontStyle.Bold);
+            label3.ForeColor = Color.FromArgb(6, 32, 43);
+            label3.Location = new Point(177, 55);
+            label3.Margin = new Padding(4, 0, 4, 0);
+            label3.Name = "label3";
+            label3.Size = new Size(68, 20);
+            label3.TabIndex = 2;
+            label3.Text = "Monday";
             // 
             // label6
             // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label6.Location = new System.Drawing.Point(496, 48);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(77, 20);
-            this.label6.TabIndex = 2;
-            this.label6.Text = "Thursday";
+            label6.AutoSize = true;
+            label6.Font = new Font("Montserrat SemiBold", 10F, FontStyle.Bold);
+            label6.ForeColor = Color.FromArgb(6, 32, 43);
+            label6.Location = new Point(579, 55);
+            label6.Margin = new Padding(4, 0, 4, 0);
+            label6.Name = "label6";
+            label6.Size = new Size(77, 20);
+            label6.TabIndex = 2;
+            label6.Text = "Thursday";
             // 
             // label8
             // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label8.Location = new System.Drawing.Point(720, 48);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(76, 20);
-            this.label8.TabIndex = 2;
-            this.label8.Text = "Saturday";
+            label8.AutoSize = true;
+            label8.Font = new Font("Montserrat SemiBold", 10F, FontStyle.Bold);
+            label8.ForeColor = Color.FromArgb(6, 32, 43);
+            label8.Location = new Point(840, 55);
+            label8.Margin = new Padding(4, 0, 4, 0);
+            label8.Name = "label8";
+            label8.Size = new Size(76, 20);
+            label8.TabIndex = 2;
+            label8.Text = "Saturday";
             // 
             // label7
             // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Montserrat SemiBold", 10F, System.Drawing.FontStyle.Bold);
-            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label7.Location = new System.Drawing.Point(616, 48);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(55, 20);
-            this.label7.TabIndex = 2;
-            this.label7.Text = "Friday";
+            label7.AutoSize = true;
+            label7.Font = new Font("Montserrat SemiBold", 10F, FontStyle.Bold);
+            label7.ForeColor = Color.FromArgb(6, 32, 43);
+            label7.Location = new Point(719, 55);
+            label7.Margin = new Padding(4, 0, 4, 0);
+            label7.Name = "label7";
+            label7.Size = new Size(55, 20);
+            label7.TabIndex = 2;
+            label7.Text = "Friday";
             // 
             // tuesday6
             // 
-            this.tuesday6.AutoSize = true;
-            this.tuesday6.Font = new System.Drawing.Font("Montserrat", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tuesday6.Location = new System.Drawing.Point(296, 536);
-            this.tuesday6.Name = "tuesday6";
-            this.tuesday6.Size = new System.Drawing.Size(0, 37);
-            this.tuesday6.TabIndex = 24;
+            tuesday6.AutoSize = true;
+            tuesday6.Font = new Font("Montserrat", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            tuesday6.Location = new Point(345, 618);
+            tuesday6.Margin = new Padding(4, 0, 4, 0);
+            tuesday6.Name = "tuesday6";
+            tuesday6.Size = new Size(0, 37);
+            tuesday6.TabIndex = 24;
             // 
             // wednesday6
             // 
-            this.wednesday6.AutoSize = true;
-            this.wednesday6.Font = new System.Drawing.Font("Montserrat", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.wednesday6.Location = new System.Drawing.Point(408, 536);
-            this.wednesday6.Name = "wednesday6";
-            this.wednesday6.Size = new System.Drawing.Size(0, 37);
-            this.wednesday6.TabIndex = 24;
+            wednesday6.AutoSize = true;
+            wednesday6.Font = new Font("Montserrat", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            wednesday6.Location = new Point(476, 618);
+            wednesday6.Margin = new Padding(4, 0, 4, 0);
+            wednesday6.Name = "wednesday6";
+            wednesday6.Size = new Size(0, 37);
+            wednesday6.TabIndex = 24;
             // 
             // thursday6
             // 
-            this.thursday6.AutoSize = true;
-            this.thursday6.Font = new System.Drawing.Font("Montserrat", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.thursday6.Location = new System.Drawing.Point(520, 536);
-            this.thursday6.Name = "thursday6";
-            this.thursday6.Size = new System.Drawing.Size(0, 37);
-            this.thursday6.TabIndex = 24;
+            thursday6.AutoSize = true;
+            thursday6.Font = new Font("Montserrat", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            thursday6.Location = new Point(607, 618);
+            thursday6.Margin = new Padding(4, 0, 4, 0);
+            thursday6.Name = "thursday6";
+            thursday6.Size = new Size(0, 37);
+            thursday6.TabIndex = 24;
             // 
             // friday6
             // 
-            this.friday6.AutoSize = true;
-            this.friday6.Font = new System.Drawing.Font("Montserrat", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.friday6.Location = new System.Drawing.Point(632, 536);
-            this.friday6.Name = "friday6";
-            this.friday6.Size = new System.Drawing.Size(0, 37);
-            this.friday6.TabIndex = 24;
+            friday6.AutoSize = true;
+            friday6.Font = new Font("Montserrat", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            friday6.Location = new Point(737, 618);
+            friday6.Margin = new Padding(4, 0, 4, 0);
+            friday6.Name = "friday6";
+            friday6.Size = new Size(0, 37);
+            friday6.TabIndex = 24;
             // 
             // saturday6
             // 
-            this.saturday6.AutoSize = true;
-            this.saturday6.Font = new System.Drawing.Font("Montserrat", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.saturday6.Location = new System.Drawing.Point(744, 544);
-            this.saturday6.Name = "saturday6";
-            this.saturday6.Size = new System.Drawing.Size(0, 37);
-            this.saturday6.TabIndex = 24;
+            saturday6.AutoSize = true;
+            saturday6.Font = new Font("Montserrat", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            saturday6.Location = new Point(868, 628);
+            saturday6.Margin = new Padding(4, 0, 4, 0);
+            saturday6.Name = "saturday6";
+            saturday6.Size = new Size(0, 37);
+            saturday6.TabIndex = 24;
             // 
             // date21
             // 
-            this.date21.BackColor = System.Drawing.Color.White;
-            this.date21.Controls.Add(this.saturday3);
-            this.date21.Location = new System.Drawing.Point(712, 256);
-            this.date21.Name = "date21";
-            this.date21.Size = new System.Drawing.Size(88, 64);
-            this.date21.TabIndex = 0;
+            date21.BackColor = Color.White;
+            date21.Controls.Add(saturday3);
+            date21.Location = new Point(831, 295);
+            date21.Margin = new Padding(4, 3, 4, 3);
+            date21.Name = "date21";
+            date21.Size = new Size(103, 74);
+            date21.TabIndex = 0;
             // 
             // saturday3
             // 
-            this.saturday3.AutoSize = true;
-            this.saturday3.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.saturday3.Location = new System.Drawing.Point(16, 8);
-            this.saturday3.Name = "saturday3";
-            this.saturday3.Size = new System.Drawing.Size(28, 30);
-            this.saturday3.TabIndex = 22;
-            this.saturday3.Text = "0";
+            saturday3.AutoSize = true;
+            saturday3.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            saturday3.Location = new Point(19, 9);
+            saturday3.Margin = new Padding(4, 0, 4, 0);
+            saturday3.Name = "saturday3";
+            saturday3.Size = new Size(28, 30);
+            saturday3.TabIndex = 22;
+            saturday3.Text = "0";
             // 
             // date34
             // 
-            this.date34.BackColor = System.Drawing.Color.White;
-            this.date34.Controls.Add(this.friday5);
-            this.date34.Location = new System.Drawing.Point(600, 432);
-            this.date34.Name = "date34";
-            this.date34.Size = new System.Drawing.Size(88, 64);
-            this.date34.TabIndex = 26;
+            date34.BackColor = Color.White;
+            date34.Controls.Add(friday5);
+            date34.Location = new Point(700, 498);
+            date34.Margin = new Padding(4, 3, 4, 3);
+            date34.Name = "date34";
+            date34.Size = new Size(103, 74);
+            date34.TabIndex = 26;
             // 
             // friday5
             // 
-            this.friday5.AutoSize = true;
-            this.friday5.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.friday5.Location = new System.Drawing.Point(16, 8);
-            this.friday5.Name = "friday5";
-            this.friday5.Size = new System.Drawing.Size(28, 30);
-            this.friday5.TabIndex = 24;
-            this.friday5.Text = "0";
+            friday5.AutoSize = true;
+            friday5.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            friday5.Location = new Point(19, 9);
+            friday5.Margin = new Padding(4, 0, 4, 0);
+            friday5.Name = "friday5";
+            friday5.Size = new Size(28, 30);
+            friday5.TabIndex = 24;
+            friday5.Text = "0";
             // 
             // date35
             // 
-            this.date35.BackColor = System.Drawing.Color.White;
-            this.date35.Controls.Add(this.saturday5);
-            this.date35.Location = new System.Drawing.Point(712, 432);
-            this.date35.Name = "date35";
-            this.date35.Size = new System.Drawing.Size(88, 64);
-            this.date35.TabIndex = 29;
+            date35.BackColor = Color.White;
+            date35.Controls.Add(saturday5);
+            date35.Location = new Point(831, 498);
+            date35.Margin = new Padding(4, 3, 4, 3);
+            date35.Name = "date35";
+            date35.Size = new Size(103, 74);
+            date35.TabIndex = 29;
             // 
             // saturday5
             // 
-            this.saturday5.AutoSize = true;
-            this.saturday5.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.saturday5.Location = new System.Drawing.Point(16, 8);
-            this.saturday5.Name = "saturday5";
-            this.saturday5.Size = new System.Drawing.Size(28, 30);
-            this.saturday5.TabIndex = 24;
-            this.saturday5.Text = "0";
+            saturday5.AutoSize = true;
+            saturday5.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            saturday5.Location = new Point(19, 9);
+            saturday5.Margin = new Padding(4, 0, 4, 0);
+            saturday5.Name = "saturday5";
+            saturday5.Size = new Size(28, 30);
+            saturday5.TabIndex = 24;
+            saturday5.Text = "0";
             // 
             // date33
             // 
-            this.date33.BackColor = System.Drawing.Color.White;
-            this.date33.Controls.Add(this.thursday5);
-            this.date33.Location = new System.Drawing.Point(488, 432);
-            this.date33.Name = "date33";
-            this.date33.Size = new System.Drawing.Size(88, 64);
-            this.date33.TabIndex = 31;
+            date33.BackColor = Color.White;
+            date33.Controls.Add(thursday5);
+            date33.Location = new Point(569, 498);
+            date33.Margin = new Padding(4, 3, 4, 3);
+            date33.Name = "date33";
+            date33.Size = new Size(103, 74);
+            date33.TabIndex = 31;
             // 
             // thursday5
             // 
-            this.thursday5.AutoSize = true;
-            this.thursday5.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.thursday5.Location = new System.Drawing.Point(16, 8);
-            this.thursday5.Name = "thursday5";
-            this.thursday5.Size = new System.Drawing.Size(28, 30);
-            this.thursday5.TabIndex = 24;
-            this.thursday5.Text = "0";
+            thursday5.AutoSize = true;
+            thursday5.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            thursday5.Location = new Point(19, 9);
+            thursday5.Margin = new Padding(4, 0, 4, 0);
+            thursday5.Name = "thursday5";
+            thursday5.Size = new Size(28, 30);
+            thursday5.TabIndex = 24;
+            thursday5.Text = "0";
             // 
             // date28
             // 
-            this.date28.BackColor = System.Drawing.Color.White;
-            this.date28.Controls.Add(this.saturday4);
-            this.date28.Location = new System.Drawing.Point(712, 344);
-            this.date28.Name = "date28";
-            this.date28.Size = new System.Drawing.Size(88, 64);
-            this.date28.TabIndex = 0;
+            date28.BackColor = Color.White;
+            date28.Controls.Add(saturday4);
+            date28.Location = new Point(831, 397);
+            date28.Margin = new Padding(4, 3, 4, 3);
+            date28.Name = "date28";
+            date28.Size = new Size(103, 74);
+            date28.TabIndex = 0;
             // 
             // saturday4
             // 
-            this.saturday4.AutoSize = true;
-            this.saturday4.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.saturday4.Location = new System.Drawing.Point(16, 8);
-            this.saturday4.Name = "saturday4";
-            this.saturday4.Size = new System.Drawing.Size(28, 30);
-            this.saturday4.TabIndex = 24;
-            this.saturday4.Text = "0";
+            saturday4.AutoSize = true;
+            saturday4.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            saturday4.Location = new Point(19, 9);
+            saturday4.Margin = new Padding(4, 0, 4, 0);
+            saturday4.Name = "saturday4";
+            saturday4.Size = new Size(28, 30);
+            saturday4.TabIndex = 24;
+            saturday4.Text = "0";
             // 
             // date14
             // 
-            this.date14.BackColor = System.Drawing.Color.White;
-            this.date14.Controls.Add(this.saturday2);
-            this.date14.Location = new System.Drawing.Point(712, 168);
-            this.date14.Name = "date14";
-            this.date14.Size = new System.Drawing.Size(88, 64);
-            this.date14.TabIndex = 0;
+            date14.BackColor = Color.White;
+            date14.Controls.Add(saturday2);
+            date14.Location = new Point(831, 194);
+            date14.Margin = new Padding(4, 3, 4, 3);
+            date14.Name = "date14";
+            date14.Size = new Size(103, 74);
+            date14.TabIndex = 0;
             // 
             // saturday2
             // 
-            this.saturday2.AutoSize = true;
-            this.saturday2.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.saturday2.Location = new System.Drawing.Point(16, 8);
-            this.saturday2.Name = "saturday2";
-            this.saturday2.Size = new System.Drawing.Size(28, 30);
-            this.saturday2.TabIndex = 13;
-            this.saturday2.Text = "0";
+            saturday2.AutoSize = true;
+            saturday2.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            saturday2.Location = new Point(19, 9);
+            saturday2.Margin = new Padding(4, 0, 4, 0);
+            saturday2.Name = "saturday2";
+            saturday2.Size = new Size(28, 30);
+            saturday2.TabIndex = 13;
+            saturday2.Text = "0";
             // 
             // date7
             // 
-            this.date7.BackColor = System.Drawing.Color.White;
-            this.date7.Controls.Add(this.saturday1);
-            this.date7.Location = new System.Drawing.Point(712, 80);
-            this.date7.Name = "date7";
-            this.date7.Size = new System.Drawing.Size(88, 64);
-            this.date7.TabIndex = 0;
+            date7.BackColor = Color.White;
+            date7.Controls.Add(saturday1);
+            date7.Location = new Point(831, 92);
+            date7.Margin = new Padding(4, 3, 4, 3);
+            date7.Name = "date7";
+            date7.Size = new Size(103, 74);
+            date7.TabIndex = 0;
             // 
             // saturday1
             // 
-            this.saturday1.AutoSize = true;
-            this.saturday1.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.saturday1.Location = new System.Drawing.Point(16, 8);
-            this.saturday1.Name = "saturday1";
-            this.saturday1.Size = new System.Drawing.Size(28, 30);
-            this.saturday1.TabIndex = 6;
-            this.saturday1.Text = "0";
+            saturday1.AutoSize = true;
+            saturday1.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            saturday1.Location = new Point(19, 9);
+            saturday1.Margin = new Padding(4, 0, 4, 0);
+            saturday1.Name = "saturday1";
+            saturday1.Size = new Size(28, 30);
+            saturday1.TabIndex = 6;
+            saturday1.Text = "0";
             // 
             // date27
             // 
-            this.date27.BackColor = System.Drawing.Color.White;
-            this.date27.Controls.Add(this.friday4);
-            this.date27.Location = new System.Drawing.Point(600, 344);
-            this.date27.Name = "date27";
-            this.date27.Size = new System.Drawing.Size(88, 64);
-            this.date27.TabIndex = 0;
+            date27.BackColor = Color.White;
+            date27.Controls.Add(friday4);
+            date27.Location = new Point(700, 397);
+            date27.Margin = new Padding(4, 3, 4, 3);
+            date27.Name = "date27";
+            date27.Size = new Size(103, 74);
+            date27.TabIndex = 0;
             // 
             // friday4
             // 
-            this.friday4.AutoSize = true;
-            this.friday4.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.friday4.Location = new System.Drawing.Point(16, 8);
-            this.friday4.Name = "friday4";
-            this.friday4.Size = new System.Drawing.Size(28, 30);
-            this.friday4.TabIndex = 24;
-            this.friday4.Text = "0";
+            friday4.AutoSize = true;
+            friday4.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            friday4.Location = new Point(19, 9);
+            friday4.Margin = new Padding(4, 0, 4, 0);
+            friday4.Name = "friday4";
+            friday4.Size = new Size(28, 30);
+            friday4.TabIndex = 24;
+            friday4.Text = "0";
             // 
             // date20
             // 
-            this.date20.BackColor = System.Drawing.Color.White;
-            this.date20.Controls.Add(this.friday3);
-            this.date20.Location = new System.Drawing.Point(600, 256);
-            this.date20.Name = "date20";
-            this.date20.Size = new System.Drawing.Size(88, 64);
-            this.date20.TabIndex = 0;
+            date20.BackColor = Color.White;
+            date20.Controls.Add(friday3);
+            date20.Location = new Point(700, 295);
+            date20.Margin = new Padding(4, 3, 4, 3);
+            date20.Name = "date20";
+            date20.Size = new Size(103, 74);
+            date20.TabIndex = 0;
             // 
             // friday3
             // 
-            this.friday3.AutoSize = true;
-            this.friday3.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.friday3.Location = new System.Drawing.Point(16, 8);
-            this.friday3.Name = "friday3";
-            this.friday3.Size = new System.Drawing.Size(28, 30);
-            this.friday3.TabIndex = 22;
-            this.friday3.Text = "0";
+            friday3.AutoSize = true;
+            friday3.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            friday3.Location = new Point(19, 9);
+            friday3.Margin = new Padding(4, 0, 4, 0);
+            friday3.Name = "friday3";
+            friday3.Size = new Size(28, 30);
+            friday3.TabIndex = 22;
+            friday3.Text = "0";
             // 
             // date13
             // 
-            this.date13.BackColor = System.Drawing.Color.White;
-            this.date13.Controls.Add(this.friday2);
-            this.date13.Location = new System.Drawing.Point(600, 168);
-            this.date13.Name = "date13";
-            this.date13.Size = new System.Drawing.Size(88, 64);
-            this.date13.TabIndex = 0;
+            date13.BackColor = Color.White;
+            date13.Controls.Add(friday2);
+            date13.Location = new Point(700, 194);
+            date13.Margin = new Padding(4, 3, 4, 3);
+            date13.Name = "date13";
+            date13.Size = new Size(103, 74);
+            date13.TabIndex = 0;
             // 
             // friday2
             // 
-            this.friday2.AutoSize = true;
-            this.friday2.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.friday2.Location = new System.Drawing.Point(16, 8);
-            this.friday2.Name = "friday2";
-            this.friday2.Size = new System.Drawing.Size(28, 30);
-            this.friday2.TabIndex = 12;
-            this.friday2.Text = "0";
+            friday2.AutoSize = true;
+            friday2.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            friday2.Location = new Point(19, 9);
+            friday2.Margin = new Padding(4, 0, 4, 0);
+            friday2.Name = "friday2";
+            friday2.Size = new Size(28, 30);
+            friday2.TabIndex = 12;
+            friday2.Text = "0";
             // 
             // date6
             // 
-            this.date6.BackColor = System.Drawing.Color.White;
-            this.date6.Controls.Add(this.friday1);
-            this.date6.Location = new System.Drawing.Point(600, 80);
-            this.date6.Name = "date6";
-            this.date6.Size = new System.Drawing.Size(88, 64);
-            this.date6.TabIndex = 0;
+            date6.BackColor = Color.White;
+            date6.Controls.Add(friday1);
+            date6.Location = new Point(700, 92);
+            date6.Margin = new Padding(4, 3, 4, 3);
+            date6.Name = "date6";
+            date6.Size = new Size(103, 74);
+            date6.TabIndex = 0;
             // 
             // friday1
             // 
-            this.friday1.AutoSize = true;
-            this.friday1.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.friday1.Location = new System.Drawing.Point(16, 8);
-            this.friday1.Name = "friday1";
-            this.friday1.Size = new System.Drawing.Size(28, 30);
-            this.friday1.TabIndex = 1;
-            this.friday1.Text = "0";
+            friday1.AutoSize = true;
+            friday1.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            friday1.Location = new Point(19, 9);
+            friday1.Margin = new Padding(4, 0, 4, 0);
+            friday1.Name = "friday1";
+            friday1.Size = new Size(28, 30);
+            friday1.TabIndex = 1;
+            friday1.Text = "0";
             // 
             // date25
             // 
-            this.date25.BackColor = System.Drawing.Color.White;
-            this.date25.Controls.Add(this.wednesday4);
-            this.date25.Location = new System.Drawing.Point(376, 344);
-            this.date25.Name = "date25";
-            this.date25.Size = new System.Drawing.Size(88, 64);
-            this.date25.TabIndex = 0;
+            date25.BackColor = Color.White;
+            date25.Controls.Add(wednesday4);
+            date25.Location = new Point(439, 397);
+            date25.Margin = new Padding(4, 3, 4, 3);
+            date25.Name = "date25";
+            date25.Size = new Size(103, 74);
+            date25.TabIndex = 0;
             // 
             // wednesday4
             // 
-            this.wednesday4.AutoSize = true;
-            this.wednesday4.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.wednesday4.Location = new System.Drawing.Point(16, 8);
-            this.wednesday4.Name = "wednesday4";
-            this.wednesday4.Size = new System.Drawing.Size(28, 30);
-            this.wednesday4.TabIndex = 24;
-            this.wednesday4.Text = "0";
+            wednesday4.AutoSize = true;
+            wednesday4.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            wednesday4.Location = new Point(19, 9);
+            wednesday4.Margin = new Padding(4, 0, 4, 0);
+            wednesday4.Name = "wednesday4";
+            wednesday4.Size = new Size(28, 30);
+            wednesday4.TabIndex = 24;
+            wednesday4.Text = "0";
             // 
             // date18
             // 
-            this.date18.BackColor = System.Drawing.Color.White;
-            this.date18.Controls.Add(this.wednesday3);
-            this.date18.Location = new System.Drawing.Point(376, 256);
-            this.date18.Name = "date18";
-            this.date18.Size = new System.Drawing.Size(88, 64);
-            this.date18.TabIndex = 0;
+            date18.BackColor = Color.White;
+            date18.Controls.Add(wednesday3);
+            date18.Location = new Point(439, 295);
+            date18.Margin = new Padding(4, 3, 4, 3);
+            date18.Name = "date18";
+            date18.Size = new Size(103, 74);
+            date18.TabIndex = 0;
             // 
             // wednesday3
             // 
-            this.wednesday3.AutoSize = true;
-            this.wednesday3.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.wednesday3.Location = new System.Drawing.Point(16, 8);
-            this.wednesday3.Name = "wednesday3";
-            this.wednesday3.Size = new System.Drawing.Size(28, 30);
-            this.wednesday3.TabIndex = 17;
-            this.wednesday3.Text = "0";
+            wednesday3.AutoSize = true;
+            wednesday3.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            wednesday3.Location = new Point(19, 9);
+            wednesday3.Margin = new Padding(4, 0, 4, 0);
+            wednesday3.Name = "wednesday3";
+            wednesday3.Size = new Size(28, 30);
+            wednesday3.TabIndex = 17;
+            wednesday3.Text = "0";
             // 
             // date11
             // 
-            this.date11.BackColor = System.Drawing.Color.White;
-            this.date11.Controls.Add(this.wednesday2);
-            this.date11.Location = new System.Drawing.Point(376, 168);
-            this.date11.Name = "date11";
-            this.date11.Size = new System.Drawing.Size(88, 64);
-            this.date11.TabIndex = 0;
+            date11.BackColor = Color.White;
+            date11.Controls.Add(wednesday2);
+            date11.Location = new Point(439, 194);
+            date11.Margin = new Padding(4, 3, 4, 3);
+            date11.Name = "date11";
+            date11.Size = new Size(103, 74);
+            date11.TabIndex = 0;
             // 
             // wednesday2
             // 
-            this.wednesday2.AutoSize = true;
-            this.wednesday2.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.wednesday2.Location = new System.Drawing.Point(16, 8);
-            this.wednesday2.Name = "wednesday2";
-            this.wednesday2.Size = new System.Drawing.Size(28, 30);
-            this.wednesday2.TabIndex = 10;
-            this.wednesday2.Text = "0";
+            wednesday2.AutoSize = true;
+            wednesday2.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            wednesday2.Location = new Point(19, 9);
+            wednesday2.Margin = new Padding(4, 0, 4, 0);
+            wednesday2.Name = "wednesday2";
+            wednesday2.Size = new Size(28, 30);
+            wednesday2.TabIndex = 10;
+            wednesday2.Text = "0";
             // 
             // date4
             // 
-            this.date4.BackColor = System.Drawing.Color.White;
-            this.date4.Controls.Add(this.wednesday1);
-            this.date4.Location = new System.Drawing.Point(376, 80);
-            this.date4.Name = "date4";
-            this.date4.Size = new System.Drawing.Size(88, 64);
-            this.date4.TabIndex = 0;
+            date4.BackColor = Color.White;
+            date4.Controls.Add(wednesday1);
+            date4.Location = new Point(439, 92);
+            date4.Margin = new Padding(4, 3, 4, 3);
+            date4.Name = "date4";
+            date4.Size = new Size(103, 74);
+            date4.TabIndex = 0;
             // 
             // wednesday1
             // 
-            this.wednesday1.AutoSize = true;
-            this.wednesday1.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.wednesday1.Location = new System.Drawing.Point(16, 8);
-            this.wednesday1.Name = "wednesday1";
-            this.wednesday1.Size = new System.Drawing.Size(28, 30);
-            this.wednesday1.TabIndex = 0;
-            this.wednesday1.Text = "0";
+            wednesday1.AutoSize = true;
+            wednesday1.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            wednesday1.Location = new Point(19, 9);
+            wednesday1.Margin = new Padding(4, 0, 4, 0);
+            wednesday1.Name = "wednesday1";
+            wednesday1.Size = new Size(28, 30);
+            wednesday1.TabIndex = 0;
+            wednesday1.Text = "0";
             // 
             // date37
             // 
-            this.date37.BackColor = System.Drawing.Color.White;
-            this.date37.Controls.Add(this.monday6);
-            this.date37.Location = new System.Drawing.Point(144, 520);
-            this.date37.Name = "date37";
-            this.date37.Size = new System.Drawing.Size(88, 64);
-            this.date37.TabIndex = 0;
+            date37.BackColor = Color.White;
+            date37.Controls.Add(monday6);
+            date37.Location = new Point(168, 600);
+            date37.Margin = new Padding(4, 3, 4, 3);
+            date37.Name = "date37";
+            date37.Size = new Size(103, 74);
+            date37.TabIndex = 0;
             // 
             // monday6
             // 
-            this.monday6.AutoSize = true;
-            this.monday6.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.monday6.Location = new System.Drawing.Point(16, 8);
-            this.monday6.Name = "monday6";
-            this.monday6.Size = new System.Drawing.Size(28, 30);
-            this.monday6.TabIndex = 24;
-            this.monday6.Text = "0";
+            monday6.AutoSize = true;
+            monday6.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            monday6.Location = new Point(19, 9);
+            monday6.Margin = new Padding(4, 0, 4, 0);
+            monday6.Name = "monday6";
+            monday6.Size = new Size(28, 30);
+            monday6.TabIndex = 24;
+            monday6.Text = "0";
             // 
             // date30
             // 
-            this.date30.BackColor = System.Drawing.Color.White;
-            this.date30.Controls.Add(this.monday5);
-            this.date30.Location = new System.Drawing.Point(144, 432);
-            this.date30.Name = "date30";
-            this.date30.Size = new System.Drawing.Size(88, 64);
-            this.date30.TabIndex = 0;
+            date30.BackColor = Color.White;
+            date30.Controls.Add(monday5);
+            date30.Location = new Point(168, 498);
+            date30.Margin = new Padding(4, 3, 4, 3);
+            date30.Name = "date30";
+            date30.Size = new Size(103, 74);
+            date30.TabIndex = 0;
             // 
             // monday5
             // 
-            this.monday5.AutoSize = true;
-            this.monday5.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.monday5.Location = new System.Drawing.Point(16, 8);
-            this.monday5.Name = "monday5";
-            this.monday5.Size = new System.Drawing.Size(28, 30);
-            this.monday5.TabIndex = 24;
-            this.monday5.Text = "0";
+            monday5.AutoSize = true;
+            monday5.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            monday5.Location = new Point(19, 9);
+            monday5.Margin = new Padding(4, 0, 4, 0);
+            monday5.Name = "monday5";
+            monday5.Size = new Size(28, 30);
+            monday5.TabIndex = 24;
+            monday5.Text = "0";
             // 
             // date23
             // 
-            this.date23.BackColor = System.Drawing.Color.White;
-            this.date23.Controls.Add(this.monday4);
-            this.date23.Location = new System.Drawing.Point(144, 344);
-            this.date23.Name = "date23";
-            this.date23.Size = new System.Drawing.Size(88, 64);
-            this.date23.TabIndex = 0;
+            date23.BackColor = Color.White;
+            date23.Controls.Add(monday4);
+            date23.Location = new Point(168, 397);
+            date23.Margin = new Padding(4, 3, 4, 3);
+            date23.Name = "date23";
+            date23.Size = new Size(103, 74);
+            date23.TabIndex = 0;
             // 
             // monday4
             // 
-            this.monday4.AutoSize = true;
-            this.monday4.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.monday4.Location = new System.Drawing.Point(16, 8);
-            this.monday4.Name = "monday4";
-            this.monday4.Size = new System.Drawing.Size(28, 30);
-            this.monday4.TabIndex = 24;
-            this.monday4.Text = "0";
+            monday4.AutoSize = true;
+            monday4.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            monday4.Location = new Point(19, 9);
+            monday4.Margin = new Padding(4, 0, 4, 0);
+            monday4.Name = "monday4";
+            monday4.Size = new Size(28, 30);
+            monday4.TabIndex = 24;
+            monday4.Text = "0";
             // 
             // date16
             // 
-            this.date16.BackColor = System.Drawing.Color.White;
-            this.date16.Controls.Add(this.monday3);
-            this.date16.Location = new System.Drawing.Point(144, 256);
-            this.date16.Name = "date16";
-            this.date16.Size = new System.Drawing.Size(88, 64);
-            this.date16.TabIndex = 0;
+            date16.BackColor = Color.White;
+            date16.Controls.Add(monday3);
+            date16.Location = new Point(168, 295);
+            date16.Margin = new Padding(4, 3, 4, 3);
+            date16.Name = "date16";
+            date16.Size = new Size(103, 74);
+            date16.TabIndex = 0;
             // 
             // monday3
             // 
-            this.monday3.AutoSize = true;
-            this.monday3.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.monday3.Location = new System.Drawing.Point(16, 8);
-            this.monday3.Name = "monday3";
-            this.monday3.Size = new System.Drawing.Size(28, 30);
-            this.monday3.TabIndex = 15;
-            this.monday3.Text = "0";
+            monday3.AutoSize = true;
+            monday3.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            monday3.Location = new Point(19, 9);
+            monday3.Margin = new Padding(4, 0, 4, 0);
+            monday3.Name = "monday3";
+            monday3.Size = new Size(28, 30);
+            monday3.TabIndex = 15;
+            monday3.Text = "0";
             // 
             // date9
             // 
-            this.date9.BackColor = System.Drawing.Color.White;
-            this.date9.Controls.Add(this.monday2);
-            this.date9.Location = new System.Drawing.Point(144, 168);
-            this.date9.Name = "date9";
-            this.date9.Size = new System.Drawing.Size(88, 64);
-            this.date9.TabIndex = 0;
+            date9.BackColor = Color.White;
+            date9.Controls.Add(monday2);
+            date9.Location = new Point(168, 194);
+            date9.Margin = new Padding(4, 3, 4, 3);
+            date9.Name = "date9";
+            date9.Size = new Size(103, 74);
+            date9.TabIndex = 0;
             // 
             // monday2
             // 
-            this.monday2.AutoSize = true;
-            this.monday2.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.monday2.Location = new System.Drawing.Point(16, 8);
-            this.monday2.Name = "monday2";
-            this.monday2.Size = new System.Drawing.Size(28, 30);
-            this.monday2.TabIndex = 8;
-            this.monday2.Text = "0";
+            monday2.AutoSize = true;
+            monday2.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            monday2.Location = new Point(19, 9);
+            monday2.Margin = new Padding(4, 0, 4, 0);
+            monday2.Name = "monday2";
+            monday2.Size = new Size(28, 30);
+            monday2.TabIndex = 8;
+            monday2.Text = "0";
             // 
             // date2
             // 
-            this.date2.BackColor = System.Drawing.Color.White;
-            this.date2.Controls.Add(this.monday1);
-            this.date2.Location = new System.Drawing.Point(144, 80);
-            this.date2.Name = "date2";
-            this.date2.Size = new System.Drawing.Size(88, 64);
-            this.date2.TabIndex = 0;
+            date2.BackColor = Color.White;
+            date2.Controls.Add(monday1);
+            date2.Location = new Point(168, 92);
+            date2.Margin = new Padding(4, 3, 4, 3);
+            date2.Name = "date2";
+            date2.Size = new Size(103, 74);
+            date2.TabIndex = 0;
             // 
             // monday1
             // 
-            this.monday1.AutoSize = true;
-            this.monday1.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.monday1.Location = new System.Drawing.Point(16, 8);
-            this.monday1.Name = "monday1";
-            this.monday1.Size = new System.Drawing.Size(28, 30);
-            this.monday1.TabIndex = 0;
-            this.monday1.Text = "0";
+            monday1.AutoSize = true;
+            monday1.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            monday1.Location = new Point(19, 9);
+            monday1.Margin = new Padding(4, 0, 4, 0);
+            monday1.Name = "monday1";
+            monday1.Size = new Size(28, 30);
+            monday1.TabIndex = 0;
+            monday1.Text = "0";
             // 
             // date26
             // 
-            this.date26.BackColor = System.Drawing.Color.White;
-            this.date26.Controls.Add(this.thursday4);
-            this.date26.Location = new System.Drawing.Point(488, 344);
-            this.date26.Name = "date26";
-            this.date26.Size = new System.Drawing.Size(88, 64);
-            this.date26.TabIndex = 0;
+            date26.BackColor = Color.White;
+            date26.Controls.Add(thursday4);
+            date26.Location = new Point(569, 397);
+            date26.Margin = new Padding(4, 3, 4, 3);
+            date26.Name = "date26";
+            date26.Size = new Size(103, 74);
+            date26.TabIndex = 0;
             // 
             // thursday4
             // 
-            this.thursday4.AutoSize = true;
-            this.thursday4.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.thursday4.Location = new System.Drawing.Point(16, 8);
-            this.thursday4.Name = "thursday4";
-            this.thursday4.Size = new System.Drawing.Size(28, 30);
-            this.thursday4.TabIndex = 24;
-            this.thursday4.Text = "0";
+            thursday4.AutoSize = true;
+            thursday4.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            thursday4.Location = new Point(19, 9);
+            thursday4.Margin = new Padding(4, 0, 4, 0);
+            thursday4.Name = "thursday4";
+            thursday4.Size = new Size(28, 30);
+            thursday4.TabIndex = 24;
+            thursday4.Text = "0";
             // 
             // date19
             // 
-            this.date19.BackColor = System.Drawing.Color.White;
-            this.date19.Controls.Add(this.thursday3);
-            this.date19.Location = new System.Drawing.Point(488, 256);
-            this.date19.Name = "date19";
-            this.date19.Size = new System.Drawing.Size(88, 64);
-            this.date19.TabIndex = 0;
+            date19.BackColor = Color.White;
+            date19.Controls.Add(thursday3);
+            date19.Location = new Point(569, 295);
+            date19.Margin = new Padding(4, 3, 4, 3);
+            date19.Name = "date19";
+            date19.Size = new Size(103, 74);
+            date19.TabIndex = 0;
             // 
             // thursday3
             // 
-            this.thursday3.AutoSize = true;
-            this.thursday3.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.thursday3.Location = new System.Drawing.Point(16, 8);
-            this.thursday3.Name = "thursday3";
-            this.thursday3.Size = new System.Drawing.Size(28, 30);
-            this.thursday3.TabIndex = 18;
-            this.thursday3.Text = "0";
+            thursday3.AutoSize = true;
+            thursday3.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            thursday3.Location = new Point(19, 9);
+            thursday3.Margin = new Padding(4, 0, 4, 0);
+            thursday3.Name = "thursday3";
+            thursday3.Size = new Size(28, 30);
+            thursday3.TabIndex = 18;
+            thursday3.Text = "0";
             // 
             // date12
             // 
-            this.date12.BackColor = System.Drawing.Color.White;
-            this.date12.Controls.Add(this.thursday2);
-            this.date12.Location = new System.Drawing.Point(488, 168);
-            this.date12.Name = "date12";
-            this.date12.Size = new System.Drawing.Size(88, 64);
-            this.date12.TabIndex = 0;
+            date12.BackColor = Color.White;
+            date12.Controls.Add(thursday2);
+            date12.Location = new Point(569, 194);
+            date12.Margin = new Padding(4, 3, 4, 3);
+            date12.Name = "date12";
+            date12.Size = new Size(103, 74);
+            date12.TabIndex = 0;
             // 
             // thursday2
             // 
-            this.thursday2.AutoSize = true;
-            this.thursday2.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.thursday2.Location = new System.Drawing.Point(16, 8);
-            this.thursday2.Name = "thursday2";
-            this.thursday2.Size = new System.Drawing.Size(28, 30);
-            this.thursday2.TabIndex = 11;
-            this.thursday2.Text = "0";
+            thursday2.AutoSize = true;
+            thursday2.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            thursday2.Location = new Point(19, 9);
+            thursday2.Margin = new Padding(4, 0, 4, 0);
+            thursday2.Name = "thursday2";
+            thursday2.Size = new Size(28, 30);
+            thursday2.TabIndex = 11;
+            thursday2.Text = "0";
             // 
             // date5
             // 
-            this.date5.BackColor = System.Drawing.Color.White;
-            this.date5.Controls.Add(this.thursday1);
-            this.date5.Location = new System.Drawing.Point(488, 80);
-            this.date5.Name = "date5";
-            this.date5.Size = new System.Drawing.Size(88, 64);
-            this.date5.TabIndex = 0;
+            date5.BackColor = Color.White;
+            date5.Controls.Add(thursday1);
+            date5.Location = new Point(569, 92);
+            date5.Margin = new Padding(4, 3, 4, 3);
+            date5.Name = "date5";
+            date5.Size = new Size(103, 74);
+            date5.TabIndex = 0;
             // 
             // thursday1
             // 
-            this.thursday1.AutoSize = true;
-            this.thursday1.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.thursday1.Location = new System.Drawing.Point(16, 8);
-            this.thursday1.Name = "thursday1";
-            this.thursday1.Size = new System.Drawing.Size(28, 30);
-            this.thursday1.TabIndex = 0;
-            this.thursday1.Text = "0";
+            thursday1.AutoSize = true;
+            thursday1.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            thursday1.Location = new Point(19, 9);
+            thursday1.Margin = new Padding(4, 0, 4, 0);
+            thursday1.Name = "thursday1";
+            thursday1.Size = new Size(28, 30);
+            thursday1.TabIndex = 0;
+            thursday1.Text = "0";
             // 
             // date31
             // 
-            this.date31.BackColor = System.Drawing.Color.White;
-            this.date31.Controls.Add(this.tuesday5);
-            this.date31.Location = new System.Drawing.Point(264, 432);
-            this.date31.Name = "date31";
-            this.date31.Size = new System.Drawing.Size(88, 64);
-            this.date31.TabIndex = 0;
+            date31.BackColor = Color.White;
+            date31.Controls.Add(tuesday5);
+            date31.Location = new Point(308, 498);
+            date31.Margin = new Padding(4, 3, 4, 3);
+            date31.Name = "date31";
+            date31.Size = new Size(103, 74);
+            date31.TabIndex = 0;
             // 
             // tuesday5
             // 
-            this.tuesday5.AutoSize = true;
-            this.tuesday5.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.tuesday5.Location = new System.Drawing.Point(16, 8);
-            this.tuesday5.Name = "tuesday5";
-            this.tuesday5.Size = new System.Drawing.Size(28, 30);
-            this.tuesday5.TabIndex = 24;
-            this.tuesday5.Text = "0";
+            tuesday5.AutoSize = true;
+            tuesday5.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            tuesday5.Location = new Point(19, 9);
+            tuesday5.Margin = new Padding(4, 0, 4, 0);
+            tuesday5.Name = "tuesday5";
+            tuesday5.Size = new Size(28, 30);
+            tuesday5.TabIndex = 24;
+            tuesday5.Text = "0";
             // 
             // date24
             // 
-            this.date24.BackColor = System.Drawing.Color.White;
-            this.date24.Controls.Add(this.tuesday4);
-            this.date24.Location = new System.Drawing.Point(264, 344);
-            this.date24.Name = "date24";
-            this.date24.Size = new System.Drawing.Size(88, 64);
-            this.date24.TabIndex = 0;
+            date24.BackColor = Color.White;
+            date24.Controls.Add(tuesday4);
+            date24.Location = new Point(308, 397);
+            date24.Margin = new Padding(4, 3, 4, 3);
+            date24.Name = "date24";
+            date24.Size = new Size(103, 74);
+            date24.TabIndex = 0;
             // 
             // tuesday4
             // 
-            this.tuesday4.AutoSize = true;
-            this.tuesday4.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.tuesday4.Location = new System.Drawing.Point(16, 8);
-            this.tuesday4.Name = "tuesday4";
-            this.tuesday4.Size = new System.Drawing.Size(28, 30);
-            this.tuesday4.TabIndex = 24;
-            this.tuesday4.Text = "0";
+            tuesday4.AutoSize = true;
+            tuesday4.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            tuesday4.Location = new Point(19, 9);
+            tuesday4.Margin = new Padding(4, 0, 4, 0);
+            tuesday4.Name = "tuesday4";
+            tuesday4.Size = new Size(28, 30);
+            tuesday4.TabIndex = 24;
+            tuesday4.Text = "0";
             // 
             // date17
             // 
-            this.date17.BackColor = System.Drawing.Color.White;
-            this.date17.Controls.Add(this.tuesday3);
-            this.date17.Location = new System.Drawing.Point(264, 256);
-            this.date17.Name = "date17";
-            this.date17.Size = new System.Drawing.Size(88, 64);
-            this.date17.TabIndex = 0;
+            date17.BackColor = Color.White;
+            date17.Controls.Add(tuesday3);
+            date17.Location = new Point(308, 295);
+            date17.Margin = new Padding(4, 3, 4, 3);
+            date17.Name = "date17";
+            date17.Size = new Size(103, 74);
+            date17.TabIndex = 0;
             // 
             // tuesday3
             // 
-            this.tuesday3.AutoSize = true;
-            this.tuesday3.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.tuesday3.Location = new System.Drawing.Point(16, 8);
-            this.tuesday3.Name = "tuesday3";
-            this.tuesday3.Size = new System.Drawing.Size(28, 30);
-            this.tuesday3.TabIndex = 16;
-            this.tuesday3.Text = "0";
+            tuesday3.AutoSize = true;
+            tuesday3.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            tuesday3.Location = new Point(19, 9);
+            tuesday3.Margin = new Padding(4, 0, 4, 0);
+            tuesday3.Name = "tuesday3";
+            tuesday3.Size = new Size(28, 30);
+            tuesday3.TabIndex = 16;
+            tuesday3.Text = "0";
             // 
             // date10
             // 
-            this.date10.BackColor = System.Drawing.Color.White;
-            this.date10.Controls.Add(this.tuesday2);
-            this.date10.Location = new System.Drawing.Point(264, 168);
-            this.date10.Name = "date10";
-            this.date10.Size = new System.Drawing.Size(88, 64);
-            this.date10.TabIndex = 0;
+            date10.BackColor = Color.White;
+            date10.Controls.Add(tuesday2);
+            date10.Location = new Point(308, 194);
+            date10.Margin = new Padding(4, 3, 4, 3);
+            date10.Name = "date10";
+            date10.Size = new Size(103, 74);
+            date10.TabIndex = 0;
             // 
             // tuesday2
             // 
-            this.tuesday2.AutoSize = true;
-            this.tuesday2.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.tuesday2.Location = new System.Drawing.Point(16, 8);
-            this.tuesday2.Name = "tuesday2";
-            this.tuesday2.Size = new System.Drawing.Size(28, 30);
-            this.tuesday2.TabIndex = 9;
-            this.tuesday2.Text = "0";
+            tuesday2.AutoSize = true;
+            tuesday2.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            tuesday2.Location = new Point(19, 9);
+            tuesday2.Margin = new Padding(4, 0, 4, 0);
+            tuesday2.Name = "tuesday2";
+            tuesday2.Size = new Size(28, 30);
+            tuesday2.TabIndex = 9;
+            tuesday2.Text = "0";
             // 
             // date3
             // 
-            this.date3.BackColor = System.Drawing.Color.White;
-            this.date3.Controls.Add(this.tuesday1);
-            this.date3.Location = new System.Drawing.Point(264, 80);
-            this.date3.Name = "date3";
-            this.date3.Size = new System.Drawing.Size(88, 64);
-            this.date3.TabIndex = 0;
+            date3.BackColor = Color.White;
+            date3.Controls.Add(tuesday1);
+            date3.Location = new Point(308, 92);
+            date3.Margin = new Padding(4, 3, 4, 3);
+            date3.Name = "date3";
+            date3.Size = new Size(103, 74);
+            date3.TabIndex = 0;
             // 
             // tuesday1
             // 
-            this.tuesday1.AutoSize = true;
-            this.tuesday1.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.tuesday1.Location = new System.Drawing.Point(16, 8);
-            this.tuesday1.Name = "tuesday1";
-            this.tuesday1.Size = new System.Drawing.Size(28, 30);
-            this.tuesday1.TabIndex = 0;
-            this.tuesday1.Text = "0";
+            tuesday1.AutoSize = true;
+            tuesday1.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            tuesday1.Location = new Point(19, 9);
+            tuesday1.Margin = new Padding(4, 0, 4, 0);
+            tuesday1.Name = "tuesday1";
+            tuesday1.Size = new Size(28, 30);
+            tuesday1.TabIndex = 0;
+            tuesday1.Text = "0";
             // 
             // date32
             // 
-            this.date32.BackColor = System.Drawing.Color.White;
-            this.date32.Controls.Add(this.wednesday5);
-            this.date32.Location = new System.Drawing.Point(376, 432);
-            this.date32.Name = "date32";
-            this.date32.Size = new System.Drawing.Size(88, 64);
-            this.date32.TabIndex = 0;
+            date32.BackColor = Color.White;
+            date32.Controls.Add(wednesday5);
+            date32.Location = new Point(439, 498);
+            date32.Margin = new Padding(4, 3, 4, 3);
+            date32.Name = "date32";
+            date32.Size = new Size(103, 74);
+            date32.TabIndex = 0;
             // 
             // wednesday5
             // 
-            this.wednesday5.AutoSize = true;
-            this.wednesday5.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.wednesday5.Location = new System.Drawing.Point(16, 8);
-            this.wednesday5.Name = "wednesday5";
-            this.wednesday5.Size = new System.Drawing.Size(28, 30);
-            this.wednesday5.TabIndex = 24;
-            this.wednesday5.Text = "0";
+            wednesday5.AutoSize = true;
+            wednesday5.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            wednesday5.Location = new Point(19, 9);
+            wednesday5.Margin = new Padding(4, 0, 4, 0);
+            wednesday5.Name = "wednesday5";
+            wednesday5.Size = new Size(28, 30);
+            wednesday5.TabIndex = 24;
+            wednesday5.Text = "0";
             // 
             // date36
             // 
-            this.date36.BackColor = System.Drawing.Color.White;
-            this.date36.Controls.Add(this.sunday6);
-            this.date36.Location = new System.Drawing.Point(32, 520);
-            this.date36.Name = "date36";
-            this.date36.Size = new System.Drawing.Size(88, 64);
-            this.date36.TabIndex = 0;
+            date36.BackColor = Color.White;
+            date36.Controls.Add(sunday6);
+            date36.Location = new Point(37, 600);
+            date36.Margin = new Padding(4, 3, 4, 3);
+            date36.Name = "date36";
+            date36.Size = new Size(103, 74);
+            date36.TabIndex = 0;
             // 
             // sunday6
             // 
-            this.sunday6.AutoSize = true;
-            this.sunday6.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.sunday6.Location = new System.Drawing.Point(16, 8);
-            this.sunday6.Name = "sunday6";
-            this.sunday6.Size = new System.Drawing.Size(28, 30);
-            this.sunday6.TabIndex = 24;
-            this.sunday6.Text = "0";
+            sunday6.AutoSize = true;
+            sunday6.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            sunday6.Location = new Point(19, 9);
+            sunday6.Margin = new Padding(4, 0, 4, 0);
+            sunday6.Name = "sunday6";
+            sunday6.Size = new Size(28, 30);
+            sunday6.TabIndex = 24;
+            sunday6.Text = "0";
             // 
             // date29
             // 
-            this.date29.BackColor = System.Drawing.Color.White;
-            this.date29.Controls.Add(this.sunday5);
-            this.date29.Location = new System.Drawing.Point(32, 432);
-            this.date29.Name = "date29";
-            this.date29.Size = new System.Drawing.Size(88, 64);
-            this.date29.TabIndex = 0;
+            date29.BackColor = Color.White;
+            date29.Controls.Add(sunday5);
+            date29.Location = new Point(37, 498);
+            date29.Margin = new Padding(4, 3, 4, 3);
+            date29.Name = "date29";
+            date29.Size = new Size(103, 74);
+            date29.TabIndex = 0;
             // 
             // sunday5
             // 
-            this.sunday5.AutoSize = true;
-            this.sunday5.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.sunday5.Location = new System.Drawing.Point(16, 8);
-            this.sunday5.Name = "sunday5";
-            this.sunday5.Size = new System.Drawing.Size(28, 30);
-            this.sunday5.TabIndex = 24;
-            this.sunday5.Text = "0";
+            sunday5.AutoSize = true;
+            sunday5.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            sunday5.Location = new Point(19, 9);
+            sunday5.Margin = new Padding(4, 0, 4, 0);
+            sunday5.Name = "sunday5";
+            sunday5.Size = new Size(28, 30);
+            sunday5.TabIndex = 24;
+            sunday5.Text = "0";
             // 
             // date22
             // 
-            this.date22.BackColor = System.Drawing.Color.White;
-            this.date22.Controls.Add(this.sunday4);
-            this.date22.Location = new System.Drawing.Point(32, 344);
-            this.date22.Name = "date22";
-            this.date22.Size = new System.Drawing.Size(88, 64);
-            this.date22.TabIndex = 0;
+            date22.BackColor = Color.White;
+            date22.Controls.Add(sunday4);
+            date22.Location = new Point(37, 397);
+            date22.Margin = new Padding(4, 3, 4, 3);
+            date22.Name = "date22";
+            date22.Size = new Size(103, 74);
+            date22.TabIndex = 0;
             // 
             // sunday4
             // 
-            this.sunday4.AutoSize = true;
-            this.sunday4.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.sunday4.Location = new System.Drawing.Point(16, 8);
-            this.sunday4.Name = "sunday4";
-            this.sunday4.Size = new System.Drawing.Size(28, 30);
-            this.sunday4.TabIndex = 23;
-            this.sunday4.Text = "0";
+            sunday4.AutoSize = true;
+            sunday4.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            sunday4.Location = new Point(19, 9);
+            sunday4.Margin = new Padding(4, 0, 4, 0);
+            sunday4.Name = "sunday4";
+            sunday4.Size = new Size(28, 30);
+            sunday4.TabIndex = 23;
+            sunday4.Text = "0";
             // 
             // date15
             // 
-            this.date15.BackColor = System.Drawing.Color.White;
-            this.date15.Controls.Add(this.sunday3);
-            this.date15.Location = new System.Drawing.Point(32, 256);
-            this.date15.Name = "date15";
-            this.date15.Size = new System.Drawing.Size(88, 64);
-            this.date15.TabIndex = 0;
+            date15.BackColor = Color.White;
+            date15.Controls.Add(sunday3);
+            date15.Location = new Point(37, 295);
+            date15.Margin = new Padding(4, 3, 4, 3);
+            date15.Name = "date15";
+            date15.Size = new Size(103, 74);
+            date15.TabIndex = 0;
             // 
             // sunday3
             // 
-            this.sunday3.AutoSize = true;
-            this.sunday3.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.sunday3.Location = new System.Drawing.Point(16, 8);
-            this.sunday3.Name = "sunday3";
-            this.sunday3.Size = new System.Drawing.Size(28, 30);
-            this.sunday3.TabIndex = 14;
-            this.sunday3.Text = "0";
+            sunday3.AutoSize = true;
+            sunday3.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            sunday3.Location = new Point(19, 9);
+            sunday3.Margin = new Padding(4, 0, 4, 0);
+            sunday3.Name = "sunday3";
+            sunday3.Size = new Size(28, 30);
+            sunday3.TabIndex = 14;
+            sunday3.Text = "0";
             // 
             // date8
             // 
-            this.date8.BackColor = System.Drawing.Color.White;
-            this.date8.Controls.Add(this.sunday2);
-            this.date8.Location = new System.Drawing.Point(32, 168);
-            this.date8.Name = "date8";
-            this.date8.Size = new System.Drawing.Size(88, 64);
-            this.date8.TabIndex = 0;
+            date8.BackColor = Color.White;
+            date8.Controls.Add(sunday2);
+            date8.Location = new Point(37, 194);
+            date8.Margin = new Padding(4, 3, 4, 3);
+            date8.Name = "date8";
+            date8.Size = new Size(103, 74);
+            date8.TabIndex = 0;
             // 
             // sunday2
             // 
-            this.sunday2.AutoSize = true;
-            this.sunday2.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.sunday2.Location = new System.Drawing.Point(16, 8);
-            this.sunday2.Name = "sunday2";
-            this.sunday2.Size = new System.Drawing.Size(28, 30);
-            this.sunday2.TabIndex = 7;
-            this.sunday2.Text = "0";
+            sunday2.AutoSize = true;
+            sunday2.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            sunday2.Location = new Point(19, 9);
+            sunday2.Margin = new Padding(4, 0, 4, 0);
+            sunday2.Name = "sunday2";
+            sunday2.Size = new Size(28, 30);
+            sunday2.TabIndex = 7;
+            sunday2.Text = "0";
             // 
             // date1
             // 
-            this.date1.BackColor = System.Drawing.Color.White;
-            this.date1.Controls.Add(this.sunday1);
-            this.date1.Location = new System.Drawing.Point(32, 80);
-            this.date1.Name = "date1";
-            this.date1.Size = new System.Drawing.Size(88, 64);
-            this.date1.TabIndex = 0;
+            date1.BackColor = Color.White;
+            date1.Controls.Add(sunday1);
+            date1.Location = new Point(37, 92);
+            date1.Margin = new Padding(4, 3, 4, 3);
+            date1.Name = "date1";
+            date1.Size = new Size(103, 74);
+            date1.TabIndex = 0;
             // 
             // sunday1
             // 
-            this.sunday1.AutoSize = true;
-            this.sunday1.Font = new System.Drawing.Font("Montserrat", 16F, System.Drawing.FontStyle.Bold);
-            this.sunday1.Location = new System.Drawing.Point(16, 8);
-            this.sunday1.Name = "sunday1";
-            this.sunday1.Size = new System.Drawing.Size(28, 30);
-            this.sunday1.TabIndex = 1;
-            this.sunday1.Text = "0";
+            sunday1.AutoSize = true;
+            sunday1.Font = new Font("Montserrat", 16F, FontStyle.Bold);
+            sunday1.Location = new Point(19, 9);
+            sunday1.Margin = new Padding(4, 0, 4, 0);
+            sunday1.Name = "sunday1";
+            sunday1.Size = new Size(28, 30);
+            sunday1.TabIndex = 1;
+            sunday1.Text = "0";
             // 
             // CalendarTrackerBoard
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.AutoScroll = true;
-            this.Controls.Add(this.flowLayoutPanel1);
-            this.Name = "CalendarTrackerBoard";
-            this.Size = new System.Drawing.Size(1208, 779);
-            this.flowLayoutPanel1.ResumeLayout(false);
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
-            this.panel2.ResumeLayout(false);
-            this.panel2.PerformLayout();
-            this.panel4.ResumeLayout(false);
-            this.panel4.PerformLayout();
-            this.date21.ResumeLayout(false);
-            this.date21.PerformLayout();
-            this.date34.ResumeLayout(false);
-            this.date34.PerformLayout();
-            this.date35.ResumeLayout(false);
-            this.date35.PerformLayout();
-            this.date33.ResumeLayout(false);
-            this.date33.PerformLayout();
-            this.date28.ResumeLayout(false);
-            this.date28.PerformLayout();
-            this.date14.ResumeLayout(false);
-            this.date14.PerformLayout();
-            this.date7.ResumeLayout(false);
-            this.date7.PerformLayout();
-            this.date27.ResumeLayout(false);
-            this.date27.PerformLayout();
-            this.date20.ResumeLayout(false);
-            this.date20.PerformLayout();
-            this.date13.ResumeLayout(false);
-            this.date13.PerformLayout();
-            this.date6.ResumeLayout(false);
-            this.date6.PerformLayout();
-            this.date25.ResumeLayout(false);
-            this.date25.PerformLayout();
-            this.date18.ResumeLayout(false);
-            this.date18.PerformLayout();
-            this.date11.ResumeLayout(false);
-            this.date11.PerformLayout();
-            this.date4.ResumeLayout(false);
-            this.date4.PerformLayout();
-            this.date37.ResumeLayout(false);
-            this.date37.PerformLayout();
-            this.date30.ResumeLayout(false);
-            this.date30.PerformLayout();
-            this.date23.ResumeLayout(false);
-            this.date23.PerformLayout();
-            this.date16.ResumeLayout(false);
-            this.date16.PerformLayout();
-            this.date9.ResumeLayout(false);
-            this.date9.PerformLayout();
-            this.date2.ResumeLayout(false);
-            this.date2.PerformLayout();
-            this.date26.ResumeLayout(false);
-            this.date26.PerformLayout();
-            this.date19.ResumeLayout(false);
-            this.date19.PerformLayout();
-            this.date12.ResumeLayout(false);
-            this.date12.PerformLayout();
-            this.date5.ResumeLayout(false);
-            this.date5.PerformLayout();
-            this.date31.ResumeLayout(false);
-            this.date31.PerformLayout();
-            this.date24.ResumeLayout(false);
-            this.date24.PerformLayout();
-            this.date17.ResumeLayout(false);
-            this.date17.PerformLayout();
-            this.date10.ResumeLayout(false);
-            this.date10.PerformLayout();
-            this.date3.ResumeLayout(false);
-            this.date3.PerformLayout();
-            this.date32.ResumeLayout(false);
-            this.date32.PerformLayout();
-            this.date36.ResumeLayout(false);
-            this.date36.PerformLayout();
-            this.date29.ResumeLayout(false);
-            this.date29.PerformLayout();
-            this.date22.ResumeLayout(false);
-            this.date22.PerformLayout();
-            this.date15.ResumeLayout(false);
-            this.date15.PerformLayout();
-            this.date8.ResumeLayout(false);
-            this.date8.PerformLayout();
-            this.date1.ResumeLayout(false);
-            this.date1.PerformLayout();
-            this.ResumeLayout(false);
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            AutoScroll = true;
+            Controls.Add(flowLayoutPanel1);
+            Margin = new Padding(4, 3, 4, 3);
+            Name = "CalendarTrackerBoard";
+            Size = new Size(1409, 899);
+            flowLayoutPanel1.ResumeLayout(false);
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
+            panel2.ResumeLayout(false);
+            panel2.PerformLayout();
+            panel4.ResumeLayout(false);
+            panel4.PerformLayout();
+            date21.ResumeLayout(false);
+            date21.PerformLayout();
+            date34.ResumeLayout(false);
+            date34.PerformLayout();
+            date35.ResumeLayout(false);
+            date35.PerformLayout();
+            date33.ResumeLayout(false);
+            date33.PerformLayout();
+            date28.ResumeLayout(false);
+            date28.PerformLayout();
+            date14.ResumeLayout(false);
+            date14.PerformLayout();
+            date7.ResumeLayout(false);
+            date7.PerformLayout();
+            date27.ResumeLayout(false);
+            date27.PerformLayout();
+            date20.ResumeLayout(false);
+            date20.PerformLayout();
+            date13.ResumeLayout(false);
+            date13.PerformLayout();
+            date6.ResumeLayout(false);
+            date6.PerformLayout();
+            date25.ResumeLayout(false);
+            date25.PerformLayout();
+            date18.ResumeLayout(false);
+            date18.PerformLayout();
+            date11.ResumeLayout(false);
+            date11.PerformLayout();
+            date4.ResumeLayout(false);
+            date4.PerformLayout();
+            date37.ResumeLayout(false);
+            date37.PerformLayout();
+            date30.ResumeLayout(false);
+            date30.PerformLayout();
+            date23.ResumeLayout(false);
+            date23.PerformLayout();
+            date16.ResumeLayout(false);
+            date16.PerformLayout();
+            date9.ResumeLayout(false);
+            date9.PerformLayout();
+            date2.ResumeLayout(false);
+            date2.PerformLayout();
+            date26.ResumeLayout(false);
+            date26.PerformLayout();
+            date19.ResumeLayout(false);
+            date19.PerformLayout();
+            date12.ResumeLayout(false);
+            date12.PerformLayout();
+            date5.ResumeLayout(false);
+            date5.PerformLayout();
+            date31.ResumeLayout(false);
+            date31.PerformLayout();
+            date24.ResumeLayout(false);
+            date24.PerformLayout();
+            date17.ResumeLayout(false);
+            date17.PerformLayout();
+            date10.ResumeLayout(false);
+            date10.PerformLayout();
+            date3.ResumeLayout(false);
+            date3.PerformLayout();
+            date32.ResumeLayout(false);
+            date32.PerformLayout();
+            date36.ResumeLayout(false);
+            date36.PerformLayout();
+            date29.ResumeLayout(false);
+            date29.PerformLayout();
+            date22.ResumeLayout(false);
+            date22.PerformLayout();
+            date15.ResumeLayout(false);
+            date15.PerformLayout();
+            date8.ResumeLayout(false);
+            date8.PerformLayout();
+            date1.ResumeLayout(false);
+            date1.PerformLayout();
+            ResumeLayout(false);
 
         }
 

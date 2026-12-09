@@ -44,7 +44,7 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
 
         [ForeignKey(nameof(SupplierID))]
         public virtual Supplier Supplier { get; set; }
-
+        public DateTime? DateRemove { get; set; }
         public virtual ICollection<Stock> Stocks { get; set; } = new List<Stock>();
         public virtual ICollection<Order> Orders { get; set; } = new List<Order>();
     }

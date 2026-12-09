@@ -1,5 +1,4 @@
 ﻿using BanaagClinicManagement.Menus;
-using BanaagClinicManagement.Menus.Setting;
 using BanaagClinicManagement.UI_Classes;
 using System;
 using System.Collections.Generic;
@@ -24,8 +23,6 @@ namespace BanaagClinicManagement.Form_Designs
             DashboardButtons.ButtonStyle(emergencyPlanDashboard);
             DashboardButtons.ButtonStyle(inventoryDashboard);
             DashboardButtons.ButtonStyle(calendarTrackerDashboard);
-            DashboardButtons.ButtonStyle(settings);
-            DashboardButtons.ButtonStyle(helpAndSupport);
             DashboardButtons.ButtonStyle(logOut);
 
             RoundButtons.CurvedButtonOnLeft(adminName, 20);
@@ -34,8 +31,6 @@ namespace BanaagClinicManagement.Form_Designs
             RoundButtons.CurvedButtonOnLeft(emergencyPlanDashboard, 20);
             RoundButtons.CurvedButtonOnLeft(inventoryDashboard, 20);
             RoundButtons.CurvedButtonOnLeft(calendarTrackerDashboard, 20);
-            RoundButtons.CurvedButtonOnLeft(settings, 20);
-            RoundButtons.CurvedButtonOnLeft(helpAndSupport, 20);
             RoundButtons.CurvedButtonOnLeft(logOut, 20);
 
         }
@@ -63,8 +58,6 @@ namespace BanaagClinicManagement.Form_Designs
             emergencyPlanDashboard.BackColor = Color.FromArgb(6, 32, 43);
             inventoryDashboard.BackColor = Color.FromArgb(6, 32, 43);
             calendarTrackerDashboard.BackColor = Color.FromArgb(6, 32, 43);
-            settings.BackColor = Color.FromArgb(6, 32, 43);
-            helpAndSupport.BackColor = Color.FromArgb(6, 32, 43);
 
             adminName.ForeColor = Color.FromArgb(242, 247, 255);
             eHRDashboard.ForeColor = Color.FromArgb(242, 247, 255);
@@ -72,8 +65,6 @@ namespace BanaagClinicManagement.Form_Designs
             emergencyPlanDashboard.ForeColor = Color.FromArgb(242, 247, 255);
             inventoryDashboard.ForeColor = Color.FromArgb(242, 247, 255);
             calendarTrackerDashboard.ForeColor = Color.FromArgb(242, 247, 255);
-            settings.ForeColor = Color.FromArgb(242, 247, 255);
-            helpAndSupport.ForeColor = Color.FromArgb(242, 247, 255);
         }
 
         private void HomePage_Click(object sender, EventArgs e)
@@ -131,28 +122,29 @@ namespace BanaagClinicManagement.Form_Designs
             calendarTrackerDashboard.ForeColor = Color.FromArgb(6, 32, 43);
         }
 
-        private void DashboardSettings(object sender, EventArgs e)
-        {
-            Settings settingsBoard = new Settings();
-            LoadPage(settingsBoard);
-            ResetButtonColors();
-            settings.BackColor = Color.FromArgb(242, 247, 255);
-            settings.ForeColor = Color.FromArgb(6, 32, 43);
-        }
-        private void HelpAndSupport_Click(object sender, EventArgs e)
-        {
-            Help___Support helpAndSupportBoard = new Help___Support();
-            LoadPage(helpAndSupportBoard);
-            ResetButtonColors();
-            helpAndSupport.BackColor = Color.FromArgb(242, 247, 255);
-            helpAndSupport.ForeColor = Color.FromArgb(6, 32, 43);
-        }
+        //private void DashboardSettings(object sender, EventArgs e)
+        //{
+        //    Settings settingsBoard = new Settings();
+        //    LoadPage(settingsBoard);
+        //    ResetButtonColors();
+        //    settings.BackColor = Color.FromArgb(242, 247, 255);
+        //    settings.ForeColor = Color.FromArgb(6, 32, 43);
+        //}
+        //private void HelpAndSupport_Click(object sender, EventArgs e)
+        //{
+        //    Help___Support helpAndSupportBoard = new Help___Support();
+        //    LoadPage(helpAndSupportBoard);
+        //    ResetButtonColors();
+        //    helpAndSupport.BackColor = Color.FromArgb(242, 247, 255);
+        //    helpAndSupport.ForeColor = Color.FromArgb(6, 32, 43);
+        //}
 
+        public bool LoggingOut { get; private set; }
         private void LogOut_Click(object sender, EventArgs e)
         {
-            LandingPage landingPage = new LandingPage();
-            this.Hide();
-            landingPage.Show();
+            LoggingOut = true;
+            this.DialogResult = DialogResult.OK;
+            this.Close();
         }
     }
 }

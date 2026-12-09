@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 using Microsoft.EntityFrameworkCore;
 using Entity = BanaagClinicManagement.DatabaseSyst.Entity_Classes;
 
-namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
+namespace BanaagClinicManagement.DatabaseSyst.AppDbContextClasses
 {
     public class AppDbContext : DbContext
     {
@@ -232,14 +232,16 @@ namespace BanaagClinicManagement.DatabaseSyst.AppDbContext
         {
             if (!optionsBuilder.IsConfigured)
             {
-                string dbPath = Path.Combine(
-                    AppContext.BaseDirectory,
-                    "DatabaseSyst", "Local", "Banaag_DB.mdf");
-
                 string connectionString =
-                    $@"Server=(localdb)\MSSQLLocalDB;AttachDbFilename={dbPath};Integrated Security=True;Connect Timeout=30;TrustServerCertificate=True;";
+                    "Server=(localdb)\\MSSQLLocalDB;Database=Banaag_DB;Trusted_Connection=True;TrustServerCertificate=True;";
 
-                optionsBuilder.UseSqlServer(connectionString);
+                optionsBuilder.UseSqlServer(connectionString, sqlOptions =>
+                {
+                    sqlOptions.EnableRetryOnFailure(
+                        maxRetryCount: 5,
+                        maxRetryDelay: TimeSpan.FromSeconds(10),
+                        errorNumbersToAdd: null);
+                });
             }
         }
     }

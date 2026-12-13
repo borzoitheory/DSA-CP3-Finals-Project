@@ -18,6 +18,7 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
         public int? StudentEHRID { get; set; }
 
         public DateTime LogAt { get; set; }
+        public DateTime? DateRemove { get; set; }
 
         [MaxLength(500)]
         public string Description { get; set; } = string.Empty;
@@ -29,6 +30,6 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
         public string Medication { get; set; } = string.Empty;
 
         [ForeignKey(nameof(StudentEHRID))]
-        public virtual StudentEHR StudentEHR { get; set; }
+        public virtual StudentEHR? StudentEHR { get; set; }
     }
 }

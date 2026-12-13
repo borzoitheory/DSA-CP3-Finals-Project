@@ -87,12 +87,12 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Montserrat SemiBold", 27.7499962F, FontStyle.Bold);
+            label1.Font = new Font("Montserrat Black", 27.7499962F, FontStyle.Bold);
             label1.ForeColor = Color.White;
             label1.Location = new Point(28, 24);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(204, 51);
+            label1.Size = new Size(217, 51);
             label1.TabIndex = 2;
             label1.Text = "Inventory";
             // 
@@ -237,7 +237,7 @@
             button2.Location = new Point(1008, 16);
             button2.Margin = new Padding(2);
             button2.Name = "button2";
-            button2.Size = new Size(121, 73);
+            button2.Size = new Size(121, 75);
             button2.TabIndex = 7;
             button2.Text = "Refresh";
             button2.UseVisualStyleBackColor = false;
@@ -257,14 +257,14 @@
             // 
             // selectStatusCmBx
             // 
-            selectStatusCmBx.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
+            selectStatusCmBx.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold);
             selectStatusCmBx.FormattingEnabled = true;
             selectStatusCmBx.IntegralHeight = false;
-            selectStatusCmBx.ItemHeight = 20;
-            selectStatusCmBx.Location = new Point(159, 28);
+            selectStatusCmBx.ItemHeight = 21;
+            selectStatusCmBx.Location = new Point(16, 40);
             selectStatusCmBx.Margin = new Padding(2);
             selectStatusCmBx.Name = "selectStatusCmBx";
-            selectStatusCmBx.Size = new Size(146, 28);
+            selectStatusCmBx.Size = new Size(288, 29);
             selectStatusCmBx.TabIndex = 4;
             selectStatusCmBx.Text = "Select status";
             // 
@@ -273,7 +273,7 @@
             label6.AutoSize = true;
             label6.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label6.ForeColor = Color.FromArgb(6, 32, 43);
-            label6.Location = new Point(23, 31);
+            label6.Location = new Point(104, 16);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.Size = new Size(113, 20);
@@ -303,14 +303,14 @@
             // 
             // selectSupplierCmBx
             // 
-            selectSupplierCmBx.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
+            selectSupplierCmBx.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold);
             selectSupplierCmBx.FormattingEnabled = true;
             selectSupplierCmBx.IntegralHeight = false;
-            selectSupplierCmBx.ItemHeight = 20;
-            selectSupplierCmBx.Location = new Point(135, 28);
+            selectSupplierCmBx.ItemHeight = 21;
+            selectSupplierCmBx.Location = new Point(16, 40);
             selectSupplierCmBx.Margin = new Padding(2);
             selectSupplierCmBx.Name = "selectSupplierCmBx";
-            selectSupplierCmBx.Size = new Size(170, 28);
+            selectSupplierCmBx.Size = new Size(289, 29);
             selectSupplierCmBx.TabIndex = 4;
             selectSupplierCmBx.Text = "Select supplier";
             // 
@@ -319,7 +319,7 @@
             label5.AutoSize = true;
             label5.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label5.ForeColor = Color.FromArgb(6, 32, 43);
-            label5.Location = new Point(23, 31);
+            label5.Location = new Point(120, 16);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.Size = new Size(75, 20);
@@ -349,14 +349,14 @@
             // 
             // selectCategoryCmBx
             // 
-            selectCategoryCmBx.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
+            selectCategoryCmBx.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold);
             selectCategoryCmBx.FormattingEnabled = true;
             selectCategoryCmBx.IntegralHeight = false;
-            selectCategoryCmBx.ItemHeight = 20;
-            selectCategoryCmBx.Location = new Point(135, 28);
+            selectCategoryCmBx.ItemHeight = 21;
+            selectCategoryCmBx.Location = new Point(16, 40);
             selectCategoryCmBx.Margin = new Padding(2);
             selectCategoryCmBx.Name = "selectCategoryCmBx";
-            selectCategoryCmBx.Size = new Size(170, 28);
+            selectCategoryCmBx.Size = new Size(296, 29);
             selectCategoryCmBx.TabIndex = 4;
             selectCategoryCmBx.Text = "Select category";
             // 
@@ -365,7 +365,7 @@
             label4.AutoSize = true;
             label4.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
             label4.ForeColor = Color.FromArgb(6, 32, 43);
-            label4.Location = new Point(23, 31);
+            label4.Location = new Point(112, 16);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(81, 20);

@@ -31,8 +31,10 @@
             label1 = new Label();
             flowLayoutPanel1 = new FlowLayoutPanel();
             panel2 = new Panel();
-            cmbSearchField = new ComboBox();
             panel1 = new Panel();
+            label3 = new Label();
+            label2 = new Label();
+            cmbSearchField = new ComboBox();
             searchTxBx = new TextBox();
             d = new Panel();
             dataGridView_1 = new DataGridView();
@@ -51,8 +53,6 @@
             panel12 = new Panel();
             button2 = new Button();
             label9 = new Label();
-            label2 = new Label();
-            label3 = new Label();
             flowLayoutPanel1.SuspendLayout();
             panel2.SuspendLayout();
             panel1.SuspendLayout();
@@ -96,15 +96,6 @@
             panel2.Size = new Size(1368, 98);
             panel2.TabIndex = 0;
             // 
-            // cmbSearchField
-            // 
-            cmbSearchField.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
-            cmbSearchField.FormattingEnabled = true;
-            cmbSearchField.Location = new Point(16, 32);
-            cmbSearchField.Name = "cmbSearchField";
-            cmbSearchField.Size = new Size(257, 30);
-            cmbSearchField.TabIndex = 15;
-            // 
             // panel1
             // 
             panel1.Controls.Add(label3);
@@ -116,6 +107,37 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(729, 65);
             panel1.TabIndex = 5;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold);
+            label3.ForeColor = Color.White;
+            label3.Location = new Point(280, 8);
+            label3.Name = "label3";
+            label3.Size = new Size(106, 16);
+            label3.TabIndex = 17;
+            label3.Text = "Search by Initial:";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold);
+            label2.ForeColor = Color.White;
+            label2.Location = new Point(8, 8);
+            label2.Name = "label2";
+            label2.Size = new Size(73, 16);
+            label2.TabIndex = 16;
+            label2.Text = "Search by: ";
+            // 
+            // cmbSearchField
+            // 
+            cmbSearchField.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
+            cmbSearchField.FormattingEnabled = true;
+            cmbSearchField.Location = new Point(16, 32);
+            cmbSearchField.Name = "cmbSearchField";
+            cmbSearchField.Size = new Size(257, 30);
+            cmbSearchField.TabIndex = 15;
             // 
             // searchTxBx
             // 
@@ -243,7 +265,7 @@
             label5.AutoSize = true;
             label5.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
             label5.ForeColor = Color.FromArgb(6, 32, 43);
-            label5.Location = new Point(8, 31);
+            label5.Location = new Point(88, 16);
             label5.Margin = new Padding(4, 0, 4, 0);
             label5.Name = "label5";
             label5.Size = new Size(121, 22);
@@ -262,12 +284,12 @@
             // recentsCmBx
             // 
             recentsCmBx.AccessibleRole = AccessibleRole.None;
-            recentsCmBx.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Bold);
+            recentsCmBx.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold);
             recentsCmBx.FormattingEnabled = true;
-            recentsCmBx.Location = new Point(136, 32);
+            recentsCmBx.Location = new Point(16, 40);
             recentsCmBx.Margin = new Padding(4, 3, 4, 3);
             recentsCmBx.Name = "recentsCmBx";
-            recentsCmBx.Size = new Size(144, 23);
+            recentsCmBx.Size = new Size(272, 29);
             recentsCmBx.TabIndex = 1;
             recentsCmBx.Text = "last 30 days";
             recentsCmBx.SelectedIndexChanged += recentsCmBx_SelectedIndexChanged;
@@ -286,14 +308,14 @@
             // 
             // programsCmBx
             // 
-            programsCmBx.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Bold);
+            programsCmBx.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold);
             programsCmBx.FormattingEnabled = true;
             programsCmBx.IntegralHeight = false;
-            programsCmBx.ItemHeight = 15;
-            programsCmBx.Location = new Point(96, 32);
+            programsCmBx.ItemHeight = 21;
+            programsCmBx.Location = new Point(16, 40);
             programsCmBx.Margin = new Padding(2);
             programsCmBx.Name = "programsCmBx";
-            programsCmBx.Size = new Size(256, 23);
+            programsCmBx.Size = new Size(336, 29);
             programsCmBx.TabIndex = 4;
             programsCmBx.Text = "Select program";
             programsCmBx.SelectedIndexChanged += programsCmBx_SelectedIndexChanged;
@@ -303,7 +325,7 @@
             label4.AutoSize = true;
             label4.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
             label4.ForeColor = Color.FromArgb(6, 32, 43);
-            label4.Location = new Point(8, 31);
+            label4.Location = new Point(136, 16);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
             label4.Size = new Size(83, 22);
@@ -345,28 +367,6 @@
             label9.Size = new Size(208, 44);
             label9.TabIndex = 7;
             label9.Text = "Record List";
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold);
-            label2.ForeColor = Color.White;
-            label2.Location = new Point(8, 8);
-            label2.Name = "label2";
-            label2.Size = new Size(73, 16);
-            label2.TabIndex = 16;
-            label2.Text = "Search by: ";
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold);
-            label3.ForeColor = Color.White;
-            label3.Location = new Point(280, 8);
-            label3.Name = "label3";
-            label3.Size = new Size(106, 16);
-            label3.TabIndex = 17;
-            label3.Text = "Search by Initial:";
             // 
             // EHRBoard
             // 

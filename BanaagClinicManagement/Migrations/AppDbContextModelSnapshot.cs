@@ -522,6 +522,9 @@ namespace BanaagClinicManagement.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("OutpatientRecordID"));
 
+                    b.Property<DateTime?>("DateRemove")
+                        .HasColumnType("datetime2");
+
                     b.Property<string>("Description")
                         .IsRequired()
                         .HasMaxLength(500)

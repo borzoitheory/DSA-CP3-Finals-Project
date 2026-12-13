@@ -6,7 +6,8 @@ using System.Threading.Tasks;
 
 namespace BanaagClinicManagement.Main_Classes.Student_Electronic_Health_Record
 {
-    internal class OperationRecord
+    public class OperationRecord
     {
+        
     }
 }

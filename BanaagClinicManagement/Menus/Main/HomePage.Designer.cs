@@ -140,12 +140,12 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Montserrat SemiBold", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Montserrat Black", 27.7499962F, FontStyle.Bold);
             label1.ForeColor = Color.White;
             label1.Location = new Point(28, 24);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(223, 51);
+            label1.Size = new Size(231, 51);
             label1.TabIndex = 0;
             label1.Text = "Hi (Name)!";
             // 
@@ -198,7 +198,7 @@
             // 
             label16.AutoSize = true;
             label16.Font = new Font("Montserrat SemiBold", 28F, FontStyle.Bold);
-            label16.Location = new Point(104, 64);
+            label16.Location = new Point(112, 64);
             label16.Name = "label16";
             label16.Size = new Size(48, 52);
             label16.TabIndex = 6;
@@ -284,7 +284,7 @@
             // 
             label15.AutoSize = true;
             label15.Font = new Font("Montserrat SemiBold", 28F, FontStyle.Bold);
-            label15.Location = new Point(99, 64);
+            label15.Location = new Point(104, 64);
             label15.Name = "label15";
             label15.Size = new Size(48, 52);
             label15.TabIndex = 6;
@@ -389,12 +389,12 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Montserrat SemiBold", 24F, FontStyle.Bold);
+            label2.Font = new Font("Montserrat", 27.7499962F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = Color.FromArgb(6, 32, 43);
             label2.Location = new Point(9, 28);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
-            label2.Size = new Size(202, 44);
+            label2.Size = new Size(237, 51);
             label2.TabIndex = 1;
             label2.Text = "My Activity";
             // 

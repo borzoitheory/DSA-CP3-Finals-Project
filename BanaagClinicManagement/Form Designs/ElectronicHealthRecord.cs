@@ -1,5 +1,7 @@
 ﻿using BanaagClinicManagement.DatabaseSyst.AppDbContextClasses;
 using BanaagClinicManagement.DatabaseSyst.Services.EHRServicesDataBase;
+using BanaagClinicManagement.Main_Classes.Student_Electronic_Health_Record;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -18,7 +20,7 @@ namespace BanaagClinicManagement
     {
         private readonly EHRServiceDB _ehrService;
         private readonly Entity.StudentEHR? _editingRecord;
-
+        private readonly EhrTextBoxLogic _textBoxLogic;
         private bool _isPopulating;
         private bool _isSubmitting;
 
@@ -53,6 +55,40 @@ namespace BanaagClinicManagement
 
             UpdateLiveAge();
             UpdateLiveBmi();
+
+            _textBoxLogic = new EhrTextBoxLogic(
+            container: this,
+            isPopulating: () => _isPopulating,
+            lastName: txtLastName,
+            firstName: txtFirstName,
+            middleName: txtMiddleName,
+            address: txtAddress,
+            phone: textBox6,
+            guardianName: textBox7,
+            guardianPhone: textBox8,
+            bloodPressure: textBox1,
+            height: textBox2,
+            weight: textBox3,
+            medicalOther: textBox10,
+            hospReason: textBox12,
+            hospHospital: textBox5,
+            opPerformed: textBox15,
+            opHospital: textBox13,
+            opYear: textBox14,
+            medStatus: textBox4,
+            medAllergy: textBox18,
+            sticksPerDay: textBox16,
+            yearsSmoked: textBox17,
+            menarcheAge: textBox20,
+            irregularFreq: textBox21,
+            periodDays: textBox22,
+            pregnancies: textBox23,
+            liveChildren: textBox19,
+            physicianName: textBox24,
+            primaryPhysicianName: textBox26,
+            primaryPhysicianContact: textBox25,
+            isSmokeYes: () => radioButton4.Checked,
+            isFemale: () => radioButton2.Checked);
         }
 
         private void WireLiveCalculations()
@@ -177,7 +213,7 @@ namespace BanaagClinicManagement
             textBox16.Enabled = smokeYes;
             textBox17.Enabled = smokeYes;
 
-            if (!smokeYes)
+            if (!smokeYes && !_isPopulating)
             {
                 textBox16.Clear();
                 textBox17.Clear();
@@ -190,7 +226,7 @@ namespace BanaagClinicManagement
 
             comboBox2.Enabled = alcoholYes;
 
-            if (!alcoholYes)
+            if (!alcoholYes && !_isPopulating)
             {
                 comboBox2.SelectedIndex = -1;
                 comboBox2.Text = string.Empty;
@@ -212,7 +248,7 @@ namespace BanaagClinicManagement
             textBox26.Enabled = isFemale;
             textBox25.Enabled = isFemale;
 
-            if (!isFemale)
+            if (!isFemale && !_isPopulating)
             {
                 textBox20.Clear();
                 radioButton8.Checked = false;
@@ -240,37 +276,39 @@ namespace BanaagClinicManagement
 
             textBox21.Enabled = irregularEnabled;
 
-            if (!irregularEnabled)
+            if (!irregularEnabled && !_isPopulating)
             {
                 textBox21.Clear();
             }
         }
+
         private void PopulateComboBoxOptions()
         {
             comboBox1.Items.Clear();
             comboBox1.Items.AddRange(new object[]
             {
-            "A+",
-            "A-",
-            "B+",
-            "B-",
-            "AB+",
-            "AB-",
-            "O+",
-            "O-"
+                "A+",
+                "A-",
+                "B+",
+                "B-",
+                "AB+",
+                "AB-",
+                "O+",
+                "O-"
             });
 
             comboBox2.Items.Clear();
             comboBox2.Items.AddRange(new object[]
             {
-            "Occasional",
-            "Occasionally",
-            "Weekly",
-            "Monthly",
-            "Daily",
-            "Social"
+                "Once in a Blue Moon",
+                "Occasionally",
+                "Annually",
+                "Weekly",
+                "Monthly",
+                "Daily",
             });
         }
+
         private void PopulateFieldsFromRecord(Entity.StudentEHR r)
         {
             _isPopulating = true;
@@ -296,13 +334,6 @@ namespace BanaagClinicManagement
                 textBox1.Text = r.BloodPressure;
 
                 // Section 2: MedicalHistory (CheckBoxes + "Other" TextBox)
-                var medicalKnown = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
-                {
-                    "Asthma", "Allergies", "Covid-19", "Chickenpox",
-                    "Diabetes", "Goiter, Thyroid Disease", "Heart Disease", "High / Low Blood Pressure",
-                    "Ulcer", "Seizures", "UTI", "Typhoid"
-                };
-
                 var medicalBoxes = new Dictionary<string, CheckBox>(StringComparer.OrdinalIgnoreCase)
                 {
                     ["Asthma"] = checkBox1,
@@ -325,7 +356,7 @@ namespace BanaagClinicManagement
                 }
 
                 var otherMedicalList = new List<string>();
-                foreach (var item in r.MedicalHistories)
+                foreach (var item in r.MedicalHistories ?? Enumerable.Empty<Entity.MedicalHistory>())
                 {
                     if (string.IsNullOrWhiteSpace(item.IllnessName))
                         continue;
@@ -335,7 +366,7 @@ namespace BanaagClinicManagement
                     {
                         matchedBox.Checked = true;
                     }
-                    else if (!medicalKnown.Contains(illness))
+                    else
                     {
                         otherMedicalList.Add(illness);
                     }
@@ -344,15 +375,6 @@ namespace BanaagClinicManagement
                 textBox10.Text = string.Join(", ", otherMedicalList);
 
                 // Section 2: FamilyHistory (CheckBoxes + "Other serious illnesses" TextBox)
-                var familyKnown = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
-                {
-                    "Asthma", "Anemia", "Bleeding Tendencies", "Cancer",
-                    "Diabetes", "Emphysema", "Eye Related Disease", "High / Low Blood Pressure",
-                    "Heart Disease", "Kidney Disease", "Mental Illness", "Seizures",
-                    "Stroke", "Tuberculosis", "Ulcer"
-                };
-
-                // TODO: Replace checkBox14 on Seizures with the actual Seizures CheckBox from Designer
                 var familyBoxes = new Dictionary<string, CheckBox>(StringComparer.OrdinalIgnoreCase)
                 {
                     ["Asthma"] = checkBox24,
@@ -366,7 +388,6 @@ namespace BanaagClinicManagement
                     ["Heart Disease"] = checkBox17,
                     ["Kidney Disease"] = checkBox26,
                     ["Mental Illness"] = checkBox22,
-                    ["Seizures"] = checkBox14,
                     ["Stroke"] = checkBox16,
                     ["Tuberculosis"] = checkBox13,
                     ["Ulcer"] = checkBox27
@@ -378,7 +399,7 @@ namespace BanaagClinicManagement
                 }
 
                 var otherFamilyList = new List<string>();
-                foreach (var item in r.FamilyHistories)
+                foreach (var item in r.FamilyHistories ?? Enumerable.Empty<Entity.FamilyHistory>())
                 {
                     if (string.IsNullOrWhiteSpace(item.IllnessName))
                         continue;
@@ -388,13 +409,13 @@ namespace BanaagClinicManagement
                     {
                         matchedBox.Checked = true;
                     }
-                    else if (!familyKnown.Contains(condition))
+                    else
                     {
                         otherFamilyList.Add(condition);
                     }
                 }
 
-                // TODO: Assign string.Join(", ", otherFamilyList) to Family History "Other" TextBox (not textBox10)
+                // TODO: Assign string.Join(", ", otherFamilyList) to the Family History "Other" TextBox
 
                 // Section 2: HospitalizationRecord
                 var hosp = r.HospitalizationRecords.FirstOrDefault();
@@ -423,9 +444,13 @@ namespace BanaagClinicManagement
 
                 radioButton6.Checked = r.DrinksAlcohol == true;
                 radioButton5.Checked = r.DrinksAlcohol == false;
-                string? rawFrequency = string.Equals(r.AlcoholFrequency, "N/A", StringComparison.OrdinalIgnoreCase) || string.Equals(r.AlcoholFrequency, "None", StringComparison.OrdinalIgnoreCase) ? null : r.AlcoholFrequency;
+                string? rawFrequency = string.Equals(r.AlcoholFrequency, "N/A", StringComparison.OrdinalIgnoreCase)
+                    || string.Equals(r.AlcoholFrequency, "None", StringComparison.OrdinalIgnoreCase)
+                    ? null
+                    : r.AlcoholFrequency;
 
                 SetComboBoxValue(comboBox2, rawFrequency);
+
                 // Section 3: For Women Only
                 textBox20.Text = r.MenstrualStartAge > 0 ? r.MenstrualStartAge.Value.ToString(CultureInfo.InvariantCulture) : string.Empty;
                 radioButton8.Checked = r.PeriodsRegular == true;
@@ -521,7 +546,7 @@ namespace BanaagClinicManagement
             // Section 2: FamilyHistory (CheckBoxes + "Other serious illnesses" TextBox)
             target.FamilyHistories.Clear();
 
-            // TODO: Replace checkBox14 on Seizures with the actual Seizures CheckBox from Designer
+            // TODO: Ensure each family history condition has its own distinct CheckBox control from Designer
             var familyCheckboxes = new (CheckBox Box, string Condition)[]
             {
                 (checkBox24, "Asthma"),
@@ -535,7 +560,6 @@ namespace BanaagClinicManagement
                 (checkBox17, "Heart Disease"),
                 (checkBox26, "Kidney Disease"),
                 (checkBox22, "Mental Illness"),
-                (checkBox14, "Seizures"),
                 (checkBox16, "Stroke"),
                 (checkBox13, "Tuberculosis"),
                 (checkBox27, "Ulcer")
@@ -557,7 +581,7 @@ namespace BanaagClinicManagement
             target.HospitalizationRecords.Clear();
             string hospReason = textBox12.Text.Trim();
             string hospName = textBox5.Text.Trim();
-            // TODO: Read from dedicated Hospitalization Year TextBox instead of textBox1
+            // TODO: Read from dedicated Hospitalization Year TextBox instead of leaving empty
             string hospYearText = string.Empty;
 
             if (!string.IsNullOrWhiteSpace(hospReason) || !string.IsNullOrWhiteSpace(hospName) || !string.IsNullOrWhiteSpace(hospYearText))
@@ -673,7 +697,18 @@ namespace BanaagClinicManagement
                 comboBox.Text = trimmed;
             }
         }
+        public async Task<Entity.StudentEHR?> GetRecordForEditAsync(int recordId)
+        {
+            await using var db = new AppDbContext();
 
+            return await db.StudentEHRs // adjust DbSet name if different in AppDbContext
+                .Include(e => e.MedicalHistories)
+                .Include(e => e.FamilyHistories)
+                .Include(e => e.HospitalizationRecords)
+                .Include(e => e.OperationRecords)
+                .Include(e => e.MedicationBackgrounds)
+                .FirstOrDefaultAsync(e => e.StudentEHRID == recordId); // adjust ID property name if different (e.g., e.EhrID or e.StudentEHRID)
+        }
         private void btnBack_Click(object sender, EventArgs e)
         {
             goingBack = true;
@@ -693,6 +728,11 @@ namespace BanaagClinicManagement
 
             try
             {
+                if (!_textBoxLogic.ValidateAll())
+                {
+                    return;
+                }
+
                 Entity.StudentEHR record = BuildRecordFromForm();
 
                 if (IsEditMode)

@@ -142,12 +142,12 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Montserrat SemiBold", 27.7499962F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Font = new Font("Montserrat Black", 27.7499962F, FontStyle.Bold);
             label2.ForeColor = Color.White;
             label2.Location = new Point(28, 24);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
-            label2.Size = new Size(354, 51);
+            label2.Size = new Size(369, 51);
             label2.TabIndex = 2;
             label2.Text = "Emergency Plans";
             // 
@@ -473,7 +473,7 @@
             panel3.Location = new Point(16, 16);
             panel3.Margin = new Padding(4, 3, 4, 3);
             panel3.Name = "panel3";
-            panel3.Size = new Size(480, 80);
+            panel3.Size = new Size(544, 80);
             panel3.TabIndex = 6;
             // 
             // label8

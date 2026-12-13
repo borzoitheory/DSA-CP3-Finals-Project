@@ -41,6 +41,7 @@ namespace BanaagClinicManagement.Menus
             RoundCards.RoundCard(panel5, 30);
             RoundCards.RoundCard(panel4, 30);
             RoundCards.RoundCard(panel6, 30);
+            RoundCards.RoundCard(panel3, 30);
         }
     }
 }

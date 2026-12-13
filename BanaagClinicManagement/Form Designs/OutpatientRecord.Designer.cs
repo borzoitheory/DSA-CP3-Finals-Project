@@ -90,7 +90,7 @@
             // txtDescription
             // 
             txtDescription.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtDescription.Location = new Point(56, 238);
+            txtDescription.Location = new Point(55, 238);
             txtDescription.Margin = new Padding(4, 3, 4, 3);
             txtDescription.Multiline = true;
             txtDescription.Name = "txtDescription";
@@ -112,6 +112,7 @@
             btnSubmitOPR.TabIndex = 101;
             btnSubmitOPR.Text = "Submit";
             btnSubmitOPR.UseVisualStyleBackColor = false;
+            btnSubmitOPR.Click += btnSubmitOPR_Click;
             // 
             // dateVisitLog
             // 
@@ -138,7 +139,7 @@
             // txtMedication
             // 
             txtMedication.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtMedication.Location = new Point(54, 429);
+            txtMedication.Location = new Point(55, 429);
             txtMedication.Margin = new Padding(4, 3, 4, 3);
             txtMedication.Name = "txtMedication";
             txtMedication.Size = new Size(466, 27);
@@ -159,7 +160,7 @@
             // txtDiagnosis
             // 
             txtDiagnosis.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtDiagnosis.Location = new Point(56, 342);
+            txtDiagnosis.Location = new Point(55, 342);
             txtDiagnosis.Margin = new Padding(4, 3, 4, 3);
             txtDiagnosis.Name = "txtDiagnosis";
             txtDiagnosis.Size = new Size(1112, 27);
@@ -213,7 +214,7 @@
             // txtPatientName
             // 
             txtPatientName.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtPatientName.Location = new Point(51, 160);
+            txtPatientName.Location = new Point(55, 160);
             txtPatientName.Margin = new Padding(4, 3, 4, 3);
             txtPatientName.Name = "txtPatientName";
             txtPatientName.Size = new Size(298, 27);
@@ -240,12 +241,12 @@
             // 
             label1.AutoSize = true;
             label1.BackColor = Color.FromArgb(6, 32, 43);
-            label1.Font = new Font("Montserrat SemiBold", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Montserrat Black", 27.7499962F, FontStyle.Bold);
             label1.ForeColor = SystemColors.ButtonFace;
             label1.Location = new Point(103, 18);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(377, 51);
+            label1.Size = new Size(394, 51);
             label1.TabIndex = 4;
             label1.Text = "Outpatient Record";
             // 

@@ -85,11 +85,13 @@
             panel4 = new Panel();
             label2 = new Label();
             panel2 = new Panel();
+            label67 = new Label();
             textBox18 = new TextBox();
             label57 = new Label();
             textBox4 = new TextBox();
             label52 = new Label();
             panel3 = new Panel();
+            label14 = new Label();
             radioButton3 = new RadioButton();
             radioButton4 = new RadioButton();
             label47 = new Label();
@@ -180,8 +182,6 @@
             panel7 = new Panel();
             label58 = new Label();
             pictureBox1 = new PictureBox();
-            label14 = new Label();
-            label67 = new Label();
             flowLayoutPanel2.SuspendLayout();
             panel1.SuspendLayout();
             panel4.SuspendLayout();
@@ -200,12 +200,12 @@
             // 
             label1.AutoSize = true;
             label1.BackColor = Color.FromArgb(6, 32, 43);
-            label1.Font = new Font("Montserrat SemiBold", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Montserrat Black", 27.7499962F, FontStyle.Bold);
             label1.ForeColor = SystemColors.ButtonFace;
             label1.Location = new Point(103, 18);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(406, 51);
+            label1.Size = new Size(423, 51);
             label1.TabIndex = 1;
             label1.Text = "Health Record Form";
             // 
@@ -939,6 +939,19 @@
             panel2.Size = new Size(1648, 1395);
             panel2.TabIndex = 1;
             // 
+            // label67
+            // 
+            label67.AutoSize = true;
+            label67.BackColor = Color.Transparent;
+            label67.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label67.ForeColor = Color.FromArgb(224, 0, 0);
+            label67.Location = new Point(128, 1296);
+            label67.Margin = new Padding(4, 0, 4, 0);
+            label67.Name = "label67";
+            label67.Size = new Size(16, 22);
+            label67.TabIndex = 102;
+            label67.Text = "*";
+            // 
             // textBox18
             // 
             textBox18.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
@@ -992,6 +1005,19 @@
             panel3.Name = "panel3";
             panel3.Size = new Size(280, 83);
             panel3.TabIndex = 73;
+            // 
+            // label14
+            // 
+            label14.AutoSize = true;
+            label14.BackColor = Color.Transparent;
+            label14.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label14.ForeColor = Color.FromArgb(224, 0, 0);
+            label14.Location = new Point(220, 8);
+            label14.Margin = new Padding(4, 0, 4, 0);
+            label14.Name = "label14";
+            label14.Size = new Size(16, 22);
+            label14.TabIndex = 101;
+            label14.Text = "*";
             // 
             // radioButton3
             // 
@@ -2137,32 +2163,6 @@
             pictureBox1.Size = new Size(1696, 98);
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
-            // 
-            // label14
-            // 
-            label14.AutoSize = true;
-            label14.BackColor = Color.Transparent;
-            label14.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label14.ForeColor = Color.FromArgb(224, 0, 0);
-            label14.Location = new Point(220, 8);
-            label14.Margin = new Padding(4, 0, 4, 0);
-            label14.Name = "label14";
-            label14.Size = new Size(16, 22);
-            label14.TabIndex = 101;
-            label14.Text = "*";
-            // 
-            // label67
-            // 
-            label67.AutoSize = true;
-            label67.BackColor = Color.Transparent;
-            label67.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label67.ForeColor = Color.FromArgb(224, 0, 0);
-            label67.Location = new Point(128, 1296);
-            label67.Margin = new Padding(4, 0, 4, 0);
-            label67.Name = "label67";
-            label67.Size = new Size(16, 22);
-            label67.TabIndex = 102;
-            label67.Text = "*";
             // 
             // ElectronicHealthRecord
             // 

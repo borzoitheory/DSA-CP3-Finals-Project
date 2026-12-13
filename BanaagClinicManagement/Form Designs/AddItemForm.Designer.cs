@@ -438,12 +438,12 @@
             // 
             titleLabel.AutoSize = true;
             titleLabel.BackColor = Color.FromArgb(6, 32, 43);
-            titleLabel.Font = new Font("Montserrat SemiBold", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            titleLabel.Font = new Font("Montserrat Black", 27.7499962F, FontStyle.Bold);
             titleLabel.ForeColor = SystemColors.ButtonFace;
             titleLabel.Location = new Point(103, 18);
             titleLabel.Margin = new Padding(4, 0, 4, 0);
             titleLabel.Name = "titleLabel";
-            titleLabel.Size = new Size(199, 51);
+            titleLabel.Size = new Size(206, 51);
             titleLabel.TabIndex = 7;
             titleLabel.Text = "Add Item";
             // 

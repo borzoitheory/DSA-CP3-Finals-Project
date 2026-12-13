@@ -1,6 +1,6 @@
 ﻿using BanaagClinicManagement.DatabaseSyst.AppDbContextClasses;
 using BanaagClinicManagement.DatabaseSyst.Services.EHRServicesDataBase;
-using Entity = BanaagClinicManagement.DatabaseSyst.Entity_Classes;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -10,6 +10,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Entity = BanaagClinicManagement.DatabaseSyst.Entity_Classes;
 
 namespace BanaagClinicManagement.Menus
 {
@@ -228,7 +229,16 @@ namespace BanaagClinicManagement.Menus
                 return;
             }
 
-            Entity.StudentEHR? record = _ehrService.GetRecordById(selectedRow.ID);
+            await using var db = new AppDbContext();
+
+            var record = await db.StudentEHRs
+                .Include(ehr => ehr.MedicalHistories)
+                .Include(ehr => ehr.FamilyHistories)
+                .Include(ehr => ehr.HospitalizationRecords)
+                .Include(ehr => ehr.OperationRecords)
+                .Include(ehr => ehr.MedicationBackgrounds)
+                .FirstOrDefaultAsync(ehr => ehr.StudentEHRID == selectedRow.ID);
+
             if (record is null)
             {
                 MessageBox.Show("Record could not be found.", "Not Found", MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -250,9 +260,9 @@ namespace BanaagClinicManagement.Menus
             if (markRemoved == DialogResult.Yes)
             {
                 record.DateRemoved ??= DateTime.Now;
-                await _ehrService.UpdateRecordAsync(record);
             }
 
+            await _ehrService.UpdateRecordAsync(record);
             await RefreshBoardAsync();
         }
 

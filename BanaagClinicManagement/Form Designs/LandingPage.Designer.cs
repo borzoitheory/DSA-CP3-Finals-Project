@@ -82,7 +82,7 @@ namespace BanaagClinicManagement
             // 
             panel7.Controls.Add(label4);
             panel7.Controls.Add(label5);
-            panel7.Location = new Point(208, 160);
+            panel7.Location = new Point(208, 192);
             panel7.Margin = new Padding(4, 3, 4, 3);
             panel7.Name = "panel7";
             panel7.Size = new Size(528, 129);
@@ -128,12 +128,12 @@ namespace BanaagClinicManagement
             // 
             label6.AutoSize = true;
             label6.BackColor = Color.FromArgb(6, 32, 43);
-            label6.Font = new Font("Montserrat", 56F, FontStyle.Bold);
+            label6.Font = new Font("Montserrat", 60F, FontStyle.Bold);
             label6.ForeColor = SystemColors.Control;
-            label6.Location = new Point(360, 8);
+            label6.Location = new Point(360, 40);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
-            label6.Size = new Size(343, 103);
+            label6.Size = new Size(366, 111);
             label6.TabIndex = 24;
             label6.Text = "Banaag";
             // 
@@ -141,10 +141,10 @@ namespace BanaagClinicManagement
             // 
             pictureBox8.BackColor = Color.FromArgb(6, 32, 43);
             pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
-            pictureBox8.Location = new Point(144, 0);
+            pictureBox8.Location = new Point(128, 16);
             pictureBox8.Margin = new Padding(4, 3, 4, 3);
             pictureBox8.Name = "pictureBox8";
-            pictureBox8.Size = new Size(400, 136);
+            pictureBox8.Size = new Size(432, 152);
             pictureBox8.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox8.TabIndex = 25;
             pictureBox8.TabStop = false;
@@ -165,7 +165,7 @@ namespace BanaagClinicManagement
             pictureBox9.Location = new Point(0, -8);
             pictureBox9.Margin = new Padding(4, 3, 4, 3);
             pictureBox9.Name = "pictureBox9";
-            pictureBox9.Size = new Size(933, 144);
+            pictureBox9.Size = new Size(933, 176);
             pictureBox9.TabIndex = 26;
             pictureBox9.TabStop = false;
             // 

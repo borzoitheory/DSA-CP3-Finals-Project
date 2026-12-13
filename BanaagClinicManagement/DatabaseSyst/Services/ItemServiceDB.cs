@@ -10,6 +10,17 @@ using Entity = BanaagClinicManagement.DatabaseSyst.Entity_Classes;
 
 namespace BanaagClinicManagement.DatabaseSyst.Services
 {
+    public sealed record InventoryItemDto(
+            int ItemID,
+            string ItemName,
+            string CategoryName,
+            string SupplierName,
+            int Quantity,
+            int QuantityThreshold,
+            string Status,
+            decimal UnitPrice,
+            DateTime DateLogged);
+
     public class ItemServiceDB
     {
         // Hash map keyed by ItemID for O(1) lookup of active items
@@ -35,11 +46,58 @@ namespace BanaagClinicManagement.DatabaseSyst.Services
                 }
             }
         }
+
+        private static string ResolveStockStatus(int totalQty, int threshold)
+        {
+            if (totalQty <= 0)
+                return "Out of Stock";
+
+            if (threshold > 0 && totalQty <= threshold)
+                return "Low Stock";
+
+            return "In Stock";
+        }
+
+        public async Task<List<InventoryItemDto>> GetActiveInventoryRowsAsync()
+        {
+            await using var db = new AppDbContext();
+
+            var items = await db.Items
+                .AsNoTracking()
+                .Where(i => i.DateRemove == null)
+                .Include(i => i.Category)
+                .Include(i => i.Supplier)
+                .Include(i => i.Stocks)
+                .ToListAsync();
+
+            return items.Select(i =>
+            {
+                int totalQty = i.Stocks?.Sum(s => s.ItemUnitInStock) ?? 0;
+                int threshold = i.QuantityThreshold;
+                string status = ResolveStockStatus(totalQty, threshold);
+
+                return new InventoryItemDto(
+                    ItemID: i.ItemID,
+                    ItemName: i.ItemName ?? string.Empty,
+                    CategoryName: i.Category != null && !string.IsNullOrWhiteSpace(i.Category.CategoryName)
+                        ? i.Category.CategoryName!
+                        : "Uncategorized",
+                    SupplierName: i.Supplier != null && !string.IsNullOrWhiteSpace(i.Supplier.SupplierName)
+                        ? i.Supplier.SupplierName!
+                        : "No Supplier",
+                    Quantity: totalQty,
+                    QuantityThreshold: threshold,
+                    Status: status,
+                    UnitPrice: i.ItemUnitPrice,
+                    DateLogged: i.DateLogged);
+            }).ToList();
+        }
+
         public async Task<Entity.Item> AddItemAsync(
-            string itemNameTxBx, // Item Name
-            string itemPriceTxBx, // Unit Price (e.g., "25.50")
-            string itemTresholdTxBx, // Reorder Level (optional int, e.g., "10")
-            string itemQuantityTxBx, // Initial Quantity (e.g., "50")
+            string itemNameTxBx,      // Item Name
+            string itemPriceTxBx,     // Unit Price (e.g., "25.50")
+            string itemThresholdTxBx, // Reorder Level (optional int, e.g., "10")
+            string itemQuantityTxBx,  // Initial Quantity (e.g., "50")
             int? categoryId = null,
             int? supplierId = null,
             int? inventoryId = null)
@@ -51,10 +109,13 @@ namespace BanaagClinicManagement.DatabaseSyst.Services
                 throw new ArgumentException("Enter a valid non-negative unit price.", nameof(itemPriceTxBx));
 
             int threshold = 0;
-            if (!string.IsNullOrWhiteSpace(itemTresholdTxBx) && (!int.TryParse(itemTresholdTxBx, out threshold) || threshold < 0))
-                throw new ArgumentException("Enter a valid non-negative reorder level.", nameof(itemTresholdTxBx));
+            if (!string.IsNullOrWhiteSpace(itemThresholdTxBx) &&
+                (!int.TryParse(itemThresholdTxBx, out threshold) || threshold < 0))
+                throw new ArgumentException("Enter a valid non-negative reorder level.", nameof(itemThresholdTxBx));
+
             int initialQuantity = 0;
-            if (!string.IsNullOrWhiteSpace(itemQuantityTxBx) && (!int.TryParse(itemQuantityTxBx, out initialQuantity) || initialQuantity < 0))
+            if (!string.IsNullOrWhiteSpace(itemQuantityTxBx) &&
+                (!int.TryParse(itemQuantityTxBx, out initialQuantity) || initialQuantity < 0))
                 throw new ArgumentException("Enter a valid non-negative quantity.", nameof(itemQuantityTxBx));
 
             string trimmedName = itemNameTxBx.Trim();
@@ -81,7 +142,8 @@ namespace BanaagClinicManagement.DatabaseSyst.Services
                 QuantityThreshold = threshold,
                 CategoryID = categoryId,
                 SupplierID = supplierId,
-                InventoryID = inventoryId
+                InventoryID = inventoryId,
+                DateLogged = DateTime.Now
             };
 
             db.Items.Add(item);
@@ -92,14 +154,14 @@ namespace BanaagClinicManagement.DatabaseSyst.Services
                 var stock = new Entity.Stock
                 {
                     ItemID = item.ItemID,
-                    ItemUnitInStock = initialQuantity // adjust property name if your Stock entity uses another name
+                    ItemUnitInStock = initialQuantity
                 };
                 db.Stocks.Add(stock);
                 await db.SaveChangesAsync();
             }
 
             // Update hash maps with the newly saved item
-            _itemsById[item.ItemID] = item; 
+            _itemsById[item.ItemID] = item;
             _itemIdsByNormalizedName[normalizedKey] = item.ItemID;
 
             return item;
@@ -123,12 +185,7 @@ namespace BanaagClinicManagement.DatabaseSyst.Services
             {
                 int totalQty = i.Stocks?.Sum(s => s.ItemUnitInStock) ?? 0;
                 int threshold = i.QuantityThreshold;
-
-                string status = totalQty <= 0
-                    ? "Out of Stock"
-                    : totalQty <= threshold
-                        ? "Low Stock"
-                        : "In Stock";
+                string status = ResolveStockStatus(totalQty, threshold);
 
                 return new
                 {
@@ -138,18 +195,20 @@ namespace BanaagClinicManagement.DatabaseSyst.Services
                     Supplier = i.Supplier != null ? i.Supplier.SupplierName : "No Supplier",
                     Quantity = totalQty,
                     Status = status,
-                    UnitPrice = i.ItemUnitPrice
+                    UnitPrice = i.ItemUnitPrice,
+                    DateLogged = i.DateLogged == default || i.DateLogged.Year < 2000
+                        ? string.Empty
+                        : i.DateLogged.ToString("yyyy-MM-dd HH:mm")
                 };
             }).ToList();
 
             dataGridView1.DataSource = rows;
         }
-        
+
         public async Task SoftDeleteItemAsync(int itemId)
         {
             await using var db = new AppDbContext();
 
-            // Optional O(1) check in the hash map before querying/updating
             if (_itemsById.TryGetValue(itemId, out var cachedItem) && !string.IsNullOrWhiteSpace(cachedItem.ItemName))
             {
                 _itemIdsByNormalizedName.Remove(NormalizeName(cachedItem.ItemName));
@@ -162,7 +221,6 @@ namespace BanaagClinicManagement.DatabaseSyst.Services
             item.DateRemove = DateTime.UtcNow;
             await db.SaveChangesAsync();
 
-            // Remove from active hash maps
             _itemsById.Remove(itemId);
             if (!string.IsNullOrWhiteSpace(item.ItemName))
             {

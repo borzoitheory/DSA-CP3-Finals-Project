@@ -32,16 +32,16 @@
             sideBarPanel = new Panel();
             label1 = new Label();
             logOut = new Button();
-            adminName = new Button();
+            homePageBtn = new Button();
             label2 = new Label();
-            calendarTrackerDashboard = new Button();
-            inventoryDashboard = new Button();
-            emergencyPlanDashboard = new Button();
-            oPRDashboard = new Button();
-            eHRDashboard = new Button();
+            auditLogsBtn = new Button();
+            calendarTrackerDashboardBtn = new Button();
+            inventoryDashboardBtn = new Button();
+            emergencyPlanDashboardBtn = new Button();
+            oPRDashboardBtn = new Button();
+            eHRDashboardBtn = new Button();
             mainPanel = new Panel();
             homePage1 = new BanaagClinicManagement.Menus.HomePage();
-            button1 = new Button();
             sideBarPanel.SuspendLayout();
             mainPanel.SuspendLayout();
             SuspendLayout();
@@ -51,14 +51,14 @@
             sideBarPanel.BackColor = Color.FromArgb(6, 32, 43);
             sideBarPanel.Controls.Add(label1);
             sideBarPanel.Controls.Add(logOut);
-            sideBarPanel.Controls.Add(adminName);
+            sideBarPanel.Controls.Add(homePageBtn);
             sideBarPanel.Controls.Add(label2);
-            sideBarPanel.Controls.Add(button1);
-            sideBarPanel.Controls.Add(calendarTrackerDashboard);
-            sideBarPanel.Controls.Add(inventoryDashboard);
-            sideBarPanel.Controls.Add(emergencyPlanDashboard);
-            sideBarPanel.Controls.Add(oPRDashboard);
-            sideBarPanel.Controls.Add(eHRDashboard);
+            sideBarPanel.Controls.Add(auditLogsBtn);
+            sideBarPanel.Controls.Add(calendarTrackerDashboardBtn);
+            sideBarPanel.Controls.Add(inventoryDashboardBtn);
+            sideBarPanel.Controls.Add(emergencyPlanDashboardBtn);
+            sideBarPanel.Controls.Add(oPRDashboardBtn);
+            sideBarPanel.Controls.Add(eHRDashboardBtn);
             sideBarPanel.Dock = DockStyle.Left;
             sideBarPanel.Location = new Point(0, 0);
             sideBarPanel.Margin = new Padding(4, 3, 4, 3);
@@ -93,20 +93,20 @@
             logOut.UseVisualStyleBackColor = true;
             logOut.Click += LogOut_Click;
             // 
-            // adminName
+            // homePageBtn
             // 
-            adminName.FlatStyle = FlatStyle.Popup;
-            adminName.Font = new Font("Montserrat ExtraBold", 13.25F, FontStyle.Bold);
-            adminName.ForeColor = Color.White;
-            adminName.Location = new Point(28, 83);
-            adminName.Margin = new Padding(4, 3, 4, 3);
-            adminName.Name = "adminName";
-            adminName.Size = new Size(271, 55);
-            adminName.TabIndex = 0;
-            adminName.Text = "Home Page";
-            adminName.TextAlign = ContentAlignment.MiddleLeft;
-            adminName.UseVisualStyleBackColor = true;
-            adminName.Click += HomePage_Click;
+            homePageBtn.FlatStyle = FlatStyle.Popup;
+            homePageBtn.Font = new Font("Montserrat ExtraBold", 13.25F, FontStyle.Bold);
+            homePageBtn.ForeColor = Color.White;
+            homePageBtn.Location = new Point(28, 83);
+            homePageBtn.Margin = new Padding(4, 3, 4, 3);
+            homePageBtn.Name = "homePageBtn";
+            homePageBtn.Size = new Size(271, 55);
+            homePageBtn.TabIndex = 0;
+            homePageBtn.Text = "Home Page";
+            homePageBtn.TextAlign = ContentAlignment.MiddleLeft;
+            homePageBtn.UseVisualStyleBackColor = true;
+            homePageBtn.Click += HomePage_Click;
             // 
             // label2
             // 
@@ -120,80 +120,95 @@
             label2.TabIndex = 7;
             label2.Text = "SETTINGS";
             // 
-            // calendarTrackerDashboard
+            // auditLogsBtn
             // 
-            calendarTrackerDashboard.FlatStyle = FlatStyle.Popup;
-            calendarTrackerDashboard.Font = new Font("Montserrat", 12F, FontStyle.Bold);
-            calendarTrackerDashboard.ForeColor = Color.White;
-            calendarTrackerDashboard.Location = new Point(28, 415);
-            calendarTrackerDashboard.Margin = new Padding(6);
-            calendarTrackerDashboard.Name = "calendarTrackerDashboard";
-            calendarTrackerDashboard.Size = new Size(271, 55);
-            calendarTrackerDashboard.TabIndex = 5;
-            calendarTrackerDashboard.Text = "Calendar";
-            calendarTrackerDashboard.TextAlign = ContentAlignment.MiddleLeft;
-            calendarTrackerDashboard.UseVisualStyleBackColor = true;
-            calendarTrackerDashboard.Click += CalendarTrackerDashboard_Click;
+            auditLogsBtn.FlatStyle = FlatStyle.Popup;
+            auditLogsBtn.Font = new Font("Montserrat", 12F, FontStyle.Bold);
+            auditLogsBtn.ForeColor = Color.White;
+            auditLogsBtn.Location = new Point(28, 472);
+            auditLogsBtn.Margin = new Padding(6);
+            auditLogsBtn.Name = "auditLogsBtn";
+            auditLogsBtn.Size = new Size(271, 55);
+            auditLogsBtn.TabIndex = 5;
+            auditLogsBtn.Text = "Audit Logs";
+            auditLogsBtn.TextAlign = ContentAlignment.MiddleLeft;
+            auditLogsBtn.UseVisualStyleBackColor = true;
+            auditLogsBtn.Click += AuditLogs_Click;
             // 
-            // inventoryDashboard
+            // calendarTrackerDashboardBtn
             // 
-            inventoryDashboard.FlatStyle = FlatStyle.Popup;
-            inventoryDashboard.Font = new Font("Montserrat", 12F, FontStyle.Bold);
-            inventoryDashboard.ForeColor = Color.White;
-            inventoryDashboard.Location = new Point(28, 360);
-            inventoryDashboard.Margin = new Padding(6);
-            inventoryDashboard.Name = "inventoryDashboard";
-            inventoryDashboard.Size = new Size(271, 55);
-            inventoryDashboard.TabIndex = 4;
-            inventoryDashboard.Text = "Inventory";
-            inventoryDashboard.TextAlign = ContentAlignment.MiddleLeft;
-            inventoryDashboard.UseVisualStyleBackColor = true;
-            inventoryDashboard.Click += InventoryDashboard_Click;
+            calendarTrackerDashboardBtn.FlatStyle = FlatStyle.Popup;
+            calendarTrackerDashboardBtn.Font = new Font("Montserrat", 12F, FontStyle.Bold);
+            calendarTrackerDashboardBtn.ForeColor = Color.White;
+            calendarTrackerDashboardBtn.Location = new Point(28, 415);
+            calendarTrackerDashboardBtn.Margin = new Padding(6);
+            calendarTrackerDashboardBtn.Name = "calendarTrackerDashboardBtn";
+            calendarTrackerDashboardBtn.Size = new Size(271, 55);
+            calendarTrackerDashboardBtn.TabIndex = 5;
+            calendarTrackerDashboardBtn.Text = "Calendar";
+            calendarTrackerDashboardBtn.TextAlign = ContentAlignment.MiddleLeft;
+            calendarTrackerDashboardBtn.UseVisualStyleBackColor = true;
+            calendarTrackerDashboardBtn.Click += CalendarTrackerDashboard_Click;
             // 
-            // emergencyPlanDashboard
+            // inventoryDashboardBtn
             // 
-            emergencyPlanDashboard.FlatStyle = FlatStyle.Popup;
-            emergencyPlanDashboard.Font = new Font("Montserrat", 12F, FontStyle.Bold);
-            emergencyPlanDashboard.ForeColor = Color.White;
-            emergencyPlanDashboard.Location = new Point(28, 305);
-            emergencyPlanDashboard.Margin = new Padding(6);
-            emergencyPlanDashboard.Name = "emergencyPlanDashboard";
-            emergencyPlanDashboard.Size = new Size(271, 55);
-            emergencyPlanDashboard.TabIndex = 3;
-            emergencyPlanDashboard.Text = "Emergency Plans";
-            emergencyPlanDashboard.TextAlign = ContentAlignment.MiddleLeft;
-            emergencyPlanDashboard.UseVisualStyleBackColor = true;
-            emergencyPlanDashboard.Click += EmergencyPlanDashboard_Click;
+            inventoryDashboardBtn.FlatStyle = FlatStyle.Popup;
+            inventoryDashboardBtn.Font = new Font("Montserrat", 12F, FontStyle.Bold);
+            inventoryDashboardBtn.ForeColor = Color.White;
+            inventoryDashboardBtn.Location = new Point(28, 360);
+            inventoryDashboardBtn.Margin = new Padding(6);
+            inventoryDashboardBtn.Name = "inventoryDashboardBtn";
+            inventoryDashboardBtn.Size = new Size(271, 55);
+            inventoryDashboardBtn.TabIndex = 4;
+            inventoryDashboardBtn.Text = "Inventory";
+            inventoryDashboardBtn.TextAlign = ContentAlignment.MiddleLeft;
+            inventoryDashboardBtn.UseVisualStyleBackColor = true;
+            inventoryDashboardBtn.Click += InventoryDashboard_Click;
             // 
-            // oPRDashboard
+            // emergencyPlanDashboardBtn
             // 
-            oPRDashboard.FlatStyle = FlatStyle.Popup;
-            oPRDashboard.Font = new Font("Montserrat", 12F, FontStyle.Bold);
-            oPRDashboard.ForeColor = Color.White;
-            oPRDashboard.Location = new Point(28, 249);
-            oPRDashboard.Margin = new Padding(6);
-            oPRDashboard.Name = "oPRDashboard";
-            oPRDashboard.Size = new Size(271, 55);
-            oPRDashboard.TabIndex = 2;
-            oPRDashboard.Text = "Out Patient Records";
-            oPRDashboard.TextAlign = ContentAlignment.MiddleLeft;
-            oPRDashboard.UseVisualStyleBackColor = true;
-            oPRDashboard.Click += OPRDashboard_Click;
+            emergencyPlanDashboardBtn.FlatStyle = FlatStyle.Popup;
+            emergencyPlanDashboardBtn.Font = new Font("Montserrat", 12F, FontStyle.Bold);
+            emergencyPlanDashboardBtn.ForeColor = Color.White;
+            emergencyPlanDashboardBtn.Location = new Point(28, 305);
+            emergencyPlanDashboardBtn.Margin = new Padding(6);
+            emergencyPlanDashboardBtn.Name = "emergencyPlanDashboardBtn";
+            emergencyPlanDashboardBtn.Size = new Size(271, 55);
+            emergencyPlanDashboardBtn.TabIndex = 3;
+            emergencyPlanDashboardBtn.Text = "Emergency Plans";
+            emergencyPlanDashboardBtn.TextAlign = ContentAlignment.MiddleLeft;
+            emergencyPlanDashboardBtn.UseVisualStyleBackColor = true;
+            emergencyPlanDashboardBtn.Click += EmergencyPlanDashboard_Click;
             // 
-            // eHRDashboard
+            // oPRDashboardBtn
             // 
-            eHRDashboard.FlatStyle = FlatStyle.Popup;
-            eHRDashboard.Font = new Font("Montserrat", 12F, FontStyle.Bold);
-            eHRDashboard.ForeColor = Color.White;
-            eHRDashboard.Location = new Point(28, 194);
-            eHRDashboard.Margin = new Padding(6);
-            eHRDashboard.Name = "eHRDashboard";
-            eHRDashboard.Size = new Size(271, 55);
-            eHRDashboard.TabIndex = 1;
-            eHRDashboard.Text = "Electronic Health Records";
-            eHRDashboard.TextAlign = ContentAlignment.MiddleLeft;
-            eHRDashboard.UseVisualStyleBackColor = false;
-            eHRDashboard.Click += EHRDashboard_Click;
+            oPRDashboardBtn.FlatStyle = FlatStyle.Popup;
+            oPRDashboardBtn.Font = new Font("Montserrat", 12F, FontStyle.Bold);
+            oPRDashboardBtn.ForeColor = Color.White;
+            oPRDashboardBtn.Location = new Point(28, 249);
+            oPRDashboardBtn.Margin = new Padding(6);
+            oPRDashboardBtn.Name = "oPRDashboardBtn";
+            oPRDashboardBtn.Size = new Size(271, 55);
+            oPRDashboardBtn.TabIndex = 2;
+            oPRDashboardBtn.Text = "Out Patient Records";
+            oPRDashboardBtn.TextAlign = ContentAlignment.MiddleLeft;
+            oPRDashboardBtn.UseVisualStyleBackColor = true;
+            oPRDashboardBtn.Click += OPRDashboard_Click;
+            // 
+            // eHRDashboardBtn
+            // 
+            eHRDashboardBtn.FlatStyle = FlatStyle.Popup;
+            eHRDashboardBtn.Font = new Font("Montserrat", 12F, FontStyle.Bold);
+            eHRDashboardBtn.ForeColor = Color.White;
+            eHRDashboardBtn.Location = new Point(28, 194);
+            eHRDashboardBtn.Margin = new Padding(6);
+            eHRDashboardBtn.Name = "eHRDashboardBtn";
+            eHRDashboardBtn.Size = new Size(271, 55);
+            eHRDashboardBtn.TabIndex = 1;
+            eHRDashboardBtn.Text = "Electronic Health Records";
+            eHRDashboardBtn.TextAlign = ContentAlignment.MiddleLeft;
+            eHRDashboardBtn.UseVisualStyleBackColor = false;
+            eHRDashboardBtn.Click += EHRDashboard_Click;
             // 
             // mainPanel
             // 
@@ -215,21 +230,6 @@
             homePage1.Name = "homePage1";
             homePage1.Size = new Size(1409, 899);
             homePage1.TabIndex = 0;
-            // 
-            // button1
-            // 
-            button1.FlatStyle = FlatStyle.Popup;
-            button1.Font = new Font("Montserrat", 12F, FontStyle.Bold);
-            button1.ForeColor = Color.White;
-            button1.Location = new Point(28, 472);
-            button1.Margin = new Padding(6);
-            button1.Name = "button1";
-            button1.Size = new Size(271, 55);
-            button1.TabIndex = 5;
-            button1.Text = "Audit Logs";
-            button1.TextAlign = ContentAlignment.MiddleLeft;
-            button1.UseVisualStyleBackColor = true;
-            button1.Click += CalendarTrackerDashboard_Click;
             // 
             // Dashboard
             // 
@@ -253,16 +253,16 @@
         #endregion
         private System.Windows.Forms.Panel sideBarPanel;
         private System.Windows.Forms.Panel mainPanel;
-        private System.Windows.Forms.Button eHRDashboard;
+        private System.Windows.Forms.Button eHRDashboardBtn;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Button calendarTrackerDashboard;
-        private System.Windows.Forms.Button inventoryDashboard;
-        private System.Windows.Forms.Button emergencyPlanDashboard;
-        private System.Windows.Forms.Button oPRDashboard;
-        private System.Windows.Forms.Button adminName;
+        private System.Windows.Forms.Button calendarTrackerDashboardBtn;
+        private System.Windows.Forms.Button inventoryDashboardBtn;
+        private System.Windows.Forms.Button emergencyPlanDashboardBtn;
+        private System.Windows.Forms.Button oPRDashboardBtn;
+        private System.Windows.Forms.Button homePageBtn;
         private System.Windows.Forms.Button logOut;
         private System.Windows.Forms.Label label1;
         private Menus.HomePage homePage1;
-        private Button button1;
+        private Button auditLogsBtn;
     }
 }

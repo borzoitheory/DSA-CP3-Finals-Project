@@ -33,23 +33,23 @@
             panel1 = new Panel();
             button1 = new Button();
             panel2 = new Panel();
-            textBox1 = new TextBox();
+            searchTxBx = new TextBox();
             d = new Panel();
             dataGridView1 = new DataGridView();
             panel7 = new Panel();
-            button4 = new Button();
+            removeItemBtn = new Button();
             button3 = new Button();
             button2 = new Button();
             panel14 = new Panel();
-            comboBox3 = new ComboBox();
+            selectStatusCmBx = new ComboBox();
             label6 = new Label();
             panel15 = new Panel();
             panel12 = new Panel();
-            comboBox2 = new ComboBox();
+            selectSupplierCmBx = new ComboBox();
             label5 = new Label();
             panel13 = new Panel();
             panel10 = new Panel();
-            comboBox1 = new ComboBox();
+            selectCategoryCmBx = new ComboBox();
             label4 = new Label();
             panel11 = new Panel();
             panel9 = new Panel();
@@ -131,25 +131,26 @@
             button1.TabIndex = 9;
             button1.Text = "Search";
             button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // panel2
             // 
-            panel2.Controls.Add(textBox1);
+            panel2.Controls.Add(searchTxBx);
             panel2.Location = new Point(784, 28);
             panel2.Margin = new Padding(5);
             panel2.Name = "panel2";
             panel2.Size = new Size(441, 53);
             panel2.TabIndex = 8;
             // 
-            // textBox1
+            // searchTxBx
             // 
-            textBox1.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            textBox1.Location = new Point(9, 12);
-            textBox1.Margin = new Padding(5);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(419, 26);
-            textBox1.TabIndex = 0;
-            textBox1.Text = "Search by name or ID no.";
+            searchTxBx.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            searchTxBx.Location = new Point(9, 12);
+            searchTxBx.Margin = new Padding(5);
+            searchTxBx.Name = "searchTxBx";
+            searchTxBx.Size = new Size(419, 26);
+            searchTxBx.TabIndex = 0;
+            searchTxBx.Text = "Search by name or ID no.";
             // 
             // d
             // 
@@ -187,7 +188,7 @@
             // panel7
             // 
             panel7.BackColor = Color.FromArgb(242, 247, 255);
-            panel7.Controls.Add(button4);
+            panel7.Controls.Add(removeItemBtn);
             panel7.Controls.Add(button3);
             panel7.Controls.Add(button2);
             panel7.Controls.Add(panel14);
@@ -200,19 +201,19 @@
             panel7.Size = new Size(1312, 112);
             panel7.TabIndex = 5;
             // 
-            // button4
+            // removeItemBtn
             // 
-            button4.BackColor = Color.FromArgb(255, 255, 192);
-            button4.FlatStyle = FlatStyle.Popup;
-            button4.Font = new Font("Microsoft Sans Serif", 34F, FontStyle.Bold);
-            button4.Location = new Point(1224, 22);
-            button4.Margin = new Padding(2);
-            button4.Name = "button4";
-            button4.Size = new Size(72, 64);
-            button4.TabIndex = 8;
-            button4.Text = "-";
-            button4.UseVisualStyleBackColor = false;
-            button4.Click += removeItemBtn_Click;
+            removeItemBtn.BackColor = Color.FromArgb(255, 255, 192);
+            removeItemBtn.FlatStyle = FlatStyle.Popup;
+            removeItemBtn.Font = new Font("Microsoft Sans Serif", 34F, FontStyle.Bold);
+            removeItemBtn.Location = new Point(1224, 22);
+            removeItemBtn.Margin = new Padding(2);
+            removeItemBtn.Name = "removeItemBtn";
+            removeItemBtn.Size = new Size(72, 64);
+            removeItemBtn.TabIndex = 8;
+            removeItemBtn.Text = "-";
+            removeItemBtn.UseVisualStyleBackColor = false;
+            removeItemBtn.Click += removeItemBtn_Click;
             // 
             // button3
             // 
@@ -245,7 +246,7 @@
             // panel14
             // 
             panel14.BackColor = Color.FromArgb(255, 255, 192);
-            panel14.Controls.Add(comboBox3);
+            panel14.Controls.Add(selectStatusCmBx);
             panel14.Controls.Add(label6);
             panel14.Controls.Add(panel15);
             panel14.Location = new Point(672, 12);
@@ -254,18 +255,18 @@
             panel14.Size = new Size(321, 84);
             panel14.TabIndex = 6;
             // 
-            // comboBox3
+            // selectStatusCmBx
             // 
-            comboBox3.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
-            comboBox3.FormattingEnabled = true;
-            comboBox3.IntegralHeight = false;
-            comboBox3.ItemHeight = 20;
-            comboBox3.Location = new Point(159, 28);
-            comboBox3.Margin = new Padding(2);
-            comboBox3.Name = "comboBox3";
-            comboBox3.Size = new Size(146, 28);
-            comboBox3.TabIndex = 4;
-            comboBox3.Text = "Select status";
+            selectStatusCmBx.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
+            selectStatusCmBx.FormattingEnabled = true;
+            selectStatusCmBx.IntegralHeight = false;
+            selectStatusCmBx.ItemHeight = 20;
+            selectStatusCmBx.Location = new Point(159, 28);
+            selectStatusCmBx.Margin = new Padding(2);
+            selectStatusCmBx.Name = "selectStatusCmBx";
+            selectStatusCmBx.Size = new Size(146, 28);
+            selectStatusCmBx.TabIndex = 4;
+            selectStatusCmBx.Text = "Select status";
             // 
             // label6
             // 
@@ -291,7 +292,7 @@
             // panel12
             // 
             panel12.BackColor = Color.FromArgb(255, 255, 192);
-            panel12.Controls.Add(comboBox2);
+            panel12.Controls.Add(selectSupplierCmBx);
             panel12.Controls.Add(label5);
             panel12.Controls.Add(panel13);
             panel12.Location = new Point(345, 12);
@@ -300,18 +301,18 @@
             panel12.Size = new Size(321, 84);
             panel12.TabIndex = 6;
             // 
-            // comboBox2
+            // selectSupplierCmBx
             // 
-            comboBox2.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
-            comboBox2.FormattingEnabled = true;
-            comboBox2.IntegralHeight = false;
-            comboBox2.ItemHeight = 20;
-            comboBox2.Location = new Point(135, 28);
-            comboBox2.Margin = new Padding(2);
-            comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(170, 28);
-            comboBox2.TabIndex = 4;
-            comboBox2.Text = "Select supplier";
+            selectSupplierCmBx.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
+            selectSupplierCmBx.FormattingEnabled = true;
+            selectSupplierCmBx.IntegralHeight = false;
+            selectSupplierCmBx.ItemHeight = 20;
+            selectSupplierCmBx.Location = new Point(135, 28);
+            selectSupplierCmBx.Margin = new Padding(2);
+            selectSupplierCmBx.Name = "selectSupplierCmBx";
+            selectSupplierCmBx.Size = new Size(170, 28);
+            selectSupplierCmBx.TabIndex = 4;
+            selectSupplierCmBx.Text = "Select supplier";
             // 
             // label5
             // 
@@ -337,7 +338,7 @@
             // panel10
             // 
             panel10.BackColor = Color.FromArgb(255, 255, 192);
-            panel10.Controls.Add(comboBox1);
+            panel10.Controls.Add(selectCategoryCmBx);
             panel10.Controls.Add(label4);
             panel10.Controls.Add(panel11);
             panel10.Location = new Point(19, 12);
@@ -346,18 +347,18 @@
             panel10.Size = new Size(321, 84);
             panel10.TabIndex = 5;
             // 
-            // comboBox1
+            // selectCategoryCmBx
             // 
-            comboBox1.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
-            comboBox1.FormattingEnabled = true;
-            comboBox1.IntegralHeight = false;
-            comboBox1.ItemHeight = 20;
-            comboBox1.Location = new Point(135, 28);
-            comboBox1.Margin = new Padding(2);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(170, 28);
-            comboBox1.TabIndex = 4;
-            comboBox1.Text = "Select category";
+            selectCategoryCmBx.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
+            selectCategoryCmBx.FormattingEnabled = true;
+            selectCategoryCmBx.IntegralHeight = false;
+            selectCategoryCmBx.ItemHeight = 20;
+            selectCategoryCmBx.Location = new Point(135, 28);
+            selectCategoryCmBx.Margin = new Padding(2);
+            selectCategoryCmBx.Name = "selectCategoryCmBx";
+            selectCategoryCmBx.Size = new Size(170, 28);
+            selectCategoryCmBx.TabIndex = 4;
+            selectCategoryCmBx.Text = "Select category";
             // 
             // label4
             // 
@@ -610,12 +611,12 @@
         private System.Windows.Forms.Panel panel4;
         private System.Windows.Forms.Panel panel7;
         private System.Windows.Forms.Panel panel9;
-        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.ComboBox selectCategoryCmBx;
         private System.Windows.Forms.Panel panel10;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Panel panel11;
         private System.Windows.Forms.Panel panel12;
-        private System.Windows.Forms.ComboBox comboBox2;
+        private System.Windows.Forms.ComboBox selectSupplierCmBx;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Panel panel13;
         private System.Windows.Forms.Button button2;
@@ -630,12 +631,12 @@
         private System.Windows.Forms.Label lblOutofStock;
         private System.Windows.Forms.Label lblLowStockItems;
         private Panel panel2;
-        private TextBox textBox1;
+        private TextBox searchTxBx;
         private Panel panel14;
-        private ComboBox comboBox3;
+        private ComboBox selectStatusCmBx;
         private Label label6;
         private Panel panel15;
-        private Button button4;
+        private Button removeItemBtn;
         private Button button1;
     }
 }

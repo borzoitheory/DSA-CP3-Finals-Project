@@ -46,40 +46,22 @@
             panel8 = new Panel();
             panel6 = new Panel();
             panel3 = new Panel();
+            label38 = new Label();
             panel7 = new Panel();
             dataTablePanel = new Panel();
+            label37 = new Label();
             panel13 = new Panel();
             label2 = new Label();
             label3 = new Label();
             panel4 = new Panel();
-            panel2 = new Panel();
-            panel10 = new Panel();
-            label17 = new Label();
-            label18 = new Label();
-            panel11 = new Panel();
-            panel12 = new Panel();
-            label19 = new Label();
-            label20 = new Label();
-            panelForEventPreview1 = new Panel();
-            panel21 = new Panel();
-            label27 = new Label();
-            label28 = new Label();
-            panel18 = new Panel();
-            panel19 = new Panel();
-            label25 = new Label();
-            label26 = new Label();
-            label10 = new Label();
-            label5 = new Label();
-            label4 = new Label();
-            flowLayoutPanel2 = new FlowLayoutPanel();
-            panel15 = new Panel();
-            panel16 = new Panel();
-            label6 = new Label();
-            label11 = new Label();
-            panel17 = new Panel();
-            panel20 = new Panel();
-            label12 = new Label();
-            label13 = new Label();
+            panel30 = new Panel();
+            panel31 = new Panel();
+            label33 = new Label();
+            label34 = new Label();
+            panel32 = new Panel();
+            panel33 = new Panel();
+            label35 = new Label();
+            label36 = new Label();
             panel22 = new Panel();
             panel23 = new Panel();
             label21 = new Label();
@@ -96,16 +78,34 @@
             panel29 = new Panel();
             label31 = new Label();
             label32 = new Label();
-            panel30 = new Panel();
-            panel31 = new Panel();
-            label33 = new Label();
-            label34 = new Label();
-            panel32 = new Panel();
-            panel33 = new Panel();
-            label35 = new Label();
-            label36 = new Label();
-            label37 = new Label();
-            label38 = new Label();
+            panel2 = new Panel();
+            panel10 = new Panel();
+            label17 = new Label();
+            label18 = new Label();
+            panel11 = new Panel();
+            panel12 = new Panel();
+            label19 = new Label();
+            label20 = new Label();
+            panel15 = new Panel();
+            panel16 = new Panel();
+            label6 = new Label();
+            label11 = new Label();
+            panel17 = new Panel();
+            panel20 = new Panel();
+            label12 = new Label();
+            label13 = new Label();
+            panelForEventPreview1 = new Panel();
+            panel21 = new Panel();
+            label27 = new Label();
+            label28 = new Label();
+            panel18 = new Panel();
+            panel19 = new Panel();
+            label25 = new Label();
+            label26 = new Label();
+            label10 = new Label();
+            label5 = new Label();
+            label4 = new Label();
+            flowLayoutPanel2 = new FlowLayoutPanel();
             panel1.SuspendLayout();
             flowLayoutPanel1.SuspendLayout();
             panel5.SuspendLayout();
@@ -116,25 +116,25 @@
             panel3.SuspendLayout();
             dataTablePanel.SuspendLayout();
             panel4.SuspendLayout();
-            panel2.SuspendLayout();
-            panel10.SuspendLayout();
-            panel12.SuspendLayout();
-            panelForEventPreview1.SuspendLayout();
-            panel21.SuspendLayout();
-            panel19.SuspendLayout();
-            flowLayoutPanel2.SuspendLayout();
-            panel15.SuspendLayout();
-            panel16.SuspendLayout();
-            panel20.SuspendLayout();
+            panel30.SuspendLayout();
+            panel31.SuspendLayout();
+            panel33.SuspendLayout();
             panel22.SuspendLayout();
             panel23.SuspendLayout();
             panel25.SuspendLayout();
             panel26.SuspendLayout();
             panel27.SuspendLayout();
             panel29.SuspendLayout();
-            panel30.SuspendLayout();
-            panel31.SuspendLayout();
-            panel33.SuspendLayout();
+            panel2.SuspendLayout();
+            panel10.SuspendLayout();
+            panel12.SuspendLayout();
+            panel15.SuspendLayout();
+            panel16.SuspendLayout();
+            panel20.SuspendLayout();
+            panelForEventPreview1.SuspendLayout();
+            panel21.SuspendLayout();
+            panel19.SuspendLayout();
+            flowLayoutPanel2.SuspendLayout();
             SuspendLayout();
             // 
             // label1
@@ -333,6 +333,18 @@
             panel3.Size = new Size(840, 452);
             panel3.TabIndex = 5;
             // 
+            // label38
+            // 
+            label38.AutoSize = true;
+            label38.Font = new Font("Montserrat SemiBold", 14F, FontStyle.Bold);
+            label38.ForeColor = Color.FromArgb(6, 32, 43);
+            label38.Location = new Point(16, 16);
+            label38.Margin = new Padding(4, 0, 4, 0);
+            label38.Name = "label38";
+            label38.Size = new Size(328, 26);
+            label38.TabIndex = 5;
+            label38.Text = "Recent Records; EHR, OPR, EMP";
+            // 
             // panel7
             // 
             panel7.BackColor = Color.LightGray;
@@ -352,6 +364,18 @@
             dataTablePanel.Name = "dataTablePanel";
             dataTablePanel.Size = new Size(840, 452);
             dataTablePanel.TabIndex = 4;
+            // 
+            // label37
+            // 
+            label37.AutoSize = true;
+            label37.Font = new Font("Montserrat SemiBold", 14F, FontStyle.Bold);
+            label37.ForeColor = Color.FromArgb(6, 32, 43);
+            label37.Location = new Point(16, 16);
+            label37.Margin = new Padding(4, 0, 4, 0);
+            label37.Name = "label37";
+            label37.Size = new Size(177, 26);
+            label37.TabIndex = 5;
+            label37.Text = "Clinic Reminders";
             // 
             // panel13
             // 
@@ -403,295 +427,88 @@
             panel4.Location = new Point(4, 3);
             panel4.Margin = new Padding(4, 3, 4, 3);
             panel4.Name = "panel4";
-            panel4.Size = new Size(436, 933);
+            panel4.Size = new Size(436, 981);
             panel4.TabIndex = 3;
             // 
-            // panel2
+            // panel30
             // 
-            panel2.BackColor = Color.FromArgb(242, 247, 255);
-            panel2.Controls.Add(panel10);
-            panel2.Controls.Add(panel11);
-            panel2.Controls.Add(panel12);
-            panel2.Location = new Point(32, 264);
-            panel2.Margin = new Padding(4, 3, 4, 3);
-            panel2.Name = "panel2";
-            panel2.Size = new Size(370, 112);
-            panel2.TabIndex = 5;
+            panel30.BackColor = Color.FromArgb(242, 247, 255);
+            panel30.Controls.Add(panel31);
+            panel30.Controls.Add(panel32);
+            panel30.Controls.Add(panel33);
+            panel30.Location = new Point(32, 840);
+            panel30.Margin = new Padding(4, 3, 4, 3);
+            panel30.Name = "panel30";
+            panel30.Size = new Size(370, 112);
+            panel30.TabIndex = 5;
             // 
-            // panel10
+            // panel31
             // 
-            panel10.Controls.Add(label17);
-            panel10.Controls.Add(label18);
-            panel10.Location = new Point(112, 16);
-            panel10.Name = "panel10";
-            panel10.Size = new Size(240, 80);
-            panel10.TabIndex = 4;
+            panel31.Controls.Add(label33);
+            panel31.Controls.Add(label34);
+            panel31.Location = new Point(112, 16);
+            panel31.Name = "panel31";
+            panel31.Size = new Size(240, 80);
+            panel31.TabIndex = 4;
             // 
-            // label17
+            // label33
             // 
-            label17.AutoSize = true;
-            label17.Font = new Font("Montserrat Medium", 8.999999F, FontStyle.Bold);
-            label17.Location = new Point(16, 48);
-            label17.Name = "label17";
-            label17.Size = new Size(78, 16);
-            label17.TabIndex = 0;
-            label17.Text = "Time - Time";
+            label33.AutoSize = true;
+            label33.Font = new Font("Montserrat Medium", 8.999999F, FontStyle.Bold);
+            label33.Location = new Point(16, 48);
+            label33.Name = "label33";
+            label33.Size = new Size(78, 16);
+            label33.TabIndex = 0;
+            label33.Text = "Time - Time";
             // 
-            // label18
+            // label34
             // 
-            label18.AutoSize = true;
-            label18.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label18.Location = new Point(16, 16);
-            label18.Name = "label18";
-            label18.Size = new Size(102, 21);
-            label18.TabIndex = 0;
-            label18.Text = "Title of Task";
+            label34.AutoSize = true;
+            label34.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label34.Location = new Point(16, 16);
+            label34.Name = "label34";
+            label34.Size = new Size(110, 21);
+            label34.TabIndex = 0;
+            label34.Text = "Title of Event";
             // 
-            // panel11
+            // panel32
             // 
-            panel11.BackColor = Color.LightGray;
-            panel11.Location = new Point(4, 1122);
-            panel11.Margin = new Padding(4, 3, 4, 3);
-            panel11.Name = "panel11";
-            panel11.Size = new Size(261, 222);
-            panel11.TabIndex = 3;
+            panel32.BackColor = Color.LightGray;
+            panel32.Location = new Point(4, 1122);
+            panel32.Margin = new Padding(4, 3, 4, 3);
+            panel32.Name = "panel32";
+            panel32.Size = new Size(261, 222);
+            panel32.TabIndex = 3;
             // 
-            // panel12
+            // panel33
             // 
-            panel12.BackColor = Color.FromArgb(224, 224, 224);
-            panel12.Controls.Add(label19);
-            panel12.Controls.Add(label20);
-            panel12.Location = new Point(16, 16);
-            panel12.Name = "panel12";
-            panel12.Size = new Size(88, 80);
-            panel12.TabIndex = 4;
+            panel33.BackColor = Color.FromArgb(224, 224, 224);
+            panel33.Controls.Add(label35);
+            panel33.Controls.Add(label36);
+            panel33.Location = new Point(16, 16);
+            panel33.Name = "panel33";
+            panel33.Size = new Size(88, 80);
+            panel33.TabIndex = 4;
             // 
-            // label19
+            // label35
             // 
-            label19.AutoSize = true;
-            label19.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label19.Location = new Point(5, 56);
-            label19.Name = "label19";
-            label19.Size = new Size(75, 16);
-            label19.TabIndex = 0;
-            label19.Text = "Month, day";
+            label35.AutoSize = true;
+            label35.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label35.Location = new Point(5, 56);
+            label35.Name = "label35";
+            label35.Size = new Size(75, 16);
+            label35.TabIndex = 0;
+            label35.Text = "Month, day";
             // 
-            // label20
+            // label36
             // 
-            label20.AutoSize = true;
-            label20.Font = new Font("Montserrat SemiBold", 18F, FontStyle.Bold);
-            label20.Location = new Point(27, 8);
-            label20.Name = "label20";
-            label20.Size = new Size(31, 33);
-            label20.TabIndex = 6;
-            label20.Text = "0";
-            // 
-            // panelForEventPreview1
-            // 
-            panelForEventPreview1.BackColor = Color.FromArgb(242, 247, 255);
-            panelForEventPreview1.Controls.Add(panel21);
-            panelForEventPreview1.Controls.Add(panel18);
-            panelForEventPreview1.Controls.Add(panel19);
-            panelForEventPreview1.Location = new Point(32, 136);
-            panelForEventPreview1.Margin = new Padding(4, 3, 4, 3);
-            panelForEventPreview1.Name = "panelForEventPreview1";
-            panelForEventPreview1.Size = new Size(370, 112);
-            panelForEventPreview1.TabIndex = 5;
-            // 
-            // panel21
-            // 
-            panel21.Controls.Add(label27);
-            panel21.Controls.Add(label28);
-            panel21.Location = new Point(112, 16);
-            panel21.Name = "panel21";
-            panel21.Size = new Size(240, 80);
-            panel21.TabIndex = 4;
-            // 
-            // label27
-            // 
-            label27.AutoSize = true;
-            label27.Font = new Font("Montserrat Medium", 8.999999F, FontStyle.Bold);
-            label27.Location = new Point(16, 48);
-            label27.Name = "label27";
-            label27.Size = new Size(78, 16);
-            label27.TabIndex = 0;
-            label27.Text = "Time - Time";
-            // 
-            // label28
-            // 
-            label28.AutoSize = true;
-            label28.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label28.Location = new Point(16, 16);
-            label28.Name = "label28";
-            label28.Size = new Size(102, 21);
-            label28.TabIndex = 0;
-            label28.Text = "Title of Task";
-            // 
-            // panel18
-            // 
-            panel18.BackColor = Color.LightGray;
-            panel18.Location = new Point(4, 1122);
-            panel18.Margin = new Padding(4, 3, 4, 3);
-            panel18.Name = "panel18";
-            panel18.Size = new Size(261, 222);
-            panel18.TabIndex = 3;
-            // 
-            // panel19
-            // 
-            panel19.BackColor = Color.FromArgb(224, 224, 224);
-            panel19.Controls.Add(label25);
-            panel19.Controls.Add(label26);
-            panel19.Location = new Point(16, 16);
-            panel19.Name = "panel19";
-            panel19.Size = new Size(88, 80);
-            panel19.TabIndex = 4;
-            // 
-            // label25
-            // 
-            label25.AutoSize = true;
-            label25.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label25.Location = new Point(5, 56);
-            label25.Name = "label25";
-            label25.Size = new Size(75, 16);
-            label25.TabIndex = 0;
-            label25.Text = "Month, day";
-            // 
-            // label26
-            // 
-            label26.AutoSize = true;
-            label26.Font = new Font("Montserrat SemiBold", 18F, FontStyle.Bold);
-            label26.Location = new Point(27, 8);
-            label26.Name = "label26";
-            label26.Size = new Size(31, 33);
-            label26.TabIndex = 6;
-            label26.Text = "0";
-            // 
-            // label10
-            // 
-            label10.AutoSize = true;
-            label10.Font = new Font("Montserrat", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label10.ForeColor = Color.FromArgb(7, 122, 125);
-            label10.Location = new Point(328, 552);
-            label10.Margin = new Padding(4, 0, 4, 0);
-            label10.Name = "label10";
-            label10.Size = new Size(74, 21);
-            label10.TabIndex = 5;
-            label10.Text = "View All";
-            label10.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // label5
-            // 
-            label5.AutoSize = true;
-            label5.Font = new Font("Montserrat", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label5.ForeColor = Color.FromArgb(7, 122, 125);
-            label5.Location = new Point(320, 102);
-            label5.Margin = new Padding(4, 0, 4, 0);
-            label5.Name = "label5";
-            label5.Size = new Size(74, 21);
-            label5.TabIndex = 5;
-            label5.Text = "View All";
-            label5.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Font = new Font("Montserrat SemiBold", 11F, FontStyle.Bold);
-            label4.ForeColor = Color.FromArgb(6, 32, 43);
-            label4.Location = new Point(19, 548);
-            label4.Margin = new Padding(4, 0, 4, 0);
-            label4.Name = "label4";
-            label4.Size = new Size(147, 21);
-            label4.TabIndex = 2;
-            label4.Text = "Upcoming Events";
-            // 
-            // flowLayoutPanel2
-            // 
-            flowLayoutPanel2.Controls.Add(panel4);
-            flowLayoutPanel2.Location = new Point(944, 8);
-            flowLayoutPanel2.Margin = new Padding(4, 3, 4, 3);
-            flowLayoutPanel2.Name = "flowLayoutPanel2";
-            flowLayoutPanel2.Size = new Size(439, 868);
-            flowLayoutPanel2.TabIndex = 5;
-            // 
-            // panel15
-            // 
-            panel15.BackColor = Color.FromArgb(242, 247, 255);
-            panel15.Controls.Add(panel16);
-            panel15.Controls.Add(panel17);
-            panel15.Controls.Add(panel20);
-            panel15.Location = new Point(32, 584);
-            panel15.Margin = new Padding(4, 3, 4, 3);
-            panel15.Name = "panel15";
-            panel15.Size = new Size(370, 112);
-            panel15.TabIndex = 5;
-            // 
-            // panel16
-            // 
-            panel16.Controls.Add(label6);
-            panel16.Controls.Add(label11);
-            panel16.Location = new Point(112, 16);
-            panel16.Name = "panel16";
-            panel16.Size = new Size(240, 80);
-            panel16.TabIndex = 4;
-            // 
-            // label6
-            // 
-            label6.AutoSize = true;
-            label6.Font = new Font("Montserrat Medium", 8.999999F, FontStyle.Bold);
-            label6.Location = new Point(16, 48);
-            label6.Name = "label6";
-            label6.Size = new Size(78, 16);
-            label6.TabIndex = 0;
-            label6.Text = "Time - Time";
-            // 
-            // label11
-            // 
-            label11.AutoSize = true;
-            label11.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label11.Location = new Point(16, 16);
-            label11.Name = "label11";
-            label11.Size = new Size(90, 21);
-            label11.TabIndex = 0;
-            label11.Text = "Title Event";
-            // 
-            // panel17
-            // 
-            panel17.BackColor = Color.LightGray;
-            panel17.Location = new Point(4, 1122);
-            panel17.Margin = new Padding(4, 3, 4, 3);
-            panel17.Name = "panel17";
-            panel17.Size = new Size(261, 222);
-            panel17.TabIndex = 3;
-            // 
-            // panel20
-            // 
-            panel20.BackColor = Color.FromArgb(224, 224, 224);
-            panel20.Controls.Add(label12);
-            panel20.Controls.Add(label13);
-            panel20.Location = new Point(16, 16);
-            panel20.Name = "panel20";
-            panel20.Size = new Size(88, 80);
-            panel20.TabIndex = 4;
-            // 
-            // label12
-            // 
-            label12.AutoSize = true;
-            label12.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label12.Location = new Point(5, 56);
-            label12.Name = "label12";
-            label12.Size = new Size(75, 16);
-            label12.TabIndex = 0;
-            label12.Text = "Month, day";
-            // 
-            // label13
-            // 
-            label13.AutoSize = true;
-            label13.Font = new Font("Montserrat SemiBold", 18F, FontStyle.Bold);
-            label13.Location = new Point(27, 8);
-            label13.Name = "label13";
-            label13.Size = new Size(31, 33);
-            label13.TabIndex = 6;
-            label13.Text = "0";
+            label36.AutoSize = true;
+            label36.Font = new Font("Montserrat SemiBold", 18F, FontStyle.Bold);
+            label36.Location = new Point(27, 8);
+            label36.Name = "label36";
+            label36.Size = new Size(31, 33);
+            label36.TabIndex = 6;
+            label36.Text = "0";
             // 
             // panel22
             // 
@@ -853,109 +670,293 @@
             label32.TabIndex = 6;
             label32.Text = "0";
             // 
-            // panel30
+            // panel2
             // 
-            panel30.BackColor = Color.FromArgb(242, 247, 255);
-            panel30.Controls.Add(panel31);
-            panel30.Controls.Add(panel32);
-            panel30.Controls.Add(panel33);
-            panel30.Location = new Point(32, 840);
-            panel30.Margin = new Padding(4, 3, 4, 3);
-            panel30.Name = "panel30";
-            panel30.Size = new Size(370, 112);
-            panel30.TabIndex = 5;
+            panel2.BackColor = Color.FromArgb(242, 247, 255);
+            panel2.Controls.Add(panel10);
+            panel2.Controls.Add(panel11);
+            panel2.Controls.Add(panel12);
+            panel2.Location = new Point(32, 264);
+            panel2.Margin = new Padding(4, 3, 4, 3);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(370, 112);
+            panel2.TabIndex = 5;
             // 
-            // panel31
+            // panel10
             // 
-            panel31.Controls.Add(label33);
-            panel31.Controls.Add(label34);
-            panel31.Location = new Point(112, 16);
-            panel31.Name = "panel31";
-            panel31.Size = new Size(240, 80);
-            panel31.TabIndex = 4;
+            panel10.Controls.Add(label17);
+            panel10.Controls.Add(label18);
+            panel10.Location = new Point(112, 16);
+            panel10.Name = "panel10";
+            panel10.Size = new Size(240, 80);
+            panel10.TabIndex = 4;
             // 
-            // label33
+            // label17
             // 
-            label33.AutoSize = true;
-            label33.Font = new Font("Montserrat Medium", 8.999999F, FontStyle.Bold);
-            label33.Location = new Point(16, 48);
-            label33.Name = "label33";
-            label33.Size = new Size(78, 16);
-            label33.TabIndex = 0;
-            label33.Text = "Time - Time";
+            label17.AutoSize = true;
+            label17.Font = new Font("Montserrat Medium", 8.999999F, FontStyle.Bold);
+            label17.Location = new Point(16, 48);
+            label17.Name = "label17";
+            label17.Size = new Size(78, 16);
+            label17.TabIndex = 0;
+            label17.Text = "Time - Time";
             // 
-            // label34
+            // label18
             // 
-            label34.AutoSize = true;
-            label34.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label34.Location = new Point(16, 16);
-            label34.Name = "label34";
-            label34.Size = new Size(110, 21);
-            label34.TabIndex = 0;
-            label34.Text = "Title of Event";
+            label18.AutoSize = true;
+            label18.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label18.Location = new Point(16, 16);
+            label18.Name = "label18";
+            label18.Size = new Size(102, 21);
+            label18.TabIndex = 0;
+            label18.Text = "Title of Task";
             // 
-            // panel32
+            // panel11
             // 
-            panel32.BackColor = Color.LightGray;
-            panel32.Location = new Point(4, 1122);
-            panel32.Margin = new Padding(4, 3, 4, 3);
-            panel32.Name = "panel32";
-            panel32.Size = new Size(261, 222);
-            panel32.TabIndex = 3;
+            panel11.BackColor = Color.LightGray;
+            panel11.Location = new Point(4, 1122);
+            panel11.Margin = new Padding(4, 3, 4, 3);
+            panel11.Name = "panel11";
+            panel11.Size = new Size(261, 222);
+            panel11.TabIndex = 3;
             // 
-            // panel33
+            // panel12
             // 
-            panel33.BackColor = Color.FromArgb(224, 224, 224);
-            panel33.Controls.Add(label35);
-            panel33.Controls.Add(label36);
-            panel33.Location = new Point(16, 16);
-            panel33.Name = "panel33";
-            panel33.Size = new Size(88, 80);
-            panel33.TabIndex = 4;
+            panel12.BackColor = Color.FromArgb(224, 224, 224);
+            panel12.Controls.Add(label19);
+            panel12.Controls.Add(label20);
+            panel12.Location = new Point(16, 16);
+            panel12.Name = "panel12";
+            panel12.Size = new Size(88, 80);
+            panel12.TabIndex = 4;
             // 
-            // label35
+            // label19
             // 
-            label35.AutoSize = true;
-            label35.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label35.Location = new Point(5, 56);
-            label35.Name = "label35";
-            label35.Size = new Size(75, 16);
-            label35.TabIndex = 0;
-            label35.Text = "Month, day";
+            label19.AutoSize = true;
+            label19.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label19.Location = new Point(5, 56);
+            label19.Name = "label19";
+            label19.Size = new Size(75, 16);
+            label19.TabIndex = 0;
+            label19.Text = "Month, day";
             // 
-            // label36
+            // label20
             // 
-            label36.AutoSize = true;
-            label36.Font = new Font("Montserrat SemiBold", 18F, FontStyle.Bold);
-            label36.Location = new Point(27, 8);
-            label36.Name = "label36";
-            label36.Size = new Size(31, 33);
-            label36.TabIndex = 6;
-            label36.Text = "0";
+            label20.AutoSize = true;
+            label20.Font = new Font("Montserrat SemiBold", 18F, FontStyle.Bold);
+            label20.Location = new Point(27, 8);
+            label20.Name = "label20";
+            label20.Size = new Size(31, 33);
+            label20.TabIndex = 6;
+            label20.Text = "0";
             // 
-            // label37
+            // panel15
             // 
-            label37.AutoSize = true;
-            label37.Font = new Font("Montserrat SemiBold", 14F, FontStyle.Bold);
-            label37.ForeColor = Color.FromArgb(6, 32, 43);
-            label37.Location = new Point(16, 16);
-            label37.Margin = new Padding(4, 0, 4, 0);
-            label37.Name = "label37";
-            label37.Size = new Size(177, 26);
-            label37.TabIndex = 5;
-            label37.Text = "Clinic Reminders";
+            panel15.BackColor = Color.FromArgb(242, 247, 255);
+            panel15.Controls.Add(panel16);
+            panel15.Controls.Add(panel17);
+            panel15.Controls.Add(panel20);
+            panel15.Location = new Point(32, 584);
+            panel15.Margin = new Padding(4, 3, 4, 3);
+            panel15.Name = "panel15";
+            panel15.Size = new Size(370, 112);
+            panel15.TabIndex = 5;
             // 
-            // label38
+            // panel16
             // 
-            label38.AutoSize = true;
-            label38.Font = new Font("Montserrat SemiBold", 14F, FontStyle.Bold);
-            label38.ForeColor = Color.FromArgb(6, 32, 43);
-            label38.Location = new Point(16, 16);
-            label38.Margin = new Padding(4, 0, 4, 0);
-            label38.Name = "label38";
-            label38.Size = new Size(328, 26);
-            label38.TabIndex = 5;
-            label38.Text = "Recent Records; EHR, OPR, EMP";
+            panel16.Controls.Add(label6);
+            panel16.Controls.Add(label11);
+            panel16.Location = new Point(112, 16);
+            panel16.Name = "panel16";
+            panel16.Size = new Size(240, 80);
+            panel16.TabIndex = 4;
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Font = new Font("Montserrat Medium", 8.999999F, FontStyle.Bold);
+            label6.Location = new Point(16, 48);
+            label6.Name = "label6";
+            label6.Size = new Size(78, 16);
+            label6.TabIndex = 0;
+            label6.Text = "Time - Time";
+            // 
+            // label11
+            // 
+            label11.AutoSize = true;
+            label11.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label11.Location = new Point(16, 16);
+            label11.Name = "label11";
+            label11.Size = new Size(90, 21);
+            label11.TabIndex = 0;
+            label11.Text = "Title Event";
+            // 
+            // panel17
+            // 
+            panel17.BackColor = Color.LightGray;
+            panel17.Location = new Point(4, 1122);
+            panel17.Margin = new Padding(4, 3, 4, 3);
+            panel17.Name = "panel17";
+            panel17.Size = new Size(261, 222);
+            panel17.TabIndex = 3;
+            // 
+            // panel20
+            // 
+            panel20.BackColor = Color.FromArgb(224, 224, 224);
+            panel20.Controls.Add(label12);
+            panel20.Controls.Add(label13);
+            panel20.Location = new Point(16, 16);
+            panel20.Name = "panel20";
+            panel20.Size = new Size(88, 80);
+            panel20.TabIndex = 4;
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label12.Location = new Point(5, 56);
+            label12.Name = "label12";
+            label12.Size = new Size(75, 16);
+            label12.TabIndex = 0;
+            label12.Text = "Month, day";
+            // 
+            // label13
+            // 
+            label13.AutoSize = true;
+            label13.Font = new Font("Montserrat SemiBold", 18F, FontStyle.Bold);
+            label13.Location = new Point(27, 8);
+            label13.Name = "label13";
+            label13.Size = new Size(31, 33);
+            label13.TabIndex = 6;
+            label13.Text = "0";
+            // 
+            // panelForEventPreview1
+            // 
+            panelForEventPreview1.BackColor = Color.FromArgb(242, 247, 255);
+            panelForEventPreview1.Controls.Add(panel21);
+            panelForEventPreview1.Controls.Add(panel18);
+            panelForEventPreview1.Controls.Add(panel19);
+            panelForEventPreview1.Location = new Point(32, 136);
+            panelForEventPreview1.Margin = new Padding(4, 3, 4, 3);
+            panelForEventPreview1.Name = "panelForEventPreview1";
+            panelForEventPreview1.Size = new Size(370, 112);
+            panelForEventPreview1.TabIndex = 5;
+            // 
+            // panel21
+            // 
+            panel21.Controls.Add(label27);
+            panel21.Controls.Add(label28);
+            panel21.Location = new Point(112, 16);
+            panel21.Name = "panel21";
+            panel21.Size = new Size(240, 80);
+            panel21.TabIndex = 4;
+            // 
+            // label27
+            // 
+            label27.AutoSize = true;
+            label27.Font = new Font("Montserrat Medium", 8.999999F, FontStyle.Bold);
+            label27.Location = new Point(16, 48);
+            label27.Name = "label27";
+            label27.Size = new Size(78, 16);
+            label27.TabIndex = 0;
+            label27.Text = "Time - Time";
+            // 
+            // label28
+            // 
+            label28.AutoSize = true;
+            label28.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label28.Location = new Point(16, 16);
+            label28.Name = "label28";
+            label28.Size = new Size(102, 21);
+            label28.TabIndex = 0;
+            label28.Text = "Title of Task";
+            // 
+            // panel18
+            // 
+            panel18.BackColor = Color.LightGray;
+            panel18.Location = new Point(4, 1122);
+            panel18.Margin = new Padding(4, 3, 4, 3);
+            panel18.Name = "panel18";
+            panel18.Size = new Size(261, 222);
+            panel18.TabIndex = 3;
+            // 
+            // panel19
+            // 
+            panel19.BackColor = Color.FromArgb(224, 224, 224);
+            panel19.Controls.Add(label25);
+            panel19.Controls.Add(label26);
+            panel19.Location = new Point(16, 16);
+            panel19.Name = "panel19";
+            panel19.Size = new Size(88, 80);
+            panel19.TabIndex = 4;
+            // 
+            // label25
+            // 
+            label25.AutoSize = true;
+            label25.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label25.Location = new Point(5, 56);
+            label25.Name = "label25";
+            label25.Size = new Size(75, 16);
+            label25.TabIndex = 0;
+            label25.Text = "Month, day";
+            // 
+            // label26
+            // 
+            label26.AutoSize = true;
+            label26.Font = new Font("Montserrat SemiBold", 18F, FontStyle.Bold);
+            label26.Location = new Point(27, 8);
+            label26.Name = "label26";
+            label26.Size = new Size(31, 33);
+            label26.TabIndex = 6;
+            label26.Text = "0";
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Font = new Font("Montserrat", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label10.ForeColor = Color.FromArgb(7, 122, 125);
+            label10.Location = new Point(328, 552);
+            label10.Margin = new Padding(4, 0, 4, 0);
+            label10.Name = "label10";
+            label10.Size = new Size(74, 21);
+            label10.TabIndex = 5;
+            label10.Text = "View All";
+            label10.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Font = new Font("Montserrat", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.FromArgb(7, 122, 125);
+            label5.Location = new Point(320, 102);
+            label5.Margin = new Padding(4, 0, 4, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(74, 21);
+            label5.TabIndex = 5;
+            label5.Text = "View All";
+            label5.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Montserrat SemiBold", 11F, FontStyle.Bold);
+            label4.ForeColor = Color.FromArgb(6, 32, 43);
+            label4.Location = new Point(19, 548);
+            label4.Margin = new Padding(4, 0, 4, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(147, 21);
+            label4.TabIndex = 2;
+            label4.Text = "Upcoming Events";
+            // 
+            // flowLayoutPanel2
+            // 
+            flowLayoutPanel2.AutoScroll = true;
+            flowLayoutPanel2.Controls.Add(panel4);
+            flowLayoutPanel2.Location = new Point(944, 8);
+            flowLayoutPanel2.Margin = new Padding(4, 3, 4, 3);
+            flowLayoutPanel2.Name = "flowLayoutPanel2";
+            flowLayoutPanel2.Size = new Size(439, 868);
+            flowLayoutPanel2.TabIndex = 5;
             // 
             // HomePage
             // 
@@ -985,22 +986,11 @@
             dataTablePanel.PerformLayout();
             panel4.ResumeLayout(false);
             panel4.PerformLayout();
-            panel2.ResumeLayout(false);
-            panel10.ResumeLayout(false);
-            panel10.PerformLayout();
-            panel12.ResumeLayout(false);
-            panel12.PerformLayout();
-            panelForEventPreview1.ResumeLayout(false);
-            panel21.ResumeLayout(false);
-            panel21.PerformLayout();
-            panel19.ResumeLayout(false);
-            panel19.PerformLayout();
-            flowLayoutPanel2.ResumeLayout(false);
-            panel15.ResumeLayout(false);
-            panel16.ResumeLayout(false);
-            panel16.PerformLayout();
-            panel20.ResumeLayout(false);
-            panel20.PerformLayout();
+            panel30.ResumeLayout(false);
+            panel31.ResumeLayout(false);
+            panel31.PerformLayout();
+            panel33.ResumeLayout(false);
+            panel33.PerformLayout();
             panel22.ResumeLayout(false);
             panel23.ResumeLayout(false);
             panel23.PerformLayout();
@@ -1011,11 +1001,22 @@
             panel27.PerformLayout();
             panel29.ResumeLayout(false);
             panel29.PerformLayout();
-            panel30.ResumeLayout(false);
-            panel31.ResumeLayout(false);
-            panel31.PerformLayout();
-            panel33.ResumeLayout(false);
-            panel33.PerformLayout();
+            panel2.ResumeLayout(false);
+            panel10.ResumeLayout(false);
+            panel10.PerformLayout();
+            panel12.ResumeLayout(false);
+            panel12.PerformLayout();
+            panel15.ResumeLayout(false);
+            panel16.ResumeLayout(false);
+            panel16.PerformLayout();
+            panel20.ResumeLayout(false);
+            panel20.PerformLayout();
+            panelForEventPreview1.ResumeLayout(false);
+            panel21.ResumeLayout(false);
+            panel21.PerformLayout();
+            panel19.ResumeLayout(false);
+            panel19.PerformLayout();
+            flowLayoutPanel2.ResumeLayout(false);
             ResumeLayout(false);
 
         }

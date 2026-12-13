@@ -1,21 +1,20 @@
 ## Progress of UI Designs and other features for Banaag Clinic Management System
 
 ## Description
-feat and fixed: added lolcaldbinitializer for checking existing db; can add and delete items (used HasMap) in 
-Inventory menu; major fixes on DB MIgration, script, and AppDbContext,
-also I added removeItem in migration for trying to work on the core
+feat: Initial Adding EHR and Managing it by Nurse
+style: Reformatted the landing page
 
 ## Primary Intent
 - [x] **feat** (New feature)
-- [x] **fix** (Bug fix)
+- [ ] **fix** (Bug fix)
 - [ ] **docs** (Documentation)
-- [ ] **style** (Formatting)
+- [x] **style** (Formatting)
 - [ ] **refactor** (Code improvement)
 - [ ] **test** (Tests)
 - [ ] **chore** (Maintenance)
 
 ## Mixed Changes (If applicable)
-- [x] Includes minor fixes
+- [ ] Includes minor fixes
 - [ ] Includes documentation updates
 - [x] Includes styling cleanup
 - [ ] Includes code improvement
@@ -23,6 +22,6 @@ also I added removeItem in migration for trying to work on the core
 *Details:* 
 
 ## Related Issue
-Resolves: OPRBoard Flow and OutpatientRecord for adding an OPR.
+Resolves: EHRBoard, ElectronicHealthRecord, and 
 
 ## Screenshots (Optional)

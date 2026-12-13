@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(OutpatientRecord));
             panel1 = new Panel();
             label2 = new Label();
             txtDescription = new TextBox();
@@ -98,7 +99,7 @@
             // 
             // btnSubmitOPR
             // 
-            btnSubmitOPR.BackColor = Color.FromArgb(122, 226, 207);
+            btnSubmitOPR.BackColor = Color.FromArgb(255, 255, 192);
             btnSubmitOPR.BackgroundImageLayout = ImageLayout.None;
             btnSubmitOPR.FlatAppearance.BorderSize = 0;
             btnSubmitOPR.FlatStyle = FlatStyle.Flat;
@@ -254,19 +255,20 @@
             pictureBox1.Location = new Point(0, 0);
             pictureBox1.Margin = new Padding(4, 3, 4, 3);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(1200, 92);
+            pictureBox1.Size = new Size(1200, 98);
             pictureBox1.TabIndex = 3;
             pictureBox1.TabStop = false;
             // 
             // OutpatientRecord
             // 
-            StartPosition = FormStartPosition.CenterScreen;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1205, 582);
             Controls.Add(panel1);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(4, 3, 4, 3);
             Name = "OutpatientRecord";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Outpatient Record";
             panel1.ResumeLayout(false);
             panel1.PerformLayout();

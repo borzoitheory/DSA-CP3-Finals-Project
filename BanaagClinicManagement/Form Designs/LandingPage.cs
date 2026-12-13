@@ -18,10 +18,8 @@ namespace BanaagClinicManagement
         public LandingPage()
         {
             InitializeComponent();
-            RoundButtons.RoundButton(btnNurse, 30);
-            RoundButtons.RoundButton(btnStudent, 30);
-            RoundCards.RoundCardPB(pictureBox5, 60);
-            RoundCards.RoundCardPB(pictureBox6, 60);
+            RoundCards.RoundCardPB(pictureBox6, 10);
+            RoundButtons.RoundButton(button1, 15);
             this.Resize += new EventHandler(Form1_Resize);
         }
 
@@ -44,10 +42,7 @@ namespace BanaagClinicManagement
             this.Close();
         }
 
-        private void btnStudent_Click(object sender, EventArgs e) => OpenStudentEhr();
-        private void studentPictureBox_Click(object sender, EventArgs e) => OpenStudentEhr();
-
-        private void btnNurse_Click(object sender, EventArgs e) => OpenLogIn();
+        //private void panel6_Paint_1(object sender, PaintEventArgs e) => OpenStudentEhr();
         private void nursePictureBox_Click(object sender, EventArgs e) => OpenLogIn();
 
         private void Form1_Resize(object sender, EventArgs e)
@@ -86,5 +81,7 @@ namespace BanaagClinicManagement
                     MessageBoxIcon.Error);
             }
         }
+
+        private void button1_Click(object sender, EventArgs e) => OpenStudentEhr();
     }
 }

@@ -1,4 +1,7 @@
-﻿using BanaagClinicManagement.Form_Designs;
+﻿using BanaagClinicManagement.DatabaseSyst.AppDbContextClasses;
+using BanaagClinicManagement.DatabaseSyst.Services.EHRServicesDataBase;
+using BanaagClinicManagement.Form_Designs;
+using BanaagClinicManagement.Main_Classes.Calendar_and_Events;
 using BanaagClinicManagement.Main_Classes.Emergency_Plans;
 using BanaagClinicManagement.Main_Classes.Student_Electronic_Health_Record;
 using System;
@@ -8,11 +11,11 @@ using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static Microsoft.EntityFrameworkCore.DbLoggerCategory;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
 {
-
-    [Table("StudentEHRs")]
     public class StudentEHR
     {
         [Key]
@@ -22,6 +25,9 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
         [Required]
         [MaxLength(100)]
         public string FirstName { get; set; } = string.Empty;
+
+        [MaxLength(100)]
+        public string MiddleName { get; set; } = string.Empty;
 
         [Required]
         [MaxLength(100)]
@@ -58,6 +64,47 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
         [MaxLength(255)]
         public string PermanentAddress { get; set; } = string.Empty;
 
+        public DateTime DateLogged { get; set; } = DateTime.Now;
+
+        // Soft-delete timestamp: non-null means removed and hidden from EHRBoard grid
+        public DateTime? DateRemoved { get; set; }
+
+        public bool SmokesCigarettes { get; set; }
+        public int? SticksPerDay { get; set; }
+        public int? YearsSmoked { get; set; }
+        public bool DrinksAlcohol { get; set; }
+
+        [MaxLength(100)]
+        public string AlcoholFrequency { get; set; } = string.Empty;
+
+        [MaxLength(255)]
+        public string CurrentMedications { get; set; } = string.Empty;
+
+        [MaxLength(255)]
+        public string Allergies { get; set; } = string.Empty;
+
+        public int? MenstrualStartAge { get; set; }
+        public bool? PeriodsRegular { get; set; }
+
+        [MaxLength(100)]
+        public string IrregularFrequency { get; set; } = string.Empty;
+
+        public int? PeriodDurationDays { get; set; }
+        public int? PregnanciesCount { get; set; }
+        public int? LiveChildrenCount { get; set; }
+
+        [Column(TypeName = "date")]
+        public DateTime? LastDoctorExamDate { get; set; }
+
+        [MaxLength(150)]
+        public string PhysicianName { get; set; } = string.Empty;
+
+        [MaxLength(150)]
+        public string PrimaryPhysicianName { get; set; } = string.Empty;
+
+        [MaxLength(30)]
+        public string PrimaryPhysicianContact { get; set; } = string.Empty;
+
         public virtual ICollection<EmergencyPlan> EmergencyPlans { get; set; } = new List<EmergencyPlan>();
         public virtual ICollection<OutpatientRecord> OutpatientRecords { get; set; } = new List<OutpatientRecord>();
         public virtual ICollection<OperationRecord> OperationRecords { get; set; } = new List<OperationRecord>();
@@ -66,17 +113,11 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
         public virtual ICollection<FamilyHistory> FamilyHistories { get; set; } = new List<FamilyHistory>();
         public virtual ICollection<MedicationBackground> MedicationBackgrounds { get; set; } = new List<MedicationBackground>();
 
-        public double CalculateBMI()
+        public string GetFullName()
         {
-            if (Height <= 0)
-            {
-                return 0;
-            }
-
-            // Height is assumed in meters if < 3, otherwise converted from centimeters to meters.
-            double heightInMeters = Height < 3 ? Height : Height / 100.0;
-            return Weight / (heightInMeters * heightInMeters);
+            var parts = new[] { FirstName, MiddleName, LastName }
+                .Where(s => !string.IsNullOrWhiteSpace(s));
+            return string.Join(" ", parts);
         }
-        
     }
 }

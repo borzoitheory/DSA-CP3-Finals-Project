@@ -25,8 +25,8 @@ namespace BanaagClinicManagement.Menus.Main
         {
             try
             {
-                int? categoryId = comboBoxCategory.SelectedValue is int cId ? cId : (int?)null;
-                int? supplierId = comboBoxSupplier.SelectedValue is int sId ? sId : (int?)null;
+                int? categoryId = categoryCmBx.SelectedValue is int cId ? cId : (int?)null;
+                int? supplierId = supplierCmBx.SelectedValue is int sId ? sId : (int?)null;
 
                 await _itemService.AddItemAsync(itemNameTxBx.Text, itemPriceTxBx.Text, itemTresholdTxBx.Text, itemQuantityTxBx.Text, categoryId, supplierId);
 

@@ -611,6 +611,16 @@ namespace BanaagClinicManagement.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("StudentEHRID"));
 
+                    b.Property<string>("AlcoholFrequency")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("Allergies")
+                        .IsRequired()
+                        .HasMaxLength(255)
+                        .HasColumnType("nvarchar(255)");
+
                     b.Property<string>("BloodPressure")
                         .IsRequired()
                         .HasMaxLength(30)
@@ -621,8 +631,22 @@ namespace BanaagClinicManagement.Migrations
                         .HasMaxLength(10)
                         .HasColumnType("nvarchar(10)");
 
+                    b.Property<string>("CurrentMedications")
+                        .IsRequired()
+                        .HasMaxLength(255)
+                        .HasColumnType("nvarchar(255)");
+
+                    b.Property<DateTime>("DateLogged")
+                        .HasColumnType("datetime2");
+
                     b.Property<DateTime>("DateOfBirth")
                         .HasColumnType("date");
+
+                    b.Property<DateTime?>("DateRemoved")
+                        .HasColumnType("datetime2");
+
+                    b.Property<bool>("DrinksAlcohol")
+                        .HasColumnType("bit");
 
                     b.Property<string>("FirstName")
                         .IsRequired()
@@ -647,10 +671,35 @@ namespace BanaagClinicManagement.Migrations
                     b.Property<double>("Height")
                         .HasColumnType("float");
 
+                    b.Property<string>("IrregularFrequency")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<DateTime?>("LastDoctorExamDate")
+                        .HasColumnType("date");
+
                     b.Property<string>("LastName")
                         .IsRequired()
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)");
+
+                    b.Property<int?>("LiveChildrenCount")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("MenstrualStartAge")
+                        .HasColumnType("int");
+
+                    b.Property<string>("MiddleName")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<int?>("PeriodDurationDays")
+                        .HasColumnType("int");
+
+                    b.Property<bool?>("PeriodsRegular")
+                        .HasColumnType("bit");
 
                     b.Property<string>("PermanentAddress")
                         .IsRequired()
@@ -662,6 +711,30 @@ namespace BanaagClinicManagement.Migrations
                         .HasMaxLength(30)
                         .HasColumnType("nvarchar(30)");
 
+                    b.Property<string>("PhysicianName")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)");
+
+                    b.Property<int?>("PregnanciesCount")
+                        .HasColumnType("int");
+
+                    b.Property<string>("PrimaryPhysicianContact")
+                        .IsRequired()
+                        .HasMaxLength(30)
+                        .HasColumnType("nvarchar(30)");
+
+                    b.Property<string>("PrimaryPhysicianName")
+                        .IsRequired()
+                        .HasMaxLength(150)
+                        .HasColumnType("nvarchar(150)");
+
+                    b.Property<bool>("SmokesCigarettes")
+                        .HasColumnType("bit");
+
+                    b.Property<int?>("SticksPerDay")
+                        .HasColumnType("int");
+
                     b.Property<string>("StudentProgram")
                         .IsRequired()
                         .HasMaxLength(150)
@@ -669,6 +742,9 @@ namespace BanaagClinicManagement.Migrations
 
                     b.Property<double>("Weight")
                         .HasColumnType("float");
+
+                    b.Property<int?>("YearsSmoked")
+                        .HasColumnType("int");
 
                     b.HasKey("StudentEHRID");
 

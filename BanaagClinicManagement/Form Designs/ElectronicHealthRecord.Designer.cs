@@ -29,2047 +29,2164 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ElectronicHealthRecord));
-            this.label1 = new System.Windows.Forms.Label();
-            this.btnBack = new System.Windows.Forms.Button();
-            this.flowLayoutPanel2 = new System.Windows.Forms.FlowLayoutPanel();
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.label55 = new System.Windows.Forms.Label();
-            this.label56 = new System.Windows.Forms.Label();
-            this.label38 = new System.Windows.Forms.Label();
-            this.label54 = new System.Windows.Forms.Label();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.label53 = new System.Windows.Forms.Label();
-            this.label37 = new System.Windows.Forms.Label();
-            this.label36 = new System.Windows.Forms.Label();
-            this.label14 = new System.Windows.Forms.Label();
-            this.label15 = new System.Windows.Forms.Label();
-            this.label34 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.label35 = new System.Windows.Forms.Label();
-            this.label33 = new System.Windows.Forms.Label();
-            this.label32 = new System.Windows.Forms.Label();
-            this.label30 = new System.Windows.Forms.Label();
-            this.label11 = new System.Windows.Forms.Label();
-            this.label31 = new System.Windows.Forms.Label();
-            this.label29 = new System.Windows.Forms.Label();
-            this.label28 = new System.Windows.Forms.Label();
-            this.label27 = new System.Windows.Forms.Label();
-            this.label26 = new System.Windows.Forms.Label();
-            this.label25 = new System.Windows.Forms.Label();
-            this.label24 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label18 = new System.Windows.Forms.Label();
-            this.textBox8 = new System.Windows.Forms.TextBox();
-            this.label17 = new System.Windows.Forms.Label();
-            this.textBox7 = new System.Windows.Forms.TextBox();
-            this.label16 = new System.Windows.Forms.Label();
-            this.textBox6 = new System.Windows.Forms.TextBox();
-            this.label13 = new System.Windows.Forms.Label();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.label12 = new System.Windows.Forms.Label();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.label10 = new System.Windows.Forms.Label();
-            this.cbBoxCourse = new System.Windows.Forms.ComboBox();
-            this.label9 = new System.Windows.Forms.Label();
-            this.radioButton2 = new System.Windows.Forms.RadioButton();
-            this.radioButton1 = new System.Windows.Forms.RadioButton();
-            this.label8 = new System.Windows.Forms.Label();
-            this.dateBirthday = new System.Windows.Forms.DateTimePicker();
-            this.label7 = new System.Windows.Forms.Label();
-            this.txtAddress = new System.Windows.Forms.TextBox();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.txtMiddleName = new System.Windows.Forms.TextBox();
-            this.txtFirstName = new System.Windows.Forms.TextBox();
-            this.txtLastName = new System.Windows.Forms.TextBox();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.label2 = new System.Windows.Forms.Label();
-            this.panel2 = new System.Windows.Forms.Panel();
-            this.panel3 = new System.Windows.Forms.Panel();
-            this.radioButton3 = new System.Windows.Forms.RadioButton();
-            this.radioButton4 = new System.Windows.Forms.RadioButton();
-            this.label47 = new System.Windows.Forms.Label();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
-            this.label50 = new System.Windows.Forms.Label();
-            this.radioButton5 = new System.Windows.Forms.RadioButton();
-            this.radioButton6 = new System.Windows.Forms.RadioButton();
-            this.label51 = new System.Windows.Forms.Label();
-            this.textBox17 = new System.Windows.Forms.TextBox();
-            this.label49 = new System.Windows.Forms.Label();
-            this.textBox16 = new System.Windows.Forms.TextBox();
-            this.label48 = new System.Windows.Forms.Label();
-            this.label40 = new System.Windows.Forms.Label();
-            this.textBox13 = new System.Windows.Forms.TextBox();
-            this.label41 = new System.Windows.Forms.Label();
-            this.textBox14 = new System.Windows.Forms.TextBox();
-            this.label44 = new System.Windows.Forms.Label();
-            this.textBox15 = new System.Windows.Forms.TextBox();
-            this.label46 = new System.Windows.Forms.Label();
-            this.label42 = new System.Windows.Forms.Label();
-            this.textBox5 = new System.Windows.Forms.TextBox();
-            this.label43 = new System.Windows.Forms.Label();
-            this.textBox11 = new System.Windows.Forms.TextBox();
-            this.label45 = new System.Windows.Forms.Label();
-            this.textBox12 = new System.Windows.Forms.TextBox();
-            this.label39 = new System.Windows.Forms.Label();
-            this.label22 = new System.Windows.Forms.Label();
-            this.textBox10 = new System.Windows.Forms.TextBox();
-            this.tableLayoutPanel2 = new System.Windows.Forms.TableLayoutPanel();
-            this.checkBox27 = new System.Windows.Forms.CheckBox();
-            this.checkBox25 = new System.Windows.Forms.CheckBox();
-            this.checkBox13 = new System.Windows.Forms.CheckBox();
-            this.checkBox15 = new System.Windows.Forms.CheckBox();
-            this.checkBox16 = new System.Windows.Forms.CheckBox();
-            this.checkBox18 = new System.Windows.Forms.CheckBox();
-            this.checkBox19 = new System.Windows.Forms.CheckBox();
-            this.checkBox20 = new System.Windows.Forms.CheckBox();
-            this.checkBox21 = new System.Windows.Forms.CheckBox();
-            this.checkBox22 = new System.Windows.Forms.CheckBox();
-            this.checkBox23 = new System.Windows.Forms.CheckBox();
-            this.checkBox24 = new System.Windows.Forms.CheckBox();
-            this.checkBox17 = new System.Windows.Forms.CheckBox();
-            this.checkBox26 = new System.Windows.Forms.CheckBox();
-            this.checkBox14 = new System.Windows.Forms.CheckBox();
-            this.label23 = new System.Windows.Forms.Label();
-            this.label21 = new System.Windows.Forms.Label();
-            this.textBox9 = new System.Windows.Forms.TextBox();
-            this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
-            this.checkBox12 = new System.Windows.Forms.CheckBox();
-            this.checkBox11 = new System.Windows.Forms.CheckBox();
-            this.checkBox10 = new System.Windows.Forms.CheckBox();
-            this.checkBox9 = new System.Windows.Forms.CheckBox();
-            this.checkBox8 = new System.Windows.Forms.CheckBox();
-            this.checkBox7 = new System.Windows.Forms.CheckBox();
-            this.checkBox6 = new System.Windows.Forms.CheckBox();
-            this.checkBox5 = new System.Windows.Forms.CheckBox();
-            this.checkBox4 = new System.Windows.Forms.CheckBox();
-            this.checkBox3 = new System.Windows.Forms.CheckBox();
-            this.checkBox2 = new System.Windows.Forms.CheckBox();
-            this.checkBox1 = new System.Windows.Forms.CheckBox();
-            this.label20 = new System.Windows.Forms.Label();
-            this.panel5 = new System.Windows.Forms.Panel();
-            this.label19 = new System.Windows.Forms.Label();
-            this.label52 = new System.Windows.Forms.Label();
-            this.textBox4 = new System.Windows.Forms.TextBox();
-            this.textBox18 = new System.Windows.Forms.TextBox();
-            this.label57 = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.panel6 = new System.Windows.Forms.Panel();
-            this.panel7 = new System.Windows.Forms.Panel();
-            this.label58 = new System.Windows.Forms.Label();
-            this.textBox20 = new System.Windows.Forms.TextBox();
-            this.label60 = new System.Windows.Forms.Label();
-            this.panel8 = new System.Windows.Forms.Panel();
-            this.radioButton7 = new System.Windows.Forms.RadioButton();
-            this.radioButton8 = new System.Windows.Forms.RadioButton();
-            this.label61 = new System.Windows.Forms.Label();
-            this.textBox21 = new System.Windows.Forms.TextBox();
-            this.label63 = new System.Windows.Forms.Label();
-            this.textBox22 = new System.Windows.Forms.TextBox();
-            this.label62 = new System.Windows.Forms.Label();
-            this.textBox19 = new System.Windows.Forms.TextBox();
-            this.label59 = new System.Windows.Forms.Label();
-            this.textBox23 = new System.Windows.Forms.TextBox();
-            this.label64 = new System.Windows.Forms.Label();
-            this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
-            this.label65 = new System.Windows.Forms.Label();
-            this.textBox24 = new System.Windows.Forms.TextBox();
-            this.label66 = new System.Windows.Forms.Label();
-            this.label68 = new System.Windows.Forms.Label();
-            this.textBox25 = new System.Windows.Forms.TextBox();
-            this.label69 = new System.Windows.Forms.Label();
-            this.textBox26 = new System.Windows.Forms.TextBox();
-            this.btnSubmitEHR = new System.Windows.Forms.Button();
-            this.flowLayoutPanel2.SuspendLayout();
-            this.panel1.SuspendLayout();
-            this.panel4.SuspendLayout();
-            this.panel2.SuspendLayout();
-            this.panel3.SuspendLayout();
-            this.tableLayoutPanel2.SuspendLayout();
-            this.tableLayoutPanel1.SuspendLayout();
-            this.panel5.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            this.panel6.SuspendLayout();
-            this.panel7.SuspendLayout();
-            this.panel8.SuspendLayout();
-            this.SuspendLayout();
+            label1 = new Label();
+            btnBack = new Button();
+            flowLayoutPanel2 = new FlowLayoutPanel();
+            panel1 = new Panel();
+            label55 = new Label();
+            label56 = new Label();
+            label38 = new Label();
+            label54 = new Label();
+            comboBox1 = new ComboBox();
+            label53 = new Label();
+            label37 = new Label();
+            label36 = new Label();
+            label14 = new Label();
+            label15 = new Label();
+            label34 = new Label();
+            textBox1 = new TextBox();
+            label35 = new Label();
+            label33 = new Label();
+            label32 = new Label();
+            label30 = new Label();
+            label11 = new Label();
+            label31 = new Label();
+            label29 = new Label();
+            label28 = new Label();
+            label27 = new Label();
+            label26 = new Label();
+            label25 = new Label();
+            label24 = new Label();
+            label6 = new Label();
+            label18 = new Label();
+            textBox8 = new TextBox();
+            label17 = new Label();
+            textBox7 = new TextBox();
+            label16 = new Label();
+            textBox6 = new TextBox();
+            label13 = new Label();
+            textBox3 = new TextBox();
+            label12 = new Label();
+            textBox2 = new TextBox();
+            label10 = new Label();
+            cbBoxCourse = new ComboBox();
+            label9 = new Label();
+            radioButton2 = new RadioButton();
+            radioButton1 = new RadioButton();
+            label8 = new Label();
+            dateBirthday = new DateTimePicker();
+            label7 = new Label();
+            txtAddress = new TextBox();
+            label5 = new Label();
+            label4 = new Label();
+            label3 = new Label();
+            txtMiddleName = new TextBox();
+            txtFirstName = new TextBox();
+            txtLastName = new TextBox();
+            panel4 = new Panel();
+            label2 = new Label();
+            panel2 = new Panel();
+            textBox18 = new TextBox();
+            label57 = new Label();
+            textBox4 = new TextBox();
+            label52 = new Label();
+            panel3 = new Panel();
+            radioButton3 = new RadioButton();
+            radioButton4 = new RadioButton();
+            label47 = new Label();
+            comboBox2 = new ComboBox();
+            label50 = new Label();
+            radioButton5 = new RadioButton();
+            radioButton6 = new RadioButton();
+            label51 = new Label();
+            textBox17 = new TextBox();
+            label49 = new Label();
+            textBox16 = new TextBox();
+            label48 = new Label();
+            label40 = new Label();
+            textBox13 = new TextBox();
+            label41 = new Label();
+            textBox14 = new TextBox();
+            label44 = new Label();
+            textBox15 = new TextBox();
+            label46 = new Label();
+            label42 = new Label();
+            textBox5 = new TextBox();
+            label43 = new Label();
+            textBox11 = new TextBox();
+            label45 = new Label();
+            textBox12 = new TextBox();
+            label39 = new Label();
+            label22 = new Label();
+            textBox10 = new TextBox();
+            tableLayoutPanel2 = new TableLayoutPanel();
+            checkBox27 = new CheckBox();
+            checkBox25 = new CheckBox();
+            checkBox13 = new CheckBox();
+            checkBox15 = new CheckBox();
+            checkBox16 = new CheckBox();
+            checkBox18 = new CheckBox();
+            checkBox19 = new CheckBox();
+            checkBox20 = new CheckBox();
+            checkBox21 = new CheckBox();
+            checkBox22 = new CheckBox();
+            checkBox23 = new CheckBox();
+            checkBox24 = new CheckBox();
+            checkBox17 = new CheckBox();
+            checkBox26 = new CheckBox();
+            checkBox14 = new CheckBox();
+            label23 = new Label();
+            label21 = new Label();
+            textBox9 = new TextBox();
+            tableLayoutPanel1 = new TableLayoutPanel();
+            checkBox12 = new CheckBox();
+            checkBox11 = new CheckBox();
+            checkBox10 = new CheckBox();
+            checkBox9 = new CheckBox();
+            checkBox8 = new CheckBox();
+            checkBox7 = new CheckBox();
+            checkBox6 = new CheckBox();
+            checkBox5 = new CheckBox();
+            checkBox4 = new CheckBox();
+            checkBox3 = new CheckBox();
+            checkBox2 = new CheckBox();
+            checkBox1 = new CheckBox();
+            label20 = new Label();
+            panel5 = new Panel();
+            label19 = new Label();
+            panel6 = new Panel();
+            btnSubmitEHR = new Button();
+            label68 = new Label();
+            textBox25 = new TextBox();
+            label69 = new Label();
+            textBox26 = new TextBox();
+            textBox24 = new TextBox();
+            label66 = new Label();
+            label65 = new Label();
+            dateTimePicker1 = new DateTimePicker();
+            textBox19 = new TextBox();
+            label59 = new Label();
+            textBox23 = new TextBox();
+            label64 = new Label();
+            textBox22 = new TextBox();
+            label62 = new Label();
+            textBox20 = new TextBox();
+            label60 = new Label();
+            panel8 = new Panel();
+            radioButton7 = new RadioButton();
+            radioButton8 = new RadioButton();
+            label61 = new Label();
+            textBox21 = new TextBox();
+            label63 = new Label();
+            panel7 = new Panel();
+            label58 = new Label();
+            pictureBox1 = new PictureBox();
+            flowLayoutPanel2.SuspendLayout();
+            panel1.SuspendLayout();
+            panel4.SuspendLayout();
+            panel2.SuspendLayout();
+            panel3.SuspendLayout();
+            tableLayoutPanel2.SuspendLayout();
+            tableLayoutPanel1.SuspendLayout();
+            panel5.SuspendLayout();
+            panel6.SuspendLayout();
+            panel8.SuspendLayout();
+            panel7.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            SuspendLayout();
             // 
             // label1
             // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.label1.Font = new System.Drawing.Font("Montserrat SemiBold", 27.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.label1.Location = new System.Drawing.Point(88, 16);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(408, 58);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "Health Record Form";
+            label1.AutoSize = true;
+            label1.BackColor = Color.FromArgb(6, 32, 43);
+            label1.Font = new Font("Montserrat SemiBold", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = SystemColors.ButtonFace;
+            label1.Location = new Point(103, 18);
+            label1.Margin = new Padding(4, 0, 4, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(406, 51);
+            label1.TabIndex = 1;
+            label1.Text = "Health Record Form";
             // 
             // btnBack
             // 
-            this.btnBack.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(226)))), ((int)(((byte)(207)))));
-            this.btnBack.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.btnBack.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnBack.FlatAppearance.BorderSize = 0;
-            this.btnBack.Font = new System.Drawing.Font("Montserrat", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnBack.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.btnBack.Location = new System.Drawing.Point(32, 16);
-            this.btnBack.Name = "btnBack";
-            this.btnBack.Size = new System.Drawing.Size(48, 48);
-            this.btnBack.TabIndex = 2;
-            this.btnBack.Text = "<";
-            this.btnBack.UseVisualStyleBackColor = false;
-            this.btnBack.Click += new System.EventHandler(this.btnBack_Click);
+            btnBack.BackColor = Color.FromArgb(122, 226, 207);
+            btnBack.BackgroundImageLayout = ImageLayout.None;
+            btnBack.Cursor = Cursors.Hand;
+            btnBack.FlatAppearance.BorderSize = 0;
+            btnBack.Font = new Font("Montserrat", 21.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnBack.ForeColor = Color.FromArgb(6, 32, 43);
+            btnBack.Location = new Point(37, 18);
+            btnBack.Margin = new Padding(4, 3, 4, 3);
+            btnBack.Name = "btnBack";
+            btnBack.Size = new Size(56, 55);
+            btnBack.TabIndex = 2;
+            btnBack.Text = "<";
+            btnBack.UseVisualStyleBackColor = false;
+            btnBack.Click += btnBack_Click;
             // 
             // flowLayoutPanel2
             // 
-            this.flowLayoutPanel2.AutoScroll = true;
-            this.flowLayoutPanel2.AutoScrollMargin = new System.Drawing.Size(1, 1);
-            this.flowLayoutPanel2.Controls.Add(this.panel1);
-            this.flowLayoutPanel2.Controls.Add(this.panel2);
-            this.flowLayoutPanel2.Controls.Add(this.panel6);
-            this.flowLayoutPanel2.Location = new System.Drawing.Point(8, 88);
-            this.flowLayoutPanel2.Name = "flowLayoutPanel2";
-            this.flowLayoutPanel2.Size = new System.Drawing.Size(1440, 696);
-            this.flowLayoutPanel2.TabIndex = 4;
+            flowLayoutPanel2.AutoScroll = true;
+            flowLayoutPanel2.AutoScrollMargin = new Size(1, 1);
+            flowLayoutPanel2.Controls.Add(panel1);
+            flowLayoutPanel2.Controls.Add(panel2);
+            flowLayoutPanel2.Controls.Add(panel6);
+            flowLayoutPanel2.Location = new Point(9, 102);
+            flowLayoutPanel2.Margin = new Padding(4, 3, 4, 3);
+            flowLayoutPanel2.Name = "flowLayoutPanel2";
+            flowLayoutPanel2.Size = new Size(1680, 803);
+            flowLayoutPanel2.TabIndex = 4;
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(122)))), ((int)(((byte)(125)))));
-            this.panel1.Controls.Add(this.label55);
-            this.panel1.Controls.Add(this.label56);
-            this.panel1.Controls.Add(this.label38);
-            this.panel1.Controls.Add(this.label54);
-            this.panel1.Controls.Add(this.comboBox1);
-            this.panel1.Controls.Add(this.label53);
-            this.panel1.Controls.Add(this.label37);
-            this.panel1.Controls.Add(this.label36);
-            this.panel1.Controls.Add(this.label14);
-            this.panel1.Controls.Add(this.label15);
-            this.panel1.Controls.Add(this.label34);
-            this.panel1.Controls.Add(this.textBox1);
-            this.panel1.Controls.Add(this.label35);
-            this.panel1.Controls.Add(this.label33);
-            this.panel1.Controls.Add(this.label32);
-            this.panel1.Controls.Add(this.label30);
-            this.panel1.Controls.Add(this.label11);
-            this.panel1.Controls.Add(this.label31);
-            this.panel1.Controls.Add(this.label29);
-            this.panel1.Controls.Add(this.label28);
-            this.panel1.Controls.Add(this.label27);
-            this.panel1.Controls.Add(this.label26);
-            this.panel1.Controls.Add(this.label25);
-            this.panel1.Controls.Add(this.label24);
-            this.panel1.Controls.Add(this.label6);
-            this.panel1.Controls.Add(this.label18);
-            this.panel1.Controls.Add(this.textBox8);
-            this.panel1.Controls.Add(this.label17);
-            this.panel1.Controls.Add(this.textBox7);
-            this.panel1.Controls.Add(this.label16);
-            this.panel1.Controls.Add(this.textBox6);
-            this.panel1.Controls.Add(this.label13);
-            this.panel1.Controls.Add(this.textBox3);
-            this.panel1.Controls.Add(this.label12);
-            this.panel1.Controls.Add(this.textBox2);
-            this.panel1.Controls.Add(this.label10);
-            this.panel1.Controls.Add(this.cbBoxCourse);
-            this.panel1.Controls.Add(this.label9);
-            this.panel1.Controls.Add(this.radioButton2);
-            this.panel1.Controls.Add(this.radioButton1);
-            this.panel1.Controls.Add(this.label8);
-            this.panel1.Controls.Add(this.dateBirthday);
-            this.panel1.Controls.Add(this.label7);
-            this.panel1.Controls.Add(this.txtAddress);
-            this.panel1.Controls.Add(this.label5);
-            this.panel1.Controls.Add(this.label4);
-            this.panel1.Controls.Add(this.label3);
-            this.panel1.Controls.Add(this.txtMiddleName);
-            this.panel1.Controls.Add(this.txtFirstName);
-            this.panel1.Controls.Add(this.txtLastName);
-            this.panel1.Controls.Add(this.panel4);
-            this.panel1.Location = new System.Drawing.Point(3, 3);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1413, 397);
-            this.panel1.TabIndex = 0;
+            panel1.BackColor = Color.FromArgb(7, 122, 125);
+            panel1.Controls.Add(label55);
+            panel1.Controls.Add(label56);
+            panel1.Controls.Add(label38);
+            panel1.Controls.Add(label54);
+            panel1.Controls.Add(comboBox1);
+            panel1.Controls.Add(label53);
+            panel1.Controls.Add(label37);
+            panel1.Controls.Add(label36);
+            panel1.Controls.Add(label14);
+            panel1.Controls.Add(label15);
+            panel1.Controls.Add(label34);
+            panel1.Controls.Add(textBox1);
+            panel1.Controls.Add(label35);
+            panel1.Controls.Add(label33);
+            panel1.Controls.Add(label32);
+            panel1.Controls.Add(label30);
+            panel1.Controls.Add(label11);
+            panel1.Controls.Add(label31);
+            panel1.Controls.Add(label29);
+            panel1.Controls.Add(label28);
+            panel1.Controls.Add(label27);
+            panel1.Controls.Add(label26);
+            panel1.Controls.Add(label25);
+            panel1.Controls.Add(label24);
+            panel1.Controls.Add(label6);
+            panel1.Controls.Add(label18);
+            panel1.Controls.Add(textBox8);
+            panel1.Controls.Add(label17);
+            panel1.Controls.Add(textBox7);
+            panel1.Controls.Add(label16);
+            panel1.Controls.Add(textBox6);
+            panel1.Controls.Add(label13);
+            panel1.Controls.Add(textBox3);
+            panel1.Controls.Add(label12);
+            panel1.Controls.Add(textBox2);
+            panel1.Controls.Add(label10);
+            panel1.Controls.Add(cbBoxCourse);
+            panel1.Controls.Add(label9);
+            panel1.Controls.Add(radioButton2);
+            panel1.Controls.Add(radioButton1);
+            panel1.Controls.Add(label8);
+            panel1.Controls.Add(dateBirthday);
+            panel1.Controls.Add(label7);
+            panel1.Controls.Add(txtAddress);
+            panel1.Controls.Add(label5);
+            panel1.Controls.Add(label4);
+            panel1.Controls.Add(label3);
+            panel1.Controls.Add(txtMiddleName);
+            panel1.Controls.Add(txtFirstName);
+            panel1.Controls.Add(txtLastName);
+            panel1.Controls.Add(panel4);
+            panel1.Location = new Point(4, 3);
+            panel1.Margin = new Padding(4, 3, 4, 3);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(1648, 458);
+            panel1.TabIndex = 0;
             // 
             // label55
             // 
-            this.label55.AutoSize = true;
-            this.label55.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label55.ForeColor = System.Drawing.Color.White;
-            this.label55.Location = new System.Drawing.Point(1000, 344);
-            this.label55.Name = "label55";
-            this.label55.Size = new System.Drawing.Size(113, 25);
-            this.label55.TabIndex = 54;
-            this.label55.Text = "[BMI Result]";
+            label55.AutoSize = true;
+            label55.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label55.ForeColor = Color.White;
+            label55.Location = new Point(1167, 397);
+            label55.Margin = new Padding(4, 0, 4, 0);
+            label55.Name = "label55";
+            label55.Size = new Size(112, 22);
+            label55.TabIndex = 54;
+            label55.Text = "[BMI Result]";
             // 
             // label56
             // 
-            this.label56.AutoSize = true;
-            this.label56.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label56.ForeColor = System.Drawing.Color.White;
-            this.label56.Location = new System.Drawing.Point(864, 336);
-            this.label56.Name = "label56";
-            this.label56.Size = new System.Drawing.Size(134, 25);
-            this.label56.TabIndex = 55;
-            this.label56.Text = "BMI Spectrum:";
+            label56.AutoSize = true;
+            label56.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label56.ForeColor = Color.White;
+            label56.Location = new Point(1008, 388);
+            label56.Margin = new Padding(4, 0, 4, 0);
+            label56.Name = "label56";
+            label56.Size = new Size(132, 22);
+            label56.TabIndex = 55;
+            label56.Text = "BMI Spectrum:";
             // 
             // label38
             // 
-            this.label38.AutoSize = true;
-            this.label38.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label38.ForeColor = System.Drawing.Color.White;
-            this.label38.Location = new System.Drawing.Point(728, 344);
-            this.label38.Name = "label38";
-            this.label38.Size = new System.Drawing.Size(113, 25);
-            this.label38.TabIndex = 52;
-            this.label38.Text = "[BMI Result]";
+            label38.AutoSize = true;
+            label38.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label38.ForeColor = Color.White;
+            label38.Location = new Point(849, 397);
+            label38.Margin = new Padding(4, 0, 4, 0);
+            label38.Name = "label38";
+            label38.Size = new Size(112, 22);
+            label38.TabIndex = 52;
+            label38.Text = "[BMI Result]";
             // 
             // label54
             // 
-            this.label54.AutoSize = true;
-            this.label54.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label54.ForeColor = System.Drawing.Color.White;
-            this.label54.Location = new System.Drawing.Point(576, 336);
-            this.label54.Name = "label54";
-            this.label54.Size = new System.Drawing.Size(153, 25);
-            this.label54.TabIndex = 53;
-            this.label54.Text = "Body Mass Index:";
+            label54.AutoSize = true;
+            label54.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label54.ForeColor = Color.White;
+            label54.Location = new Point(672, 388);
+            label54.Margin = new Padding(4, 0, 4, 0);
+            label54.Name = "label54";
+            label54.Size = new Size(151, 22);
+            label54.TabIndex = 53;
+            label54.Text = "Body Mass Index:";
             // 
             // comboBox1
             // 
-            this.comboBox1.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(1216, 264);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(176, 33);
-            this.comboBox1.TabIndex = 49;
+            comboBox1.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            comboBox1.FormattingEnabled = true;
+            comboBox1.Location = new Point(1419, 305);
+            comboBox1.Margin = new Padding(4, 3, 4, 3);
+            comboBox1.Name = "comboBox1";
+            comboBox1.Size = new Size(205, 30);
+            comboBox1.TabIndex = 49;
             // 
             // label53
             // 
-            this.label53.AutoSize = true;
-            this.label53.BackColor = System.Drawing.Color.Transparent;
-            this.label53.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label53.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label53.Location = new System.Drawing.Point(1128, 238);
-            this.label53.Name = "label53";
-            this.label53.Size = new System.Drawing.Size(18, 25);
-            this.label53.TabIndex = 48;
-            this.label53.Text = "*";
+            label53.AutoSize = true;
+            label53.BackColor = Color.Transparent;
+            label53.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label53.ForeColor = Color.FromArgb(224, 0, 0);
+            label53.Location = new Point(1316, 275);
+            label53.Margin = new Padding(4, 0, 4, 0);
+            label53.Name = "label53";
+            label53.Size = new Size(16, 22);
+            label53.TabIndex = 48;
+            label53.Text = "*";
             // 
             // label37
             // 
-            this.label37.AutoSize = true;
-            this.label37.BackColor = System.Drawing.Color.Transparent;
-            this.label37.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label37.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label37.Location = new System.Drawing.Point(520, 238);
-            this.label37.Name = "label37";
-            this.label37.Size = new System.Drawing.Size(18, 25);
-            this.label37.TabIndex = 46;
-            this.label37.Text = "*";
+            label37.AutoSize = true;
+            label37.BackColor = Color.Transparent;
+            label37.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label37.ForeColor = Color.FromArgb(224, 0, 0);
+            label37.Location = new Point(607, 275);
+            label37.Margin = new Padding(4, 0, 4, 0);
+            label37.Name = "label37";
+            label37.Size = new Size(16, 22);
+            label37.TabIndex = 46;
+            label37.Text = "*";
             // 
             // label36
             // 
-            this.label36.AutoSize = true;
-            this.label36.BackColor = System.Drawing.Color.Transparent;
-            this.label36.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label36.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label36.Location = new System.Drawing.Point(224, 238);
-            this.label36.Name = "label36";
-            this.label36.Size = new System.Drawing.Size(18, 25);
-            this.label36.TabIndex = 45;
-            this.label36.Text = "*";
+            label36.AutoSize = true;
+            label36.BackColor = Color.Transparent;
+            label36.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label36.ForeColor = Color.FromArgb(224, 0, 0);
+            label36.Location = new Point(261, 275);
+            label36.Margin = new Padding(4, 0, 4, 0);
+            label36.Name = "label36";
+            label36.Size = new Size(16, 22);
+            label36.TabIndex = 45;
+            label36.Text = "*";
             // 
             // label14
             // 
-            this.label14.AutoSize = true;
-            this.label14.BackColor = System.Drawing.Color.Transparent;
-            this.label14.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label14.Location = new System.Drawing.Point(1351, 319);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(18, 25);
-            this.label14.TabIndex = 44;
-            this.label14.Text = "*";
+            label14.AutoSize = true;
+            label14.BackColor = Color.Transparent;
+            label14.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label14.ForeColor = Color.FromArgb(224, 0, 0);
+            label14.Location = new Point(1576, 368);
+            label14.Margin = new Padding(4, 0, 4, 0);
+            label14.Name = "label14";
+            label14.Size = new Size(16, 22);
+            label14.TabIndex = 44;
+            label14.Text = "*";
             // 
             // label15
             // 
-            this.label15.AutoSize = true;
-            this.label15.BackColor = System.Drawing.Color.Transparent;
-            this.label15.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label15.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label15.Location = new System.Drawing.Point(1315, 240);
-            this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(18, 25);
-            this.label15.TabIndex = 43;
-            this.label15.Text = "*";
+            label15.AutoSize = true;
+            label15.BackColor = Color.Transparent;
+            label15.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label15.ForeColor = Color.FromArgb(224, 0, 0);
+            label15.Location = new Point(1534, 277);
+            label15.Margin = new Padding(4, 0, 4, 0);
+            label15.Name = "label15";
+            label15.Size = new Size(16, 22);
+            label15.TabIndex = 43;
+            label15.Text = "*";
             // 
             // label34
             // 
-            this.label34.AutoSize = true;
-            this.label34.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label34.ForeColor = System.Drawing.Color.White;
-            this.label34.Location = new System.Drawing.Point(1218, 319);
-            this.label34.Name = "label34";
-            this.label34.Size = new System.Drawing.Size(137, 25);
-            this.label34.TabIndex = 42;
-            this.label34.Text = "Blood Pressure";
+            label34.AutoSize = true;
+            label34.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label34.ForeColor = Color.White;
+            label34.Location = new Point(1421, 368);
+            label34.Margin = new Padding(4, 0, 4, 0);
+            label34.Name = "label34";
+            label34.Size = new Size(135, 22);
+            label34.TabIndex = 42;
+            label34.Text = "Blood Pressure";
             // 
             // textBox1
             // 
-            this.textBox1.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(1216, 344);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(176, 27);
-            this.textBox1.TabIndex = 41;
+            textBox1.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox1.Location = new Point(1419, 397);
+            textBox1.Margin = new Padding(4, 3, 4, 3);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(205, 27);
+            textBox1.TabIndex = 41;
             // 
             // label35
             // 
-            this.label35.AutoSize = true;
-            this.label35.Font = new System.Drawing.Font("Montserrat", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label35.ForeColor = System.Drawing.Color.White;
-            this.label35.Location = new System.Drawing.Point(1216, 240);
-            this.label35.Name = "label35";
-            this.label35.Size = new System.Drawing.Size(106, 25);
-            this.label35.TabIndex = 40;
-            this.label35.Text = "Blood Type";
+            label35.AutoSize = true;
+            label35.Font = new Font("Montserrat", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label35.ForeColor = Color.White;
+            label35.Location = new Point(1419, 277);
+            label35.Margin = new Padding(4, 0, 4, 0);
+            label35.Name = "label35";
+            label35.Size = new Size(103, 22);
+            label35.TabIndex = 40;
+            label35.Text = "Blood Type";
             // 
             // label33
             // 
-            this.label33.AutoSize = true;
-            this.label33.BackColor = System.Drawing.Color.Transparent;
-            this.label33.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label33.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label33.Location = new System.Drawing.Point(410, 318);
-            this.label33.Name = "label33";
-            this.label33.Size = new System.Drawing.Size(18, 25);
-            this.label33.TabIndex = 38;
-            this.label33.Text = "*";
+            label33.AutoSize = true;
+            label33.BackColor = Color.Transparent;
+            label33.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label33.ForeColor = Color.FromArgb(224, 0, 0);
+            label33.Location = new Point(478, 367);
+            label33.Margin = new Padding(4, 0, 4, 0);
+            label33.Name = "label33";
+            label33.Size = new Size(16, 22);
+            label33.TabIndex = 38;
+            label33.Text = "*";
             // 
             // label32
             // 
-            this.label32.AutoSize = true;
-            this.label32.BackColor = System.Drawing.Color.Transparent;
-            this.label32.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label32.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label32.Location = new System.Drawing.Point(126, 318);
-            this.label32.Name = "label32";
-            this.label32.Size = new System.Drawing.Size(18, 25);
-            this.label32.TabIndex = 37;
-            this.label32.Text = "*";
+            label32.AutoSize = true;
+            label32.BackColor = Color.Transparent;
+            label32.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label32.ForeColor = Color.FromArgb(224, 0, 0);
+            label32.Location = new Point(147, 367);
+            label32.Margin = new Padding(4, 0, 4, 0);
+            label32.Name = "label32";
+            label32.Size = new Size(16, 22);
+            label32.TabIndex = 37;
+            label32.Text = "*";
             // 
             // label30
             // 
-            this.label30.AutoSize = true;
-            this.label30.BackColor = System.Drawing.Color.Transparent;
-            this.label30.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label30.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label30.Location = new System.Drawing.Point(1256, 79);
-            this.label30.Name = "label30";
-            this.label30.Size = new System.Drawing.Size(18, 25);
-            this.label30.TabIndex = 36;
-            this.label30.Text = "*";
+            label30.AutoSize = true;
+            label30.BackColor = Color.Transparent;
+            label30.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label30.ForeColor = Color.FromArgb(224, 0, 0);
+            label30.Location = new Point(1465, 91);
+            label30.Margin = new Padding(4, 0, 4, 0);
+            label30.Name = "label30";
+            label30.Size = new Size(16, 22);
+            label30.TabIndex = 36;
+            label30.Text = "*";
             // 
             // label11
             // 
-            this.label11.AutoSize = true;
-            this.label11.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.ForeColor = System.Drawing.Color.White;
-            this.label11.Location = new System.Drawing.Point(1272, 104);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(59, 25);
-            this.label11.TabIndex = 35;
-            this.label11.Text = "[AGE]";
+            label11.AutoSize = true;
+            label11.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label11.ForeColor = Color.White;
+            label11.Location = new Point(1484, 120);
+            label11.Margin = new Padding(4, 0, 4, 0);
+            label11.Name = "label11";
+            label11.Size = new Size(57, 22);
+            label11.TabIndex = 35;
+            label11.Text = "[AGE]";
             // 
             // label31
             // 
-            this.label31.AutoSize = true;
-            this.label31.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label31.ForeColor = System.Drawing.Color.White;
-            this.label31.Location = new System.Drawing.Point(1216, 79);
-            this.label31.Name = "label31";
-            this.label31.Size = new System.Drawing.Size(45, 25);
-            this.label31.TabIndex = 35;
-            this.label31.Text = "Age";
+            label31.AutoSize = true;
+            label31.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label31.ForeColor = Color.White;
+            label31.Location = new Point(1419, 91);
+            label31.Margin = new Padding(4, 0, 4, 0);
+            label31.Name = "label31";
+            label31.Size = new Size(43, 22);
+            label31.TabIndex = 35;
+            label31.Text = "Age";
             // 
             // label29
             // 
-            this.label29.AutoSize = true;
-            this.label29.BackColor = System.Drawing.Color.Transparent;
-            this.label29.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label29.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label29.Location = new System.Drawing.Point(1255, 160);
-            this.label29.Name = "label29";
-            this.label29.Size = new System.Drawing.Size(18, 25);
-            this.label29.TabIndex = 34;
-            this.label29.Text = "*";
+            label29.AutoSize = true;
+            label29.BackColor = Color.Transparent;
+            label29.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label29.ForeColor = Color.FromArgb(224, 0, 0);
+            label29.Location = new Point(1464, 185);
+            label29.Margin = new Padding(4, 0, 4, 0);
+            label29.Name = "label29";
+            label29.Size = new Size(16, 22);
+            label29.TabIndex = 34;
+            label29.Text = "*";
             // 
             // label28
             // 
-            this.label28.AutoSize = true;
-            this.label28.BackColor = System.Drawing.Color.Transparent;
-            this.label28.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label28.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label28.Location = new System.Drawing.Point(976, 80);
-            this.label28.Name = "label28";
-            this.label28.Size = new System.Drawing.Size(18, 25);
-            this.label28.TabIndex = 34;
-            this.label28.Text = "*";
+            label28.AutoSize = true;
+            label28.BackColor = Color.Transparent;
+            label28.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label28.ForeColor = Color.FromArgb(224, 0, 0);
+            label28.Location = new Point(1139, 92);
+            label28.Margin = new Padding(4, 0, 4, 0);
+            label28.Name = "label28";
+            label28.Size = new Size(16, 22);
+            label28.TabIndex = 34;
+            label28.Text = "*";
             // 
             // label27
             // 
-            this.label27.AutoSize = true;
-            this.label27.BackColor = System.Drawing.Color.Transparent;
-            this.label27.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label27.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label27.Location = new System.Drawing.Point(208, 157);
-            this.label27.Name = "label27";
-            this.label27.Size = new System.Drawing.Size(18, 25);
-            this.label27.TabIndex = 34;
-            this.label27.Text = "*";
+            label27.AutoSize = true;
+            label27.BackColor = Color.Transparent;
+            label27.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label27.ForeColor = Color.FromArgb(224, 0, 0);
+            label27.Location = new Point(243, 181);
+            label27.Margin = new Padding(4, 0, 4, 0);
+            label27.Name = "label27";
+            label27.Size = new Size(16, 22);
+            label27.TabIndex = 34;
+            label27.Text = "*";
             // 
             // label26
             // 
-            this.label26.AutoSize = true;
-            this.label26.BackColor = System.Drawing.Color.Transparent;
-            this.label26.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label26.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label26.Location = new System.Drawing.Point(830, 159);
-            this.label26.Name = "label26";
-            this.label26.Size = new System.Drawing.Size(18, 25);
-            this.label26.TabIndex = 34;
-            this.label26.Text = "*";
+            label26.AutoSize = true;
+            label26.BackColor = Color.Transparent;
+            label26.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label26.ForeColor = Color.FromArgb(224, 0, 0);
+            label26.Location = new Point(968, 183);
+            label26.Margin = new Padding(4, 0, 4, 0);
+            label26.Name = "label26";
+            label26.Size = new Size(16, 22);
+            label26.TabIndex = 34;
+            label26.Text = "*";
             // 
             // label25
             // 
-            this.label25.AutoSize = true;
-            this.label25.BackColor = System.Drawing.Color.Transparent;
-            this.label25.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label25.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label25.Location = new System.Drawing.Point(701, 78);
-            this.label25.Name = "label25";
-            this.label25.Size = new System.Drawing.Size(18, 25);
-            this.label25.TabIndex = 34;
-            this.label25.Text = "*";
+            label25.AutoSize = true;
+            label25.BackColor = Color.Transparent;
+            label25.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label25.ForeColor = Color.FromArgb(224, 0, 0);
+            label25.Location = new Point(818, 90);
+            label25.Margin = new Padding(4, 0, 4, 0);
+            label25.Name = "label25";
+            label25.Size = new Size(16, 22);
+            label25.TabIndex = 34;
+            label25.Text = "*";
             // 
             // label24
             // 
-            this.label24.AutoSize = true;
-            this.label24.BackColor = System.Drawing.Color.Transparent;
-            this.label24.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label24.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label24.Location = new System.Drawing.Point(400, 78);
-            this.label24.Name = "label24";
-            this.label24.Size = new System.Drawing.Size(18, 25);
-            this.label24.TabIndex = 34;
-            this.label24.Text = "*";
+            label24.AutoSize = true;
+            label24.BackColor = Color.Transparent;
+            label24.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label24.ForeColor = Color.FromArgb(224, 0, 0);
+            label24.Location = new Point(467, 90);
+            label24.Margin = new Padding(4, 0, 4, 0);
+            label24.Name = "label24";
+            label24.Size = new Size(16, 22);
+            label24.TabIndex = 34;
+            label24.Text = "*";
             // 
             // label6
             // 
-            this.label6.AutoSize = true;
-            this.label6.BackColor = System.Drawing.Color.Transparent;
-            this.label6.Font = new System.Drawing.Font("Montserrat Medium", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.label6.Location = new System.Drawing.Point(120, 78);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(18, 25);
-            this.label6.TabIndex = 34;
-            this.label6.Text = "*";
+            label6.AutoSize = true;
+            label6.BackColor = Color.Transparent;
+            label6.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.ForeColor = Color.FromArgb(224, 0, 0);
+            label6.Location = new Point(140, 90);
+            label6.Margin = new Padding(4, 0, 4, 0);
+            label6.Name = "label6";
+            label6.Size = new Size(16, 22);
+            label6.TabIndex = 34;
+            label6.Text = "*";
             // 
             // label18
             // 
-            this.label18.AutoSize = true;
-            this.label18.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label18.ForeColor = System.Drawing.Color.White;
-            this.label18.Location = new System.Drawing.Point(864, 238);
-            this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(260, 25);
-            this.label18.TabIndex = 33;
-            this.label18.Text = "Parent / Guardian Contact No.";
+            label18.AutoSize = true;
+            label18.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label18.ForeColor = Color.White;
+            label18.Location = new Point(1008, 275);
+            label18.Margin = new Padding(4, 0, 4, 0);
+            label18.Name = "label18";
+            label18.Size = new Size(259, 22);
+            label18.TabIndex = 33;
+            label18.Text = "Parent / Guardian Contact No.";
             // 
             // textBox8
             // 
-            this.textBox8.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox8.Location = new System.Drawing.Point(864, 264);
-            this.textBox8.Name = "textBox8";
-            this.textBox8.Size = new System.Drawing.Size(328, 27);
-            this.textBox8.TabIndex = 32;
+            textBox8.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox8.Location = new Point(1008, 305);
+            textBox8.Margin = new Padding(4, 3, 4, 3);
+            textBox8.Name = "textBox8";
+            textBox8.Size = new Size(382, 27);
+            textBox8.TabIndex = 32;
             // 
             // label17
             // 
-            this.label17.AutoSize = true;
-            this.label17.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label17.ForeColor = System.Drawing.Color.White;
-            this.label17.Location = new System.Drawing.Point(302, 238);
-            this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(222, 25);
-            this.label17.TabIndex = 31;
-            this.label17.Text = "Parents / Guardian Name";
+            label17.AutoSize = true;
+            label17.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label17.ForeColor = Color.White;
+            label17.Location = new Point(352, 275);
+            label17.Margin = new Padding(4, 0, 4, 0);
+            label17.Name = "label17";
+            label17.Size = new Size(220, 22);
+            label17.TabIndex = 31;
+            label17.Text = "Parents / Guardian Name";
             // 
             // textBox7
             // 
-            this.textBox7.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox7.Location = new System.Drawing.Point(304, 264);
-            this.textBox7.Name = "textBox7";
-            this.textBox7.Size = new System.Drawing.Size(536, 27);
-            this.textBox7.TabIndex = 30;
+            textBox7.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox7.Location = new Point(355, 305);
+            textBox7.Margin = new Padding(4, 3, 4, 3);
+            textBox7.Name = "textBox7";
+            textBox7.Size = new Size(625, 27);
+            textBox7.TabIndex = 30;
             // 
             // label16
             // 
-            this.label16.AutoSize = true;
-            this.label16.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label16.ForeColor = System.Drawing.Color.White;
-            this.label16.Location = new System.Drawing.Point(26, 239);
-            this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(185, 25);
-            this.label16.TabIndex = 29;
-            this.label16.Text = "Personal Contact No.";
+            label16.AutoSize = true;
+            label16.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label16.ForeColor = Color.White;
+            label16.Location = new Point(30, 276);
+            label16.Margin = new Padding(4, 0, 4, 0);
+            label16.Name = "label16";
+            label16.Size = new Size(184, 22);
+            label16.TabIndex = 29;
+            label16.Text = "Personal Contact No.";
             // 
             // textBox6
             // 
-            this.textBox6.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox6.Location = new System.Drawing.Point(24, 264);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(256, 27);
-            this.textBox6.TabIndex = 28;
+            textBox6.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox6.Location = new Point(28, 305);
+            textBox6.Margin = new Padding(4, 3, 4, 3);
+            textBox6.Name = "textBox6";
+            textBox6.Size = new Size(298, 27);
+            textBox6.TabIndex = 28;
             // 
             // label13
             // 
-            this.label13.AutoSize = true;
-            this.label13.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label13.ForeColor = System.Drawing.Color.White;
-            this.label13.Location = new System.Drawing.Point(304, 318);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(110, 25);
-            this.label13.TabIndex = 23;
-            this.label13.Text = "Weight (kg)";
+            label13.AutoSize = true;
+            label13.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label13.ForeColor = Color.White;
+            label13.Location = new Point(355, 367);
+            label13.Margin = new Padding(4, 0, 4, 0);
+            label13.Name = "label13";
+            label13.Size = new Size(108, 22);
+            label13.TabIndex = 23;
+            label13.Text = "Weight (kg)";
             // 
             // textBox3
             // 
-            this.textBox3.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox3.Location = new System.Drawing.Point(304, 344);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(256, 27);
-            this.textBox3.TabIndex = 22;
+            textBox3.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox3.Location = new Point(355, 397);
+            textBox3.Margin = new Padding(4, 3, 4, 3);
+            textBox3.Name = "textBox3";
+            textBox3.Size = new Size(298, 27);
+            textBox3.TabIndex = 22;
             // 
             // label12
             // 
-            this.label12.AutoSize = true;
-            this.label12.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label12.ForeColor = System.Drawing.Color.White;
-            this.label12.Location = new System.Drawing.Point(24, 318);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(111, 25);
-            this.label12.TabIndex = 21;
-            this.label12.Text = "Height (cm)";
+            label12.AutoSize = true;
+            label12.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label12.ForeColor = Color.White;
+            label12.Location = new Point(28, 367);
+            label12.Margin = new Padding(4, 0, 4, 0);
+            label12.Name = "label12";
+            label12.Size = new Size(109, 22);
+            label12.TabIndex = 21;
+            label12.Text = "Height (cm)";
             // 
             // textBox2
             // 
-            this.textBox2.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox2.Location = new System.Drawing.Point(24, 343);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(256, 27);
-            this.textBox2.TabIndex = 20;
+            textBox2.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox2.Location = new Point(28, 396);
+            textBox2.Margin = new Padding(4, 3, 4, 3);
+            textBox2.Name = "textBox2";
+            textBox2.Size = new Size(298, 27);
+            textBox2.TabIndex = 20;
             // 
             // label10
             // 
-            this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.ForeColor = System.Drawing.Color.White;
-            this.label10.Location = new System.Drawing.Point(760, 160);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(69, 25);
-            this.label10.TabIndex = 17;
-            this.label10.Text = "Course";
+            label10.AutoSize = true;
+            label10.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label10.ForeColor = Color.White;
+            label10.Location = new Point(887, 185);
+            label10.Margin = new Padding(4, 0, 4, 0);
+            label10.Name = "label10";
+            label10.Size = new Size(68, 22);
+            label10.TabIndex = 17;
+            label10.Text = "Course";
             // 
             // cbBoxCourse
             // 
-            this.cbBoxCourse.AutoCompleteCustomSource.AddRange(new string[] {
-            "Junior High School",
-            "Senior High School",
-            "Bachelor of Science in Computer Science (BSCS)",
-            "Bachelor of Science in Information Technology (BSIT)",
-            "Bachelor of Science in Computer Engineering (BSCpE)",
-            "Bachelor of Science in Business Administration (BSBA)",
-            "Bachelor of Science in Accounting Information System (BSAIS)",
-            "Bachelor of Science in Accountancy (BSA)",
-            "Bachelor of Science in Hospitality Management (BSHM)",
-            "Bachelor of Multimedia Arts (BMMA)",
-            "Bachelor of Science in Psychology (BSPSYCH)",
-            "Bachelor of Secondary Education Major in English",
-            "Bachelor of Elementary Education",
-            "Bachelor of Secondary Education Major in Mathematics (BSED)",
-            "Bachelor of Science in Tourism Management (BSTM)",
-            "Bachelor of Science in Criminology (BSCRIM)",
-            "2-yr. Associate in Computer Technology (ACT)",
-            "Data Collection and Annotation - Data Science-Artificial Intelligence (Level II)",
-            "AI Prompting for Automation (Level III)"});
-            this.cbBoxCourse.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cbBoxCourse.FormattingEnabled = true;
-            this.cbBoxCourse.Items.AddRange(new object[] {
-            "Junior High School",
-            "Senior High School",
-            "BS in Computer Science (BSCS)",
-            "BS in Information Technology (BSIT)",
-            "BS in Computer Engineering (BSCpE)",
-            "BS in Business Administration (BSBA)",
-            "BS in Accounting Information System (BSAIS)",
-            "BS  in Accountancy (BSA)",
-            "BS in Hospitality Management (BSHM)",
-            "B of Multimedia Arts (BMMA)",
-            "BS in Psychology (BSPSYCH)",
-            "Bachelor of Secondary Education Major in English",
-            "Bachelor of Elementary Education",
-            "Bachelor of Secondary Education Major in Mathematics (BSED)",
-            "BS in Tourism Management (BSTM)",
-            "BS in Criminology (BSCRIM)"});
-            this.cbBoxCourse.Location = new System.Drawing.Point(760, 184);
-            this.cbBoxCourse.Name = "cbBoxCourse";
-            this.cbBoxCourse.Size = new System.Drawing.Size(432, 33);
-            this.cbBoxCourse.TabIndex = 16;
+            cbBoxCourse.AutoCompleteCustomSource.AddRange(new string[] { "Junior High School", "Senior High School", "Bachelor of Science in Computer Science (BSCS)", "Bachelor of Science in Information Technology (BSIT)", "Bachelor of Science in Computer Engineering (BSCpE)", "Bachelor of Science in Business Administration (BSBA)", "Bachelor of Science in Accounting Information System (BSAIS)", "Bachelor of Science in Accountancy (BSA)", "Bachelor of Science in Hospitality Management (BSHM)", "Bachelor of Multimedia Arts (BMMA)", "Bachelor of Science in Psychology (BSPSYCH)", "Bachelor of Secondary Education Major in English", "Bachelor of Elementary Education", "Bachelor of Secondary Education Major in Mathematics (BSED)", "Bachelor of Science in Tourism Management (BSTM)", "Bachelor of Science in Criminology (BSCRIM)", "2-yr. Associate in Computer Technology (ACT)", "Data Collection and Annotation - Data Science-Artificial Intelligence (Level II)", "AI Prompting for Automation (Level III)" });
+            cbBoxCourse.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            cbBoxCourse.FormattingEnabled = true;
+            cbBoxCourse.Items.AddRange(new object[] { "Junior High School", "Senior High School", "BS in Computer Science (BSCS)", "BS in Information Technology (BSIT)", "BS in Computer Engineering (BSCpE)", "BS in Business Administration (BSBA)", "BS in Accounting Information System (BSAIS)", "BS  in Accountancy (BSA)", "BS in Hospitality Management (BSHM)", "B of Multimedia Arts (BMMA)", "BS in Psychology (BSPSYCH)", "Bachelor of Secondary Education Major in English", "Bachelor of Elementary Education", "Bachelor of Secondary Education Major in Mathematics (BSED)", "BS in Tourism Management (BSTM)", "BS in Criminology (BSCRIM)" });
+            cbBoxCourse.Location = new Point(887, 212);
+            cbBoxCourse.Margin = new Padding(4, 3, 4, 3);
+            cbBoxCourse.Name = "cbBoxCourse";
+            cbBoxCourse.Size = new Size(503, 30);
+            cbBoxCourse.TabIndex = 16;
             // 
             // label9
             // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.ForeColor = System.Drawing.Color.White;
-            this.label9.Location = new System.Drawing.Point(1215, 160);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(41, 25);
-            this.label9.TabIndex = 15;
-            this.label9.Text = "Sex";
+            label9.AutoSize = true;
+            label9.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label9.ForeColor = Color.White;
+            label9.Location = new Point(1418, 185);
+            label9.Margin = new Padding(4, 0, 4, 0);
+            label9.Name = "label9";
+            label9.Size = new Size(39, 22);
+            label9.TabIndex = 15;
+            label9.Text = "Sex";
             // 
             // radioButton2
             // 
-            this.radioButton2.AutoSize = true;
-            this.radioButton2.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.radioButton2.ForeColor = System.Drawing.Color.White;
-            this.radioButton2.Location = new System.Drawing.Point(1304, 184);
-            this.radioButton2.Name = "radioButton2";
-            this.radioButton2.Size = new System.Drawing.Size(92, 29);
-            this.radioButton2.TabIndex = 14;
-            this.radioButton2.TabStop = true;
-            this.radioButton2.Text = "Female";
-            this.radioButton2.UseVisualStyleBackColor = true;
+            radioButton2.AutoSize = true;
+            radioButton2.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButton2.ForeColor = Color.White;
+            radioButton2.Location = new Point(1521, 212);
+            radioButton2.Margin = new Padding(4, 3, 4, 3);
+            radioButton2.Name = "radioButton2";
+            radioButton2.Size = new Size(90, 26);
+            radioButton2.TabIndex = 14;
+            radioButton2.TabStop = true;
+            radioButton2.Text = "Female";
+            radioButton2.UseVisualStyleBackColor = true;
             // 
             // radioButton1
             // 
-            this.radioButton1.AutoSize = true;
-            this.radioButton1.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.radioButton1.ForeColor = System.Drawing.Color.White;
-            this.radioButton1.Location = new System.Drawing.Point(1223, 184);
-            this.radioButton1.Name = "radioButton1";
-            this.radioButton1.Size = new System.Drawing.Size(70, 29);
-            this.radioButton1.TabIndex = 13;
-            this.radioButton1.TabStop = true;
-            this.radioButton1.Text = "Male";
-            this.radioButton1.UseVisualStyleBackColor = true;
+            radioButton1.AutoSize = true;
+            radioButton1.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButton1.ForeColor = Color.White;
+            radioButton1.Location = new Point(1427, 212);
+            radioButton1.Margin = new Padding(4, 3, 4, 3);
+            radioButton1.Name = "radioButton1";
+            radioButton1.Size = new Size(68, 26);
+            radioButton1.TabIndex = 13;
+            radioButton1.TabStop = true;
+            radioButton1.Text = "Male";
+            radioButton1.UseVisualStyleBackColor = true;
             // 
             // label8
             // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.ForeColor = System.Drawing.Color.White;
-            this.label8.Location = new System.Drawing.Point(864, 80);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(118, 25);
-            this.label8.TabIndex = 12;
-            this.label8.Text = "Date of Birth";
+            label8.AutoSize = true;
+            label8.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label8.ForeColor = Color.White;
+            label8.Location = new Point(1008, 92);
+            label8.Margin = new Padding(4, 0, 4, 0);
+            label8.Name = "label8";
+            label8.Size = new Size(116, 22);
+            label8.TabIndex = 12;
+            label8.Text = "Date of Birth";
             // 
             // dateBirthday
             // 
-            this.dateBirthday.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateBirthday.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateBirthday.Location = new System.Drawing.Point(864, 104);
-            this.dateBirthday.Name = "dateBirthday";
-            this.dateBirthday.Size = new System.Drawing.Size(328, 27);
-            this.dateBirthday.TabIndex = 11;
+            dateBirthday.CalendarFont = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dateBirthday.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dateBirthday.Location = new Point(1008, 120);
+            dateBirthday.Margin = new Padding(4, 3, 4, 3);
+            dateBirthday.Name = "dateBirthday";
+            dateBirthday.Size = new Size(382, 27);
+            dateBirthday.TabIndex = 11;
             // 
             // label7
             // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.ForeColor = System.Drawing.Color.White;
-            this.label7.Location = new System.Drawing.Point(24, 157);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(178, 25);
-            this.label7.TabIndex = 10;
-            this.label7.Text = "Permanent Address";
+            label7.AutoSize = true;
+            label7.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label7.ForeColor = Color.White;
+            label7.Location = new Point(28, 181);
+            label7.Margin = new Padding(4, 0, 4, 0);
+            label7.Name = "label7";
+            label7.Size = new Size(176, 22);
+            label7.TabIndex = 10;
+            label7.Text = "Permanent Address";
             // 
             // txtAddress
             // 
-            this.txtAddress.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtAddress.Location = new System.Drawing.Point(24, 183);
-            this.txtAddress.Name = "txtAddress";
-            this.txtAddress.Size = new System.Drawing.Size(712, 27);
-            this.txtAddress.TabIndex = 9;
+            txtAddress.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtAddress.Location = new Point(28, 211);
+            txtAddress.Margin = new Padding(4, 3, 4, 3);
+            txtAddress.Name = "txtAddress";
+            txtAddress.Size = new Size(830, 27);
+            txtAddress.TabIndex = 9;
             // 
             // label5
             // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.White;
-            this.label5.Location = new System.Drawing.Point(581, 78);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(123, 25);
-            this.label5.TabIndex = 6;
-            this.label5.Text = "Middle Name";
+            label5.AutoSize = true;
+            label5.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.White;
+            label5.Location = new Point(678, 90);
+            label5.Margin = new Padding(4, 0, 4, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(121, 22);
+            label5.TabIndex = 6;
+            label5.Text = "Middle Name";
             // 
             // label4
             // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.White;
-            this.label4.Location = new System.Drawing.Point(304, 78);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(103, 25);
-            this.label4.TabIndex = 5;
-            this.label4.Text = "First Name";
+            label4.AutoSize = true;
+            label4.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.White;
+            label4.Location = new Point(355, 90);
+            label4.Margin = new Padding(4, 0, 4, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(101, 22);
+            label4.TabIndex = 5;
+            label4.Text = "First Name";
             // 
             // label3
             // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.White;
-            this.label3.Location = new System.Drawing.Point(22, 77);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(101, 25);
-            this.label3.TabIndex = 4;
-            this.label3.Text = "Last Name";
+            label3.AutoSize = true;
+            label3.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.White;
+            label3.Location = new Point(26, 89);
+            label3.Margin = new Padding(4, 0, 4, 0);
+            label3.Name = "label3";
+            label3.Size = new Size(99, 22);
+            label3.TabIndex = 4;
+            label3.Text = "Last Name";
             // 
             // txtMiddleName
             // 
-            this.txtMiddleName.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtMiddleName.Location = new System.Drawing.Point(584, 104);
-            this.txtMiddleName.Name = "txtMiddleName";
-            this.txtMiddleName.Size = new System.Drawing.Size(256, 27);
-            this.txtMiddleName.TabIndex = 3;
+            txtMiddleName.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtMiddleName.Location = new Point(681, 120);
+            txtMiddleName.Margin = new Padding(4, 3, 4, 3);
+            txtMiddleName.Name = "txtMiddleName";
+            txtMiddleName.Size = new Size(298, 27);
+            txtMiddleName.TabIndex = 3;
             // 
             // txtFirstName
             // 
-            this.txtFirstName.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtFirstName.Location = new System.Drawing.Point(304, 104);
-            this.txtFirstName.Name = "txtFirstName";
-            this.txtFirstName.Size = new System.Drawing.Size(256, 27);
-            this.txtFirstName.TabIndex = 2;
+            txtFirstName.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtFirstName.Location = new Point(355, 120);
+            txtFirstName.Margin = new Padding(4, 3, 4, 3);
+            txtFirstName.Name = "txtFirstName";
+            txtFirstName.Size = new Size(298, 27);
+            txtFirstName.TabIndex = 2;
             // 
             // txtLastName
             // 
-            this.txtLastName.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtLastName.Location = new System.Drawing.Point(24, 103);
-            this.txtLastName.Name = "txtLastName";
-            this.txtLastName.Size = new System.Drawing.Size(256, 27);
-            this.txtLastName.TabIndex = 1;
+            txtLastName.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtLastName.Location = new Point(28, 119);
+            txtLastName.Margin = new Padding(4, 3, 4, 3);
+            txtLastName.Name = "txtLastName";
+            txtLastName.Size = new Size(298, 27);
+            txtLastName.TabIndex = 1;
             // 
             // panel4
             // 
-            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.panel4.Controls.Add(this.label2);
-            this.panel4.Location = new System.Drawing.Point(0, 0);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(1416, 64);
-            this.panel4.TabIndex = 0;
+            panel4.BackColor = Color.FromArgb(6, 32, 43);
+            panel4.Controls.Add(label2);
+            panel4.Location = new Point(0, 0);
+            panel4.Margin = new Padding(4, 3, 4, 3);
+            panel4.Name = "panel4";
+            panel4.Size = new Size(1652, 74);
+            panel4.TabIndex = 0;
             // 
             // label2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Montserrat", 28F, System.Drawing.FontStyle.Bold);
-            this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(8, 4);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(444, 59);
-            this.label2.TabIndex = 0;
-            this.label2.Text = "Personal Information";
+            label2.AutoSize = true;
+            label2.Font = new Font("Montserrat", 28F, FontStyle.Bold);
+            label2.ForeColor = Color.White;
+            label2.Location = new Point(9, 5);
+            label2.Margin = new Padding(4, 0, 4, 0);
+            label2.Name = "label2";
+            label2.Size = new Size(441, 52);
+            label2.TabIndex = 0;
+            label2.Text = "Personal Information";
             // 
             // panel2
             // 
-            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(122)))), ((int)(((byte)(125)))));
-            this.panel2.Controls.Add(this.textBox18);
-            this.panel2.Controls.Add(this.label57);
-            this.panel2.Controls.Add(this.textBox4);
-            this.panel2.Controls.Add(this.label52);
-            this.panel2.Controls.Add(this.panel3);
-            this.panel2.Controls.Add(this.comboBox2);
-            this.panel2.Controls.Add(this.label50);
-            this.panel2.Controls.Add(this.radioButton5);
-            this.panel2.Controls.Add(this.radioButton6);
-            this.panel2.Controls.Add(this.label51);
-            this.panel2.Controls.Add(this.textBox17);
-            this.panel2.Controls.Add(this.label49);
-            this.panel2.Controls.Add(this.textBox16);
-            this.panel2.Controls.Add(this.label48);
-            this.panel2.Controls.Add(this.label40);
-            this.panel2.Controls.Add(this.textBox13);
-            this.panel2.Controls.Add(this.label41);
-            this.panel2.Controls.Add(this.textBox14);
-            this.panel2.Controls.Add(this.label44);
-            this.panel2.Controls.Add(this.textBox15);
-            this.panel2.Controls.Add(this.label46);
-            this.panel2.Controls.Add(this.label42);
-            this.panel2.Controls.Add(this.textBox5);
-            this.panel2.Controls.Add(this.label43);
-            this.panel2.Controls.Add(this.textBox11);
-            this.panel2.Controls.Add(this.label45);
-            this.panel2.Controls.Add(this.textBox12);
-            this.panel2.Controls.Add(this.label39);
-            this.panel2.Controls.Add(this.label22);
-            this.panel2.Controls.Add(this.textBox10);
-            this.panel2.Controls.Add(this.tableLayoutPanel2);
-            this.panel2.Controls.Add(this.label23);
-            this.panel2.Controls.Add(this.label21);
-            this.panel2.Controls.Add(this.textBox9);
-            this.panel2.Controls.Add(this.tableLayoutPanel1);
-            this.panel2.Controls.Add(this.label20);
-            this.panel2.Controls.Add(this.panel5);
-            this.panel2.Location = new System.Drawing.Point(3, 406);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1413, 1209);
-            this.panel2.TabIndex = 1;
-            // 
-            // panel3
-            // 
-            this.panel3.Controls.Add(this.radioButton3);
-            this.panel3.Controls.Add(this.radioButton4);
-            this.panel3.Controls.Add(this.label47);
-            this.panel3.Location = new System.Drawing.Point(24, 1028);
-            this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(240, 72);
-            this.panel3.TabIndex = 73;
-            // 
-            // radioButton3
-            // 
-            this.radioButton3.AutoSize = true;
-            this.radioButton3.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.radioButton3.ForeColor = System.Drawing.Color.White;
-            this.radioButton3.Location = new System.Drawing.Point(120, 40);
-            this.radioButton3.Name = "radioButton3";
-            this.radioButton3.Size = new System.Drawing.Size(53, 29);
-            this.radioButton3.TabIndex = 61;
-            this.radioButton3.TabStop = true;
-            this.radioButton3.Text = "No";
-            this.radioButton3.UseVisualStyleBackColor = true;
-            // 
-            // radioButton4
-            // 
-            this.radioButton4.AutoSize = true;
-            this.radioButton4.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.radioButton4.ForeColor = System.Drawing.Color.White;
-            this.radioButton4.Location = new System.Drawing.Point(24, 40);
-            this.radioButton4.Name = "radioButton4";
-            this.radioButton4.Size = new System.Drawing.Size(58, 29);
-            this.radioButton4.TabIndex = 60;
-            this.radioButton4.TabStop = true;
-            this.radioButton4.Text = "Yes";
-            this.radioButton4.UseVisualStyleBackColor = true;
-            // 
-            // label47
-            // 
-            this.label47.AutoSize = true;
-            this.label47.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label47.ForeColor = System.Drawing.Color.White;
-            this.label47.Location = new System.Drawing.Point(0, 8);
-            this.label47.Name = "label47";
-            this.label47.Size = new System.Drawing.Size(225, 25);
-            this.label47.TabIndex = 59;
-            this.label47.Text = "Do you smoke cigarettes?";
-            // 
-            // comboBox2
-            // 
-            this.comboBox2.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(576, 1100);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(176, 33);
-            this.comboBox2.TabIndex = 72;
-            // 
-            // label50
-            // 
-            this.label50.AutoSize = true;
-            this.label50.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label50.ForeColor = System.Drawing.Color.White;
-            this.label50.Location = new System.Drawing.Point(264, 1108);
-            this.label50.Name = "label50";
-            this.label50.Size = new System.Drawing.Size(302, 25);
-            this.label50.TabIndex = 69;
-            this.label50.Text = "If yes, how how often do you drink?";
-            // 
-            // radioButton5
-            // 
-            this.radioButton5.AutoSize = true;
-            this.radioButton5.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.radioButton5.ForeColor = System.Drawing.Color.White;
-            this.radioButton5.Location = new System.Drawing.Point(144, 1164);
-            this.radioButton5.Name = "radioButton5";
-            this.radioButton5.Size = new System.Drawing.Size(53, 29);
-            this.radioButton5.TabIndex = 68;
-            this.radioButton5.TabStop = true;
-            this.radioButton5.Text = "No";
-            this.radioButton5.UseVisualStyleBackColor = true;
-            // 
-            // radioButton6
-            // 
-            this.radioButton6.AutoSize = true;
-            this.radioButton6.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.radioButton6.ForeColor = System.Drawing.Color.White;
-            this.radioButton6.Location = new System.Drawing.Point(48, 1164);
-            this.radioButton6.Name = "radioButton6";
-            this.radioButton6.Size = new System.Drawing.Size(58, 29);
-            this.radioButton6.TabIndex = 67;
-            this.radioButton6.TabStop = true;
-            this.radioButton6.Text = "Yes";
-            this.radioButton6.UseVisualStyleBackColor = true;
-            // 
-            // label51
-            // 
-            this.label51.AutoSize = true;
-            this.label51.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label51.ForeColor = System.Drawing.Color.White;
-            this.label51.Location = new System.Drawing.Point(24, 1108);
-            this.label51.Name = "label51";
-            this.label51.Size = new System.Drawing.Size(206, 50);
-            this.label51.TabIndex = 66;
-            this.label51.Text = "Do you drink alchoholic\r\nbeverages?";
-            // 
-            // textBox17
-            // 
-            this.textBox17.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox17.Location = new System.Drawing.Point(1120, 1036);
-            this.textBox17.Name = "textBox17";
-            this.textBox17.Size = new System.Drawing.Size(264, 27);
-            this.textBox17.TabIndex = 65;
-            // 
-            // label49
-            // 
-            this.label49.AutoSize = true;
-            this.label49.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label49.ForeColor = System.Drawing.Color.White;
-            this.label49.Location = new System.Drawing.Point(808, 1036);
-            this.label49.Name = "label49";
-            this.label49.Size = new System.Drawing.Size(306, 25);
-            this.label49.TabIndex = 64;
-            this.label49.Text = "How many years have you smoked?";
-            // 
-            // textBox16
-            // 
-            this.textBox16.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox16.Location = new System.Drawing.Point(576, 1036);
-            this.textBox16.Name = "textBox16";
-            this.textBox16.Size = new System.Drawing.Size(176, 27);
-            this.textBox16.TabIndex = 63;
-            // 
-            // label48
-            // 
-            this.label48.AutoSize = true;
-            this.label48.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label48.ForeColor = System.Drawing.Color.White;
-            this.label48.Location = new System.Drawing.Point(264, 1036);
-            this.label48.Name = "label48";
-            this.label48.Size = new System.Drawing.Size(275, 25);
-            this.label48.TabIndex = 62;
-            this.label48.Text = "If yes, how many sticks per day?";
-            // 
-            // label40
-            // 
-            this.label40.AutoSize = true;
-            this.label40.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label40.ForeColor = System.Drawing.Color.White;
-            this.label40.Location = new System.Drawing.Point(922, 862);
-            this.label40.Name = "label40";
-            this.label40.Size = new System.Drawing.Size(81, 25);
-            this.label40.TabIndex = 58;
-            this.label40.Text = "Hospital";
-            // 
-            // textBox13
-            // 
-            this.textBox13.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox13.Location = new System.Drawing.Point(920, 888);
-            this.textBox13.Name = "textBox13";
-            this.textBox13.Size = new System.Drawing.Size(464, 27);
-            this.textBox13.TabIndex = 57;
-            // 
-            // label41
-            // 
-            this.label41.AutoSize = true;
-            this.label41.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label41.ForeColor = System.Drawing.Color.White;
-            this.label41.Location = new System.Drawing.Point(776, 862);
-            this.label41.Name = "label41";
-            this.label41.Size = new System.Drawing.Size(49, 25);
-            this.label41.TabIndex = 56;
-            this.label41.Text = "Year";
-            // 
-            // textBox14
-            // 
-            this.textBox14.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox14.Location = new System.Drawing.Point(776, 888);
-            this.textBox14.Name = "textBox14";
-            this.textBox14.Size = new System.Drawing.Size(122, 27);
-            this.textBox14.TabIndex = 55;
-            // 
-            // label44
-            // 
-            this.label44.AutoSize = true;
-            this.label44.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label44.ForeColor = System.Drawing.Color.White;
-            this.label44.Location = new System.Drawing.Point(31, 862);
-            this.label44.Name = "label44";
-            this.label44.Size = new System.Drawing.Size(181, 25);
-            this.label44.TabIndex = 54;
-            this.label44.Text = "Reason Hospitalized";
-            // 
-            // textBox15
-            // 
-            this.textBox15.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox15.Location = new System.Drawing.Point(32, 888);
-            this.textBox15.Name = "textBox15";
-            this.textBox15.Size = new System.Drawing.Size(720, 27);
-            this.textBox15.TabIndex = 53;
-            // 
-            // label46
-            // 
-            this.label46.AutoSize = true;
-            this.label46.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label46.ForeColor = System.Drawing.Color.White;
-            this.label46.Location = new System.Drawing.Point(24, 832);
-            this.label46.Name = "label46";
-            this.label46.Size = new System.Drawing.Size(293, 25);
-            this.label46.TabIndex = 52;
-            this.label46.Text = "List all operations you underwent:";
-            // 
-            // label42
-            // 
-            this.label42.AutoSize = true;
-            this.label42.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label42.ForeColor = System.Drawing.Color.White;
-            this.label42.Location = new System.Drawing.Point(922, 750);
-            this.label42.Name = "label42";
-            this.label42.Size = new System.Drawing.Size(81, 25);
-            this.label42.TabIndex = 51;
-            this.label42.Text = "Hospital";
-            // 
-            // textBox5
-            // 
-            this.textBox5.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox5.Location = new System.Drawing.Point(920, 776);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(464, 27);
-            this.textBox5.TabIndex = 50;
-            // 
-            // label43
-            // 
-            this.label43.AutoSize = true;
-            this.label43.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label43.ForeColor = System.Drawing.Color.White;
-            this.label43.Location = new System.Drawing.Point(776, 750);
-            this.label43.Name = "label43";
-            this.label43.Size = new System.Drawing.Size(49, 25);
-            this.label43.TabIndex = 49;
-            this.label43.Text = "Year";
-            // 
-            // textBox11
-            // 
-            this.textBox11.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox11.Location = new System.Drawing.Point(776, 776);
-            this.textBox11.Name = "textBox11";
-            this.textBox11.Size = new System.Drawing.Size(122, 27);
-            this.textBox11.TabIndex = 48;
-            // 
-            // label45
-            // 
-            this.label45.AutoSize = true;
-            this.label45.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label45.ForeColor = System.Drawing.Color.White;
-            this.label45.Location = new System.Drawing.Point(32, 749);
-            this.label45.Name = "label45";
-            this.label45.Size = new System.Drawing.Size(181, 25);
-            this.label45.TabIndex = 46;
-            this.label45.Text = "Reason Hospitalized";
-            // 
-            // textBox12
-            // 
-            this.textBox12.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox12.Location = new System.Drawing.Point(33, 775);
-            this.textBox12.Name = "textBox12";
-            this.textBox12.Size = new System.Drawing.Size(719, 27);
-            this.textBox12.TabIndex = 45;
-            // 
-            // label39
-            // 
-            this.label39.AutoSize = true;
-            this.label39.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label39.ForeColor = System.Drawing.Color.White;
-            this.label39.Location = new System.Drawing.Point(24, 720);
-            this.label39.Name = "label39";
-            this.label39.Size = new System.Drawing.Size(735, 25);
-            this.label39.TabIndex = 38;
-            this.label39.Text = "List all the times you have been admitted to a hospital overnight (except for chi" +
-    "ldbirth):";
-            // 
-            // label22
-            // 
-            this.label22.AutoSize = true;
-            this.label22.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label22.ForeColor = System.Drawing.Color.White;
-            this.label22.Location = new System.Drawing.Point(32, 632);
-            this.label22.Name = "label22";
-            this.label22.Size = new System.Drawing.Size(391, 25);
-            this.label22.TabIndex = 37;
-            this.label22.Text = "Other serious illnesses not included in the list:";
-            // 
-            // textBox10
-            // 
-            this.textBox10.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox10.Location = new System.Drawing.Point(32, 660);
-            this.textBox10.Name = "textBox10";
-            this.textBox10.Size = new System.Drawing.Size(733, 27);
-            this.textBox10.TabIndex = 36;
-            // 
-            // tableLayoutPanel2
-            // 
-            this.tableLayoutPanel2.ColumnCount = 3;
-            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
-            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33334F));
-            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33334F));
-            this.tableLayoutPanel2.Controls.Add(this.checkBox27, 2, 4);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox25, 0, 4);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox13, 2, 3);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox15, 0, 3);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox16, 2, 2);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox18, 0, 2);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox19, 2, 1);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox20, 1, 1);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox21, 0, 1);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox22, 2, 0);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox23, 1, 0);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox24, 0, 0);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox17, 1, 3);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox26, 1, 4);
-            this.tableLayoutPanel2.Controls.Add(this.checkBox14, 1, 2);
-            this.tableLayoutPanel2.Location = new System.Drawing.Point(24, 432);
-            this.tableLayoutPanel2.Name = "tableLayoutPanel2";
-            this.tableLayoutPanel2.RowCount = 5;
-            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 20F));
-            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 20F));
-            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 20F));
-            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 20F));
-            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 20F));
-            this.tableLayoutPanel2.Size = new System.Drawing.Size(1360, 188);
-            this.tableLayoutPanel2.TabIndex = 35;
-            // 
-            // checkBox27
-            // 
-            this.checkBox27.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox27.AutoSize = true;
-            this.checkBox27.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox27.ForeColor = System.Drawing.Color.White;
-            this.checkBox27.Location = new System.Drawing.Point(909, 156);
-            this.checkBox27.Name = "checkBox27";
-            this.checkBox27.Size = new System.Drawing.Size(75, 29);
-            this.checkBox27.TabIndex = 46;
-            this.checkBox27.Text = "Ulcer";
-            this.checkBox27.UseVisualStyleBackColor = true;
-            // 
-            // checkBox25
-            // 
-            this.checkBox25.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox25.AutoSize = true;
-            this.checkBox25.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox25.ForeColor = System.Drawing.Color.White;
-            this.checkBox25.Location = new System.Drawing.Point(3, 156);
-            this.checkBox25.Name = "checkBox25";
-            this.checkBox25.Size = new System.Drawing.Size(105, 29);
-            this.checkBox25.TabIndex = 44;
-            this.checkBox25.Text = "Diabetes";
-            this.checkBox25.UseVisualStyleBackColor = true;
-            // 
-            // checkBox13
-            // 
-            this.checkBox13.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox13.AutoSize = true;
-            this.checkBox13.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox13.ForeColor = System.Drawing.Color.White;
-            this.checkBox13.Location = new System.Drawing.Point(909, 116);
-            this.checkBox13.Name = "checkBox13";
-            this.checkBox13.Size = new System.Drawing.Size(136, 29);
-            this.checkBox13.TabIndex = 43;
-            this.checkBox13.Text = "Tuberculosis";
-            this.checkBox13.UseVisualStyleBackColor = true;
-            // 
-            // checkBox15
-            // 
-            this.checkBox15.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox15.AutoSize = true;
-            this.checkBox15.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox15.ForeColor = System.Drawing.Color.White;
-            this.checkBox15.Location = new System.Drawing.Point(3, 116);
-            this.checkBox15.Name = "checkBox15";
-            this.checkBox15.Size = new System.Drawing.Size(89, 29);
-            this.checkBox15.TabIndex = 41;
-            this.checkBox15.Text = "Cancer";
-            this.checkBox15.UseVisualStyleBackColor = true;
-            // 
-            // checkBox16
-            // 
-            this.checkBox16.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox16.AutoSize = true;
-            this.checkBox16.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox16.ForeColor = System.Drawing.Color.White;
-            this.checkBox16.Location = new System.Drawing.Point(909, 79);
-            this.checkBox16.Name = "checkBox16";
-            this.checkBox16.Size = new System.Drawing.Size(85, 29);
-            this.checkBox16.TabIndex = 40;
-            this.checkBox16.Text = "Stroke";
-            this.checkBox16.UseVisualStyleBackColor = true;
-            // 
-            // checkBox18
-            // 
-            this.checkBox18.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox18.AutoSize = true;
-            this.checkBox18.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox18.ForeColor = System.Drawing.Color.White;
-            this.checkBox18.Location = new System.Drawing.Point(3, 79);
-            this.checkBox18.Name = "checkBox18";
-            this.checkBox18.Size = new System.Drawing.Size(204, 29);
-            this.checkBox18.TabIndex = 38;
-            this.checkBox18.Text = "Bleeding Tendencies";
-            this.checkBox18.UseVisualStyleBackColor = true;
-            // 
-            // checkBox19
-            // 
-            this.checkBox19.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox19.AutoSize = true;
-            this.checkBox19.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox19.ForeColor = System.Drawing.Color.White;
-            this.checkBox19.Location = new System.Drawing.Point(909, 42);
-            this.checkBox19.Name = "checkBox19";
-            this.checkBox19.Size = new System.Drawing.Size(101, 29);
-            this.checkBox19.TabIndex = 37;
-            this.checkBox19.Text = "Seizures";
-            this.checkBox19.UseVisualStyleBackColor = true;
-            // 
-            // checkBox20
-            // 
-            this.checkBox20.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox20.AutoSize = true;
-            this.checkBox20.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox20.ForeColor = System.Drawing.Color.White;
-            this.checkBox20.Location = new System.Drawing.Point(456, 42);
-            this.checkBox20.Name = "checkBox20";
-            this.checkBox20.Size = new System.Drawing.Size(198, 29);
-            this.checkBox20.TabIndex = 36;
-            this.checkBox20.Text = "Eye Related Disease";
-            this.checkBox20.UseVisualStyleBackColor = true;
-            // 
-            // checkBox21
-            // 
-            this.checkBox21.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox21.AutoSize = true;
-            this.checkBox21.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox21.ForeColor = System.Drawing.Color.White;
-            this.checkBox21.Location = new System.Drawing.Point(3, 42);
-            this.checkBox21.Name = "checkBox21";
-            this.checkBox21.Size = new System.Drawing.Size(96, 29);
-            this.checkBox21.TabIndex = 35;
-            this.checkBox21.Text = "Anemia";
-            this.checkBox21.UseVisualStyleBackColor = true;
-            // 
-            // checkBox22
-            // 
-            this.checkBox22.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox22.AutoSize = true;
-            this.checkBox22.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox22.ForeColor = System.Drawing.Color.White;
-            this.checkBox22.Location = new System.Drawing.Point(909, 5);
-            this.checkBox22.Name = "checkBox22";
-            this.checkBox22.Size = new System.Drawing.Size(145, 29);
-            this.checkBox22.TabIndex = 34;
-            this.checkBox22.Text = "Mental Illness";
-            this.checkBox22.UseVisualStyleBackColor = true;
-            // 
-            // checkBox23
-            // 
-            this.checkBox23.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox23.AutoSize = true;
-            this.checkBox23.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox23.ForeColor = System.Drawing.Color.White;
-            this.checkBox23.Location = new System.Drawing.Point(456, 5);
-            this.checkBox23.Name = "checkBox23";
-            this.checkBox23.Size = new System.Drawing.Size(135, 29);
-            this.checkBox23.TabIndex = 33;
-            this.checkBox23.Text = "Emphysema";
-            this.checkBox23.UseVisualStyleBackColor = true;
-            // 
-            // checkBox24
-            // 
-            this.checkBox24.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox24.AutoSize = true;
-            this.checkBox24.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox24.ForeColor = System.Drawing.Color.White;
-            this.checkBox24.Location = new System.Drawing.Point(3, 5);
-            this.checkBox24.Name = "checkBox24";
-            this.checkBox24.Size = new System.Drawing.Size(96, 29);
-            this.checkBox24.TabIndex = 32;
-            this.checkBox24.Text = "Asthma";
-            this.checkBox24.UseVisualStyleBackColor = true;
-            // 
-            // checkBox17
-            // 
-            this.checkBox17.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox17.AutoSize = true;
-            this.checkBox17.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox17.ForeColor = System.Drawing.Color.White;
-            this.checkBox17.Location = new System.Drawing.Point(456, 116);
-            this.checkBox17.Name = "checkBox17";
-            this.checkBox17.Size = new System.Drawing.Size(146, 29);
-            this.checkBox17.TabIndex = 39;
-            this.checkBox17.Text = "Heart Disease";
-            this.checkBox17.UseVisualStyleBackColor = true;
-            // 
-            // checkBox26
-            // 
-            this.checkBox26.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox26.AutoSize = true;
-            this.checkBox26.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox26.ForeColor = System.Drawing.Color.White;
-            this.checkBox26.Location = new System.Drawing.Point(456, 156);
-            this.checkBox26.Name = "checkBox26";
-            this.checkBox26.Size = new System.Drawing.Size(157, 29);
-            this.checkBox26.TabIndex = 45;
-            this.checkBox26.Text = "Kidney Disease";
-            this.checkBox26.UseVisualStyleBackColor = true;
-            // 
-            // checkBox14
-            // 
-            this.checkBox14.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox14.AutoSize = true;
-            this.checkBox14.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox14.ForeColor = System.Drawing.Color.White;
-            this.checkBox14.Location = new System.Drawing.Point(456, 79);
-            this.checkBox14.Name = "checkBox14";
-            this.checkBox14.Size = new System.Drawing.Size(249, 29);
-            this.checkBox14.TabIndex = 42;
-            this.checkBox14.Text = "High / Low Blood Pressure";
-            this.checkBox14.UseVisualStyleBackColor = true;
-            // 
-            // label23
-            // 
-            this.label23.AutoSize = true;
-            this.label23.Font = new System.Drawing.Font("Montserrat SemiBold", 14F, System.Drawing.FontStyle.Bold);
-            this.label23.ForeColor = System.Drawing.Color.White;
-            this.label23.Location = new System.Drawing.Point(24, 400);
-            this.label23.Name = "label23";
-            this.label23.Size = new System.Drawing.Size(1286, 30);
-            this.label23.TabIndex = 34;
-            this.label23.Text = "Please check the box if any of your relatives (parents, siblings, grandparents, c" +
-    "hildren) have had any of the conditions listed below:";
-            // 
-            // label21
-            // 
-            this.label21.AutoSize = true;
-            this.label21.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label21.ForeColor = System.Drawing.Color.White;
-            this.label21.Location = new System.Drawing.Point(32, 298);
-            this.label21.Name = "label21";
-            this.label21.Size = new System.Drawing.Size(391, 25);
-            this.label21.TabIndex = 33;
-            this.label21.Text = "Other serious illnesses not included in the list:";
-            // 
-            // textBox9
-            // 
-            this.textBox9.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox9.Location = new System.Drawing.Point(32, 324);
-            this.textBox9.Name = "textBox9";
-            this.textBox9.Size = new System.Drawing.Size(733, 27);
-            this.textBox9.TabIndex = 32;
-            // 
-            // tableLayoutPanel1
-            // 
-            this.tableLayoutPanel1.ColumnCount = 3;
-            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
-            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33334F));
-            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33334F));
-            this.tableLayoutPanel1.Controls.Add(this.checkBox12, 2, 3);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox11, 1, 3);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox10, 0, 3);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox9, 2, 2);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox8, 1, 2);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox7, 0, 2);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox6, 2, 1);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox5, 1, 1);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox4, 0, 1);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox3, 2, 0);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox2, 1, 0);
-            this.tableLayoutPanel1.Controls.Add(this.checkBox1, 0, 0);
-            this.tableLayoutPanel1.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tableLayoutPanel1.Location = new System.Drawing.Point(24, 112);
-            this.tableLayoutPanel1.Name = "tableLayoutPanel1";
-            this.tableLayoutPanel1.RowCount = 4;
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 25F));
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 22.51656F));
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 26.49007F));
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 25F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(1360, 151);
-            this.tableLayoutPanel1.TabIndex = 31;
-            // 
-            // checkBox12
-            // 
-            this.checkBox12.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox12.AutoSize = true;
-            this.checkBox12.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox12.ForeColor = System.Drawing.Color.White;
-            this.checkBox12.Location = new System.Drawing.Point(909, 119);
-            this.checkBox12.Name = "checkBox12";
-            this.checkBox12.Size = new System.Drawing.Size(98, 29);
-            this.checkBox12.TabIndex = 43;
-            this.checkBox12.Text = "Typhoid";
-            this.checkBox12.UseVisualStyleBackColor = true;
-            // 
-            // checkBox11
-            // 
-            this.checkBox11.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox11.AutoSize = true;
-            this.checkBox11.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox11.ForeColor = System.Drawing.Color.White;
-            this.checkBox11.Location = new System.Drawing.Point(456, 119);
-            this.checkBox11.Name = "checkBox11";
-            this.checkBox11.Size = new System.Drawing.Size(249, 29);
-            this.checkBox11.TabIndex = 42;
-            this.checkBox11.Text = "High / Low Blood Pressure";
-            this.checkBox11.UseVisualStyleBackColor = true;
-            // 
-            // checkBox10
-            // 
-            this.checkBox10.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox10.AutoSize = true;
-            this.checkBox10.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox10.ForeColor = System.Drawing.Color.White;
-            this.checkBox10.Location = new System.Drawing.Point(3, 119);
-            this.checkBox10.Name = "checkBox10";
-            this.checkBox10.Size = new System.Drawing.Size(128, 29);
-            this.checkBox10.TabIndex = 41;
-            this.checkBox10.Text = "Chickenpox";
-            this.checkBox10.UseVisualStyleBackColor = true;
-            // 
-            // checkBox9
-            // 
-            this.checkBox9.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox9.AutoSize = true;
-            this.checkBox9.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox9.ForeColor = System.Drawing.Color.White;
-            this.checkBox9.Location = new System.Drawing.Point(909, 80);
-            this.checkBox9.Name = "checkBox9";
-            this.checkBox9.Size = new System.Drawing.Size(59, 29);
-            this.checkBox9.TabIndex = 40;
-            this.checkBox9.Text = "UTI";
-            this.checkBox9.UseVisualStyleBackColor = true;
-            // 
-            // checkBox8
-            // 
-            this.checkBox8.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox8.AutoSize = true;
-            this.checkBox8.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox8.ForeColor = System.Drawing.Color.White;
-            this.checkBox8.Location = new System.Drawing.Point(456, 80);
-            this.checkBox8.Name = "checkBox8";
-            this.checkBox8.Size = new System.Drawing.Size(146, 29);
-            this.checkBox8.TabIndex = 39;
-            this.checkBox8.Text = "Heart Disease";
-            this.checkBox8.UseVisualStyleBackColor = true;
-            // 
-            // checkBox7
-            // 
-            this.checkBox7.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox7.AutoSize = true;
-            this.checkBox7.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox7.ForeColor = System.Drawing.Color.White;
-            this.checkBox7.Location = new System.Drawing.Point(3, 80);
-            this.checkBox7.Name = "checkBox7";
-            this.checkBox7.Size = new System.Drawing.Size(99, 29);
-            this.checkBox7.TabIndex = 38;
-            this.checkBox7.Text = "Covid-19";
-            this.checkBox7.UseVisualStyleBackColor = true;
-            // 
-            // checkBox6
-            // 
-            this.checkBox6.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox6.AutoSize = true;
-            this.checkBox6.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox6.ForeColor = System.Drawing.Color.White;
-            this.checkBox6.Location = new System.Drawing.Point(909, 41);
-            this.checkBox6.Name = "checkBox6";
-            this.checkBox6.Size = new System.Drawing.Size(101, 28);
-            this.checkBox6.TabIndex = 37;
-            this.checkBox6.Text = "Seizures";
-            this.checkBox6.UseVisualStyleBackColor = true;
-            // 
-            // checkBox5
-            // 
-            this.checkBox5.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox5.AutoSize = true;
-            this.checkBox5.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox5.ForeColor = System.Drawing.Color.White;
-            this.checkBox5.Location = new System.Drawing.Point(456, 41);
-            this.checkBox5.Name = "checkBox5";
-            this.checkBox5.Size = new System.Drawing.Size(221, 28);
-            this.checkBox5.TabIndex = 36;
-            this.checkBox5.Text = "Goiter, Thyroid Disease";
-            this.checkBox5.UseVisualStyleBackColor = true;
-            // 
-            // checkBox4
-            // 
-            this.checkBox4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox4.AutoSize = true;
-            this.checkBox4.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox4.ForeColor = System.Drawing.Color.White;
-            this.checkBox4.Location = new System.Drawing.Point(3, 41);
-            this.checkBox4.Name = "checkBox4";
-            this.checkBox4.Size = new System.Drawing.Size(104, 28);
-            this.checkBox4.TabIndex = 35;
-            this.checkBox4.Text = "Allergies";
-            this.checkBox4.UseVisualStyleBackColor = true;
-            // 
-            // checkBox3
-            // 
-            this.checkBox3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox3.AutoSize = true;
-            this.checkBox3.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox3.ForeColor = System.Drawing.Color.White;
-            this.checkBox3.Location = new System.Drawing.Point(909, 6);
-            this.checkBox3.Name = "checkBox3";
-            this.checkBox3.Size = new System.Drawing.Size(75, 29);
-            this.checkBox3.TabIndex = 34;
-            this.checkBox3.Text = "Ulcer";
-            this.checkBox3.UseVisualStyleBackColor = true;
-            // 
-            // checkBox2
-            // 
-            this.checkBox2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox2.AutoSize = true;
-            this.checkBox2.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox2.ForeColor = System.Drawing.Color.White;
-            this.checkBox2.Location = new System.Drawing.Point(456, 6);
-            this.checkBox2.Name = "checkBox2";
-            this.checkBox2.Size = new System.Drawing.Size(105, 29);
-            this.checkBox2.TabIndex = 33;
-            this.checkBox2.Text = "Diabetes";
-            this.checkBox2.UseVisualStyleBackColor = true;
-            // 
-            // checkBox1
-            // 
-            this.checkBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.checkBox1.AutoSize = true;
-            this.checkBox1.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.checkBox1.ForeColor = System.Drawing.Color.White;
-            this.checkBox1.Location = new System.Drawing.Point(3, 6);
-            this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(96, 29);
-            this.checkBox1.TabIndex = 32;
-            this.checkBox1.Text = "Asthma";
-            this.checkBox1.UseVisualStyleBackColor = true;
-            // 
-            // label20
-            // 
-            this.label20.AutoSize = true;
-            this.label20.Font = new System.Drawing.Font("Montserrat", 14F, System.Drawing.FontStyle.Bold);
-            this.label20.ForeColor = System.Drawing.Color.White;
-            this.label20.Location = new System.Drawing.Point(24, 80);
-            this.label20.Name = "label20";
-            this.label20.Size = new System.Drawing.Size(701, 30);
-            this.label20.TabIndex = 30;
-            this.label20.Text = "Please check the box if you have had any of the illnesses listed below:";
-            // 
-            // panel5
-            // 
-            this.panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.panel5.Controls.Add(this.label19);
-            this.panel5.Location = new System.Drawing.Point(0, 0);
-            this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(1416, 64);
-            this.panel5.TabIndex = 1;
-            // 
-            // label19
-            // 
-            this.label19.AutoSize = true;
-            this.label19.Font = new System.Drawing.Font("Montserrat", 28F, System.Drawing.FontStyle.Bold);
-            this.label19.ForeColor = System.Drawing.Color.White;
-            this.label19.Location = new System.Drawing.Point(8, 4);
-            this.label19.Name = "label19";
-            this.label19.Size = new System.Drawing.Size(331, 59);
-            this.label19.TabIndex = 0;
-            this.label19.Text = "Medical History";
-            // 
-            // label52
-            // 
-            this.label52.AutoSize = true;
-            this.label52.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label52.ForeColor = System.Drawing.Color.White;
-            this.label52.Location = new System.Drawing.Point(24, 945);
-            this.label52.Name = "label52";
-            this.label52.Size = new System.Drawing.Size(389, 25);
-            this.label52.TabIndex = 74;
-            this.label52.Text = "List the medication/s you are currently taking\r\n";
-            // 
-            // textBox4
-            // 
-            this.textBox4.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox4.Location = new System.Drawing.Point(31, 976);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(661, 27);
-            this.textBox4.TabIndex = 75;
+            panel2.BackColor = Color.FromArgb(7, 122, 125);
+            panel2.Controls.Add(textBox18);
+            panel2.Controls.Add(label57);
+            panel2.Controls.Add(textBox4);
+            panel2.Controls.Add(label52);
+            panel2.Controls.Add(panel3);
+            panel2.Controls.Add(comboBox2);
+            panel2.Controls.Add(label50);
+            panel2.Controls.Add(radioButton5);
+            panel2.Controls.Add(radioButton6);
+            panel2.Controls.Add(label51);
+            panel2.Controls.Add(textBox17);
+            panel2.Controls.Add(label49);
+            panel2.Controls.Add(textBox16);
+            panel2.Controls.Add(label48);
+            panel2.Controls.Add(label40);
+            panel2.Controls.Add(textBox13);
+            panel2.Controls.Add(label41);
+            panel2.Controls.Add(textBox14);
+            panel2.Controls.Add(label44);
+            panel2.Controls.Add(textBox15);
+            panel2.Controls.Add(label46);
+            panel2.Controls.Add(label42);
+            panel2.Controls.Add(textBox5);
+            panel2.Controls.Add(label43);
+            panel2.Controls.Add(textBox11);
+            panel2.Controls.Add(label45);
+            panel2.Controls.Add(textBox12);
+            panel2.Controls.Add(label39);
+            panel2.Controls.Add(label22);
+            panel2.Controls.Add(textBox10);
+            panel2.Controls.Add(tableLayoutPanel2);
+            panel2.Controls.Add(label23);
+            panel2.Controls.Add(label21);
+            panel2.Controls.Add(textBox9);
+            panel2.Controls.Add(tableLayoutPanel1);
+            panel2.Controls.Add(label20);
+            panel2.Controls.Add(panel5);
+            panel2.Location = new Point(4, 467);
+            panel2.Margin = new Padding(4, 3, 4, 3);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(1648, 1395);
+            panel2.TabIndex = 1;
             // 
             // textBox18
             // 
-            this.textBox18.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox18.Location = new System.Drawing.Point(720, 977);
-            this.textBox18.Name = "textBox18";
-            this.textBox18.Size = new System.Drawing.Size(664, 27);
-            this.textBox18.TabIndex = 77;
+            textBox18.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox18.Location = new Point(840, 1127);
+            textBox18.Margin = new Padding(4, 3, 4, 3);
+            textBox18.Name = "textBox18";
+            textBox18.Size = new Size(774, 27);
+            textBox18.TabIndex = 77;
             // 
             // label57
             // 
-            this.label57.AutoSize = true;
-            this.label57.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label57.ForeColor = System.Drawing.Color.White;
-            this.label57.Location = new System.Drawing.Point(713, 946);
-            this.label57.Name = "label57";
-            this.label57.Size = new System.Drawing.Size(438, 25);
-            this.label57.TabIndex = 76;
-            this.label57.Text = "List allergies you have to drugs, food, or other items\r\n";
+            label57.AutoSize = true;
+            label57.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label57.ForeColor = Color.White;
+            label57.Location = new Point(832, 1092);
+            label57.Margin = new Padding(4, 0, 4, 0);
+            label57.Name = "label57";
+            label57.Size = new Size(436, 22);
+            label57.TabIndex = 76;
+            label57.Text = "List allergies you have to drugs, food, or other items\r\n";
             // 
-            // pictureBox1
+            // textBox4
             // 
-            this.pictureBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.pictureBox1.Location = new System.Drawing.Point(0, 0);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(1456, 80);
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
+            textBox4.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox4.Location = new Point(36, 1126);
+            textBox4.Margin = new Padding(4, 3, 4, 3);
+            textBox4.Name = "textBox4";
+            textBox4.Size = new Size(770, 27);
+            textBox4.TabIndex = 75;
+            // 
+            // label52
+            // 
+            label52.AutoSize = true;
+            label52.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label52.ForeColor = Color.White;
+            label52.Location = new Point(28, 1090);
+            label52.Margin = new Padding(4, 0, 4, 0);
+            label52.Name = "label52";
+            label52.Size = new Size(387, 22);
+            label52.TabIndex = 74;
+            label52.Text = "List the medication/s you are currently taking\r\n";
+            // 
+            // panel3
+            // 
+            panel3.Controls.Add(radioButton3);
+            panel3.Controls.Add(radioButton4);
+            panel3.Controls.Add(label47);
+            panel3.Location = new Point(28, 1186);
+            panel3.Margin = new Padding(4, 3, 4, 3);
+            panel3.Name = "panel3";
+            panel3.Size = new Size(280, 83);
+            panel3.TabIndex = 73;
+            // 
+            // radioButton3
+            // 
+            radioButton3.AutoSize = true;
+            radioButton3.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButton3.ForeColor = Color.White;
+            radioButton3.Location = new Point(140, 46);
+            radioButton3.Margin = new Padding(4, 3, 4, 3);
+            radioButton3.Name = "radioButton3";
+            radioButton3.Size = new Size(51, 26);
+            radioButton3.TabIndex = 61;
+            radioButton3.TabStop = true;
+            radioButton3.Text = "No";
+            radioButton3.UseVisualStyleBackColor = true;
+            // 
+            // radioButton4
+            // 
+            radioButton4.AutoSize = true;
+            radioButton4.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButton4.ForeColor = Color.White;
+            radioButton4.Location = new Point(28, 46);
+            radioButton4.Margin = new Padding(4, 3, 4, 3);
+            radioButton4.Name = "radioButton4";
+            radioButton4.Size = new Size(56, 26);
+            radioButton4.TabIndex = 60;
+            radioButton4.TabStop = true;
+            radioButton4.Text = "Yes";
+            radioButton4.UseVisualStyleBackColor = true;
+            // 
+            // label47
+            // 
+            label47.AutoSize = true;
+            label47.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label47.ForeColor = Color.White;
+            label47.Location = new Point(0, 9);
+            label47.Margin = new Padding(4, 0, 4, 0);
+            label47.Name = "label47";
+            label47.Size = new Size(223, 22);
+            label47.TabIndex = 59;
+            label47.Text = "Do you smoke cigarettes?";
+            // 
+            // comboBox2
+            // 
+            comboBox2.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            comboBox2.FormattingEnabled = true;
+            comboBox2.Location = new Point(672, 1269);
+            comboBox2.Margin = new Padding(4, 3, 4, 3);
+            comboBox2.Name = "comboBox2";
+            comboBox2.Size = new Size(205, 30);
+            comboBox2.TabIndex = 72;
+            // 
+            // label50
+            // 
+            label50.AutoSize = true;
+            label50.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label50.ForeColor = Color.White;
+            label50.Location = new Point(308, 1278);
+            label50.Margin = new Padding(4, 0, 4, 0);
+            label50.Name = "label50";
+            label50.Size = new Size(300, 22);
+            label50.TabIndex = 69;
+            label50.Text = "If yes, how how often do you drink?";
+            // 
+            // radioButton5
+            // 
+            radioButton5.AutoSize = true;
+            radioButton5.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButton5.ForeColor = Color.White;
+            radioButton5.Location = new Point(168, 1343);
+            radioButton5.Margin = new Padding(4, 3, 4, 3);
+            radioButton5.Name = "radioButton5";
+            radioButton5.Size = new Size(51, 26);
+            radioButton5.TabIndex = 68;
+            radioButton5.TabStop = true;
+            radioButton5.Text = "No";
+            radioButton5.UseVisualStyleBackColor = true;
+            // 
+            // radioButton6
+            // 
+            radioButton6.AutoSize = true;
+            radioButton6.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButton6.ForeColor = Color.White;
+            radioButton6.Location = new Point(56, 1343);
+            radioButton6.Margin = new Padding(4, 3, 4, 3);
+            radioButton6.Name = "radioButton6";
+            radioButton6.Size = new Size(56, 26);
+            radioButton6.TabIndex = 67;
+            radioButton6.TabStop = true;
+            radioButton6.Text = "Yes";
+            radioButton6.UseVisualStyleBackColor = true;
+            // 
+            // label51
+            // 
+            label51.AutoSize = true;
+            label51.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label51.ForeColor = Color.White;
+            label51.Location = new Point(28, 1278);
+            label51.Margin = new Padding(4, 0, 4, 0);
+            label51.Name = "label51";
+            label51.Size = new Size(204, 44);
+            label51.TabIndex = 66;
+            label51.Text = "Do you drink alchoholic\r\nbeverages?";
+            // 
+            // textBox17
+            // 
+            textBox17.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox17.Location = new Point(1307, 1195);
+            textBox17.Margin = new Padding(4, 3, 4, 3);
+            textBox17.Name = "textBox17";
+            textBox17.Size = new Size(307, 27);
+            textBox17.TabIndex = 65;
+            // 
+            // label49
+            // 
+            label49.AutoSize = true;
+            label49.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label49.ForeColor = Color.White;
+            label49.Location = new Point(943, 1195);
+            label49.Margin = new Padding(4, 0, 4, 0);
+            label49.Name = "label49";
+            label49.Size = new Size(304, 22);
+            label49.TabIndex = 64;
+            label49.Text = "How many years have you smoked?";
+            // 
+            // textBox16
+            // 
+            textBox16.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox16.Location = new Point(672, 1195);
+            textBox16.Margin = new Padding(4, 3, 4, 3);
+            textBox16.Name = "textBox16";
+            textBox16.Size = new Size(205, 27);
+            textBox16.TabIndex = 63;
+            // 
+            // label48
+            // 
+            label48.AutoSize = true;
+            label48.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label48.ForeColor = Color.White;
+            label48.Location = new Point(308, 1195);
+            label48.Margin = new Padding(4, 0, 4, 0);
+            label48.Name = "label48";
+            label48.Size = new Size(273, 22);
+            label48.TabIndex = 62;
+            label48.Text = "If yes, how many sticks per day?";
+            // 
+            // label40
+            // 
+            label40.AutoSize = true;
+            label40.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label40.ForeColor = Color.White;
+            label40.Location = new Point(1076, 995);
+            label40.Margin = new Padding(4, 0, 4, 0);
+            label40.Name = "label40";
+            label40.Size = new Size(79, 22);
+            label40.TabIndex = 58;
+            label40.Text = "Hospital";
+            // 
+            // textBox13
+            // 
+            textBox13.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox13.Location = new Point(1073, 1025);
+            textBox13.Margin = new Padding(4, 3, 4, 3);
+            textBox13.Name = "textBox13";
+            textBox13.Size = new Size(541, 27);
+            textBox13.TabIndex = 57;
+            // 
+            // label41
+            // 
+            label41.AutoSize = true;
+            label41.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label41.ForeColor = Color.White;
+            label41.Location = new Point(905, 995);
+            label41.Margin = new Padding(4, 0, 4, 0);
+            label41.Name = "label41";
+            label41.Size = new Size(47, 22);
+            label41.TabIndex = 56;
+            label41.Text = "Year";
+            // 
+            // textBox14
+            // 
+            textBox14.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox14.Location = new Point(905, 1025);
+            textBox14.Margin = new Padding(4, 3, 4, 3);
+            textBox14.Name = "textBox14";
+            textBox14.Size = new Size(142, 27);
+            textBox14.TabIndex = 55;
+            // 
+            // label44
+            // 
+            label44.AutoSize = true;
+            label44.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label44.ForeColor = Color.White;
+            label44.Location = new Point(36, 995);
+            label44.Margin = new Padding(4, 0, 4, 0);
+            label44.Name = "label44";
+            label44.Size = new Size(179, 22);
+            label44.TabIndex = 54;
+            label44.Text = "Reason Hospitalized";
+            // 
+            // textBox15
+            // 
+            textBox15.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox15.Location = new Point(37, 1025);
+            textBox15.Margin = new Padding(4, 3, 4, 3);
+            textBox15.Name = "textBox15";
+            textBox15.Size = new Size(839, 27);
+            textBox15.TabIndex = 53;
+            // 
+            // label46
+            // 
+            label46.AutoSize = true;
+            label46.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label46.ForeColor = Color.White;
+            label46.Location = new Point(28, 960);
+            label46.Margin = new Padding(4, 0, 4, 0);
+            label46.Name = "label46";
+            label46.Size = new Size(291, 22);
+            label46.TabIndex = 52;
+            label46.Text = "List all operations you underwent:";
+            // 
+            // label42
+            // 
+            label42.AutoSize = true;
+            label42.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label42.ForeColor = Color.White;
+            label42.Location = new Point(1076, 865);
+            label42.Margin = new Padding(4, 0, 4, 0);
+            label42.Name = "label42";
+            label42.Size = new Size(79, 22);
+            label42.TabIndex = 51;
+            label42.Text = "Hospital";
+            // 
+            // textBox5
+            // 
+            textBox5.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox5.Location = new Point(1073, 895);
+            textBox5.Margin = new Padding(4, 3, 4, 3);
+            textBox5.Name = "textBox5";
+            textBox5.Size = new Size(541, 27);
+            textBox5.TabIndex = 50;
+            // 
+            // label43
+            // 
+            label43.AutoSize = true;
+            label43.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label43.ForeColor = Color.White;
+            label43.Location = new Point(905, 865);
+            label43.Margin = new Padding(4, 0, 4, 0);
+            label43.Name = "label43";
+            label43.Size = new Size(47, 22);
+            label43.TabIndex = 49;
+            label43.Text = "Year";
+            // 
+            // textBox11
+            // 
+            textBox11.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox11.Location = new Point(905, 895);
+            textBox11.Margin = new Padding(4, 3, 4, 3);
+            textBox11.Name = "textBox11";
+            textBox11.Size = new Size(142, 27);
+            textBox11.TabIndex = 48;
+            // 
+            // label45
+            // 
+            label45.AutoSize = true;
+            label45.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label45.ForeColor = Color.White;
+            label45.Location = new Point(37, 864);
+            label45.Margin = new Padding(4, 0, 4, 0);
+            label45.Name = "label45";
+            label45.Size = new Size(179, 22);
+            label45.TabIndex = 46;
+            label45.Text = "Reason Hospitalized";
+            // 
+            // textBox12
+            // 
+            textBox12.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox12.Location = new Point(38, 894);
+            textBox12.Margin = new Padding(4, 3, 4, 3);
+            textBox12.Name = "textBox12";
+            textBox12.Size = new Size(838, 27);
+            textBox12.TabIndex = 45;
+            // 
+            // label39
+            // 
+            label39.AutoSize = true;
+            label39.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label39.ForeColor = Color.White;
+            label39.Location = new Point(28, 831);
+            label39.Margin = new Padding(4, 0, 4, 0);
+            label39.Name = "label39";
+            label39.Size = new Size(733, 22);
+            label39.TabIndex = 38;
+            label39.Text = "List all the times you have been admitted to a hospital overnight (except for childbirth):";
+            // 
+            // label22
+            // 
+            label22.AutoSize = true;
+            label22.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label22.ForeColor = Color.White;
+            label22.Location = new Point(37, 729);
+            label22.Margin = new Padding(4, 0, 4, 0);
+            label22.Name = "label22";
+            label22.Size = new Size(389, 22);
+            label22.TabIndex = 37;
+            label22.Text = "Other serious illnesses not included in the list:";
+            // 
+            // textBox10
+            // 
+            textBox10.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox10.Location = new Point(37, 762);
+            textBox10.Margin = new Padding(4, 3, 4, 3);
+            textBox10.Name = "textBox10";
+            textBox10.Size = new Size(854, 27);
+            textBox10.TabIndex = 36;
+            // 
+            // tableLayoutPanel2
+            // 
+            tableLayoutPanel2.ColumnCount = 3;
+            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.33333F));
+            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.33334F));
+            tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.33334F));
+            tableLayoutPanel2.Controls.Add(checkBox27, 2, 4);
+            tableLayoutPanel2.Controls.Add(checkBox25, 0, 4);
+            tableLayoutPanel2.Controls.Add(checkBox13, 2, 3);
+            tableLayoutPanel2.Controls.Add(checkBox15, 0, 3);
+            tableLayoutPanel2.Controls.Add(checkBox16, 2, 2);
+            tableLayoutPanel2.Controls.Add(checkBox18, 0, 2);
+            tableLayoutPanel2.Controls.Add(checkBox19, 2, 1);
+            tableLayoutPanel2.Controls.Add(checkBox20, 1, 1);
+            tableLayoutPanel2.Controls.Add(checkBox21, 0, 1);
+            tableLayoutPanel2.Controls.Add(checkBox22, 2, 0);
+            tableLayoutPanel2.Controls.Add(checkBox23, 1, 0);
+            tableLayoutPanel2.Controls.Add(checkBox24, 0, 0);
+            tableLayoutPanel2.Controls.Add(checkBox17, 1, 3);
+            tableLayoutPanel2.Controls.Add(checkBox26, 1, 4);
+            tableLayoutPanel2.Controls.Add(checkBox14, 1, 2);
+            tableLayoutPanel2.Location = new Point(28, 498);
+            tableLayoutPanel2.Margin = new Padding(4, 3, 4, 3);
+            tableLayoutPanel2.Name = "tableLayoutPanel2";
+            tableLayoutPanel2.RowCount = 5;
+            tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
+            tableLayoutPanel2.Size = new Size(1587, 217);
+            tableLayoutPanel2.TabIndex = 35;
+            // 
+            // checkBox27
+            // 
+            checkBox27.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox27.AutoSize = true;
+            checkBox27.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox27.ForeColor = Color.White;
+            checkBox27.Location = new Point(1061, 188);
+            checkBox27.Margin = new Padding(4, 3, 4, 3);
+            checkBox27.Name = "checkBox27";
+            checkBox27.Size = new Size(73, 26);
+            checkBox27.TabIndex = 46;
+            checkBox27.Text = "Ulcer";
+            checkBox27.UseVisualStyleBackColor = true;
+            // 
+            // checkBox25
+            // 
+            checkBox25.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox25.AutoSize = true;
+            checkBox25.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox25.ForeColor = Color.White;
+            checkBox25.Location = new Point(4, 188);
+            checkBox25.Margin = new Padding(4, 3, 4, 3);
+            checkBox25.Name = "checkBox25";
+            checkBox25.Size = new Size(103, 26);
+            checkBox25.TabIndex = 44;
+            checkBox25.Text = "Diabetes";
+            checkBox25.UseVisualStyleBackColor = true;
+            // 
+            // checkBox13
+            // 
+            checkBox13.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox13.AutoSize = true;
+            checkBox13.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox13.ForeColor = Color.White;
+            checkBox13.Location = new Point(1061, 143);
+            checkBox13.Margin = new Padding(4, 3, 4, 3);
+            checkBox13.Name = "checkBox13";
+            checkBox13.Size = new Size(134, 26);
+            checkBox13.TabIndex = 43;
+            checkBox13.Text = "Tuberculosis";
+            checkBox13.UseVisualStyleBackColor = true;
+            // 
+            // checkBox15
+            // 
+            checkBox15.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox15.AutoSize = true;
+            checkBox15.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox15.ForeColor = Color.White;
+            checkBox15.Location = new Point(4, 143);
+            checkBox15.Margin = new Padding(4, 3, 4, 3);
+            checkBox15.Name = "checkBox15";
+            checkBox15.Size = new Size(88, 26);
+            checkBox15.TabIndex = 41;
+            checkBox15.Text = "Cancer";
+            checkBox15.UseVisualStyleBackColor = true;
+            // 
+            // checkBox16
+            // 
+            checkBox16.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox16.AutoSize = true;
+            checkBox16.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox16.ForeColor = Color.White;
+            checkBox16.Location = new Point(1061, 100);
+            checkBox16.Margin = new Padding(4, 3, 4, 3);
+            checkBox16.Name = "checkBox16";
+            checkBox16.Size = new Size(83, 26);
+            checkBox16.TabIndex = 40;
+            checkBox16.Text = "Stroke";
+            checkBox16.UseVisualStyleBackColor = true;
+            // 
+            // checkBox18
+            // 
+            checkBox18.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox18.AutoSize = true;
+            checkBox18.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox18.ForeColor = Color.White;
+            checkBox18.Location = new Point(4, 100);
+            checkBox18.Margin = new Padding(4, 3, 4, 3);
+            checkBox18.Name = "checkBox18";
+            checkBox18.Size = new Size(202, 26);
+            checkBox18.TabIndex = 38;
+            checkBox18.Text = "Bleeding Tendencies";
+            checkBox18.UseVisualStyleBackColor = true;
+            // 
+            // checkBox19
+            // 
+            checkBox19.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox19.AutoSize = true;
+            checkBox19.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox19.ForeColor = Color.White;
+            checkBox19.Location = new Point(1061, 57);
+            checkBox19.Margin = new Padding(4, 3, 4, 3);
+            checkBox19.Name = "checkBox19";
+            checkBox19.Size = new Size(99, 26);
+            checkBox19.TabIndex = 37;
+            checkBox19.Text = "Seizures";
+            checkBox19.UseVisualStyleBackColor = true;
+            // 
+            // checkBox20
+            // 
+            checkBox20.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox20.AutoSize = true;
+            checkBox20.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox20.ForeColor = Color.White;
+            checkBox20.Location = new Point(532, 57);
+            checkBox20.Margin = new Padding(4, 3, 4, 3);
+            checkBox20.Name = "checkBox20";
+            checkBox20.Size = new Size(196, 26);
+            checkBox20.TabIndex = 36;
+            checkBox20.Text = "Eye Related Disease";
+            checkBox20.UseVisualStyleBackColor = true;
+            // 
+            // checkBox21
+            // 
+            checkBox21.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox21.AutoSize = true;
+            checkBox21.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox21.ForeColor = Color.White;
+            checkBox21.Location = new Point(4, 57);
+            checkBox21.Margin = new Padding(4, 3, 4, 3);
+            checkBox21.Name = "checkBox21";
+            checkBox21.Size = new Size(94, 26);
+            checkBox21.TabIndex = 35;
+            checkBox21.Text = "Anemia";
+            checkBox21.UseVisualStyleBackColor = true;
+            // 
+            // checkBox22
+            // 
+            checkBox22.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox22.AutoSize = true;
+            checkBox22.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox22.ForeColor = Color.White;
+            checkBox22.Location = new Point(1061, 14);
+            checkBox22.Margin = new Padding(4, 3, 4, 3);
+            checkBox22.Name = "checkBox22";
+            checkBox22.Size = new Size(143, 26);
+            checkBox22.TabIndex = 34;
+            checkBox22.Text = "Mental Illness";
+            checkBox22.UseVisualStyleBackColor = true;
+            // 
+            // checkBox23
+            // 
+            checkBox23.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox23.AutoSize = true;
+            checkBox23.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox23.ForeColor = Color.White;
+            checkBox23.Location = new Point(532, 14);
+            checkBox23.Margin = new Padding(4, 3, 4, 3);
+            checkBox23.Name = "checkBox23";
+            checkBox23.Size = new Size(133, 26);
+            checkBox23.TabIndex = 33;
+            checkBox23.Text = "Emphysema";
+            checkBox23.UseVisualStyleBackColor = true;
+            // 
+            // checkBox24
+            // 
+            checkBox24.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox24.AutoSize = true;
+            checkBox24.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox24.ForeColor = Color.White;
+            checkBox24.Location = new Point(4, 14);
+            checkBox24.Margin = new Padding(4, 3, 4, 3);
+            checkBox24.Name = "checkBox24";
+            checkBox24.Size = new Size(94, 26);
+            checkBox24.TabIndex = 32;
+            checkBox24.Text = "Asthma";
+            checkBox24.UseVisualStyleBackColor = true;
+            // 
+            // checkBox17
+            // 
+            checkBox17.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox17.AutoSize = true;
+            checkBox17.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox17.ForeColor = Color.White;
+            checkBox17.Location = new Point(532, 143);
+            checkBox17.Margin = new Padding(4, 3, 4, 3);
+            checkBox17.Name = "checkBox17";
+            checkBox17.Size = new Size(144, 26);
+            checkBox17.TabIndex = 39;
+            checkBox17.Text = "Heart Disease";
+            checkBox17.UseVisualStyleBackColor = true;
+            // 
+            // checkBox26
+            // 
+            checkBox26.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox26.AutoSize = true;
+            checkBox26.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox26.ForeColor = Color.White;
+            checkBox26.Location = new Point(532, 188);
+            checkBox26.Margin = new Padding(4, 3, 4, 3);
+            checkBox26.Name = "checkBox26";
+            checkBox26.Size = new Size(155, 26);
+            checkBox26.TabIndex = 45;
+            checkBox26.Text = "Kidney Disease";
+            checkBox26.UseVisualStyleBackColor = true;
+            // 
+            // checkBox14
+            // 
+            checkBox14.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox14.AutoSize = true;
+            checkBox14.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox14.ForeColor = Color.White;
+            checkBox14.Location = new Point(532, 100);
+            checkBox14.Margin = new Padding(4, 3, 4, 3);
+            checkBox14.Name = "checkBox14";
+            checkBox14.Size = new Size(247, 26);
+            checkBox14.TabIndex = 42;
+            checkBox14.Text = "High / Low Blood Pressure";
+            checkBox14.UseVisualStyleBackColor = true;
+            // 
+            // label23
+            // 
+            label23.AutoSize = true;
+            label23.Font = new Font("Montserrat SemiBold", 14F, FontStyle.Bold);
+            label23.ForeColor = Color.White;
+            label23.Location = new Point(28, 462);
+            label23.Margin = new Padding(4, 0, 4, 0);
+            label23.Name = "label23";
+            label23.Size = new Size(1285, 26);
+            label23.TabIndex = 34;
+            label23.Text = "Please check the box if any of your relatives (parents, siblings, grandparents, children) have had any of the conditions listed below:";
+            // 
+            // label21
+            // 
+            label21.AutoSize = true;
+            label21.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label21.ForeColor = Color.White;
+            label21.Location = new Point(37, 344);
+            label21.Margin = new Padding(4, 0, 4, 0);
+            label21.Name = "label21";
+            label21.Size = new Size(389, 22);
+            label21.TabIndex = 33;
+            label21.Text = "Other serious illnesses not included in the list:";
+            // 
+            // textBox9
+            // 
+            textBox9.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox9.Location = new Point(37, 374);
+            textBox9.Margin = new Padding(4, 3, 4, 3);
+            textBox9.Name = "textBox9";
+            textBox9.Size = new Size(854, 27);
+            textBox9.TabIndex = 32;
+            // 
+            // tableLayoutPanel1
+            // 
+            tableLayoutPanel1.ColumnCount = 3;
+            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.33333F));
+            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.33334F));
+            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.33334F));
+            tableLayoutPanel1.Controls.Add(checkBox12, 2, 3);
+            tableLayoutPanel1.Controls.Add(checkBox11, 1, 3);
+            tableLayoutPanel1.Controls.Add(checkBox10, 0, 3);
+            tableLayoutPanel1.Controls.Add(checkBox9, 2, 2);
+            tableLayoutPanel1.Controls.Add(checkBox8, 1, 2);
+            tableLayoutPanel1.Controls.Add(checkBox7, 0, 2);
+            tableLayoutPanel1.Controls.Add(checkBox6, 2, 1);
+            tableLayoutPanel1.Controls.Add(checkBox5, 1, 1);
+            tableLayoutPanel1.Controls.Add(checkBox4, 0, 1);
+            tableLayoutPanel1.Controls.Add(checkBox3, 2, 0);
+            tableLayoutPanel1.Controls.Add(checkBox2, 1, 0);
+            tableLayoutPanel1.Controls.Add(checkBox1, 0, 0);
+            tableLayoutPanel1.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            tableLayoutPanel1.Location = new Point(28, 129);
+            tableLayoutPanel1.Margin = new Padding(4, 3, 4, 3);
+            tableLayoutPanel1.Name = "tableLayoutPanel1";
+            tableLayoutPanel1.RowCount = 4;
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 25F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 22.51656F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 26.49007F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 25F));
+            tableLayoutPanel1.Size = new Size(1587, 174);
+            tableLayoutPanel1.TabIndex = 31;
+            // 
+            // checkBox12
+            // 
+            checkBox12.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox12.AutoSize = true;
+            checkBox12.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox12.ForeColor = Color.White;
+            checkBox12.Location = new Point(1061, 145);
+            checkBox12.Margin = new Padding(4, 3, 4, 3);
+            checkBox12.Name = "checkBox12";
+            checkBox12.Size = new Size(95, 26);
+            checkBox12.TabIndex = 43;
+            checkBox12.Text = "Typhoid";
+            checkBox12.UseVisualStyleBackColor = true;
+            // 
+            // checkBox11
+            // 
+            checkBox11.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox11.AutoSize = true;
+            checkBox11.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox11.ForeColor = Color.White;
+            checkBox11.Location = new Point(532, 145);
+            checkBox11.Margin = new Padding(4, 3, 4, 3);
+            checkBox11.Name = "checkBox11";
+            checkBox11.Size = new Size(247, 26);
+            checkBox11.TabIndex = 42;
+            checkBox11.Text = "High / Low Blood Pressure";
+            checkBox11.UseVisualStyleBackColor = true;
+            // 
+            // checkBox10
+            // 
+            checkBox10.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox10.AutoSize = true;
+            checkBox10.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox10.ForeColor = Color.White;
+            checkBox10.Location = new Point(4, 145);
+            checkBox10.Margin = new Padding(4, 3, 4, 3);
+            checkBox10.Name = "checkBox10";
+            checkBox10.Size = new Size(127, 26);
+            checkBox10.TabIndex = 41;
+            checkBox10.Text = "Chickenpox";
+            checkBox10.UseVisualStyleBackColor = true;
+            // 
+            // checkBox9
+            // 
+            checkBox9.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox9.AutoSize = true;
+            checkBox9.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox9.ForeColor = Color.White;
+            checkBox9.Location = new Point(1061, 99);
+            checkBox9.Margin = new Padding(4, 3, 4, 3);
+            checkBox9.Name = "checkBox9";
+            checkBox9.Size = new Size(57, 26);
+            checkBox9.TabIndex = 40;
+            checkBox9.Text = "UTI";
+            checkBox9.UseVisualStyleBackColor = true;
+            // 
+            // checkBox8
+            // 
+            checkBox8.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox8.AutoSize = true;
+            checkBox8.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox8.ForeColor = Color.White;
+            checkBox8.Location = new Point(532, 99);
+            checkBox8.Margin = new Padding(4, 3, 4, 3);
+            checkBox8.Name = "checkBox8";
+            checkBox8.Size = new Size(144, 26);
+            checkBox8.TabIndex = 39;
+            checkBox8.Text = "Heart Disease";
+            checkBox8.UseVisualStyleBackColor = true;
+            // 
+            // checkBox7
+            // 
+            checkBox7.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox7.AutoSize = true;
+            checkBox7.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox7.ForeColor = Color.White;
+            checkBox7.Location = new Point(4, 99);
+            checkBox7.Margin = new Padding(4, 3, 4, 3);
+            checkBox7.Name = "checkBox7";
+            checkBox7.Size = new Size(98, 26);
+            checkBox7.TabIndex = 38;
+            checkBox7.Text = "Covid-19";
+            checkBox7.UseVisualStyleBackColor = true;
+            // 
+            // checkBox6
+            // 
+            checkBox6.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox6.AutoSize = true;
+            checkBox6.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox6.ForeColor = Color.White;
+            checkBox6.Location = new Point(1061, 53);
+            checkBox6.Margin = new Padding(4, 3, 4, 3);
+            checkBox6.Name = "checkBox6";
+            checkBox6.Size = new Size(99, 26);
+            checkBox6.TabIndex = 37;
+            checkBox6.Text = "Seizures";
+            checkBox6.UseVisualStyleBackColor = true;
+            // 
+            // checkBox5
+            // 
+            checkBox5.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox5.AutoSize = true;
+            checkBox5.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox5.ForeColor = Color.White;
+            checkBox5.Location = new Point(532, 53);
+            checkBox5.Margin = new Padding(4, 3, 4, 3);
+            checkBox5.Name = "checkBox5";
+            checkBox5.Size = new Size(219, 26);
+            checkBox5.TabIndex = 36;
+            checkBox5.Text = "Goiter, Thyroid Disease";
+            checkBox5.UseVisualStyleBackColor = true;
+            // 
+            // checkBox4
+            // 
+            checkBox4.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox4.AutoSize = true;
+            checkBox4.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox4.ForeColor = Color.White;
+            checkBox4.Location = new Point(4, 53);
+            checkBox4.Margin = new Padding(4, 3, 4, 3);
+            checkBox4.Name = "checkBox4";
+            checkBox4.Size = new Size(102, 26);
+            checkBox4.TabIndex = 35;
+            checkBox4.Text = "Allergies";
+            checkBox4.UseVisualStyleBackColor = true;
+            // 
+            // checkBox3
+            // 
+            checkBox3.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox3.AutoSize = true;
+            checkBox3.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox3.ForeColor = Color.White;
+            checkBox3.Location = new Point(1061, 14);
+            checkBox3.Margin = new Padding(4, 3, 4, 3);
+            checkBox3.Name = "checkBox3";
+            checkBox3.Size = new Size(73, 26);
+            checkBox3.TabIndex = 34;
+            checkBox3.Text = "Ulcer";
+            checkBox3.UseVisualStyleBackColor = true;
+            // 
+            // checkBox2
+            // 
+            checkBox2.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox2.AutoSize = true;
+            checkBox2.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox2.ForeColor = Color.White;
+            checkBox2.Location = new Point(532, 14);
+            checkBox2.Margin = new Padding(4, 3, 4, 3);
+            checkBox2.Name = "checkBox2";
+            checkBox2.Size = new Size(103, 26);
+            checkBox2.TabIndex = 33;
+            checkBox2.Text = "Diabetes";
+            checkBox2.UseVisualStyleBackColor = true;
+            // 
+            // checkBox1
+            // 
+            checkBox1.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            checkBox1.AutoSize = true;
+            checkBox1.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            checkBox1.ForeColor = Color.White;
+            checkBox1.Location = new Point(4, 14);
+            checkBox1.Margin = new Padding(4, 3, 4, 3);
+            checkBox1.Name = "checkBox1";
+            checkBox1.Size = new Size(94, 26);
+            checkBox1.TabIndex = 32;
+            checkBox1.Text = "Asthma";
+            checkBox1.UseVisualStyleBackColor = true;
+            // 
+            // label20
+            // 
+            label20.AutoSize = true;
+            label20.Font = new Font("Montserrat", 14F, FontStyle.Bold);
+            label20.ForeColor = Color.White;
+            label20.Location = new Point(28, 92);
+            label20.Margin = new Padding(4, 0, 4, 0);
+            label20.Name = "label20";
+            label20.Size = new Size(701, 26);
+            label20.TabIndex = 30;
+            label20.Text = "Please check the box if you have had any of the illnesses listed below:";
+            // 
+            // panel5
+            // 
+            panel5.BackColor = Color.FromArgb(6, 32, 43);
+            panel5.Controls.Add(label19);
+            panel5.Location = new Point(0, 0);
+            panel5.Margin = new Padding(4, 3, 4, 3);
+            panel5.Name = "panel5";
+            panel5.Size = new Size(1652, 74);
+            panel5.TabIndex = 1;
+            // 
+            // label19
+            // 
+            label19.AutoSize = true;
+            label19.Font = new Font("Montserrat", 28F, FontStyle.Bold);
+            label19.ForeColor = Color.White;
+            label19.Location = new Point(9, 5);
+            label19.Margin = new Padding(4, 0, 4, 0);
+            label19.Name = "label19";
+            label19.Size = new Size(329, 52);
+            label19.TabIndex = 0;
+            label19.Text = "Medical History";
             // 
             // panel6
             // 
-            this.panel6.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(122)))), ((int)(((byte)(125)))));
-            this.panel6.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel6.Controls.Add(this.btnSubmitEHR);
-            this.panel6.Controls.Add(this.label68);
-            this.panel6.Controls.Add(this.textBox25);
-            this.panel6.Controls.Add(this.label69);
-            this.panel6.Controls.Add(this.textBox26);
-            this.panel6.Controls.Add(this.textBox24);
-            this.panel6.Controls.Add(this.label66);
-            this.panel6.Controls.Add(this.label65);
-            this.panel6.Controls.Add(this.dateTimePicker1);
-            this.panel6.Controls.Add(this.textBox19);
-            this.panel6.Controls.Add(this.label59);
-            this.panel6.Controls.Add(this.textBox23);
-            this.panel6.Controls.Add(this.label64);
-            this.panel6.Controls.Add(this.textBox22);
-            this.panel6.Controls.Add(this.label62);
-            this.panel6.Controls.Add(this.textBox20);
-            this.panel6.Controls.Add(this.label60);
-            this.panel6.Controls.Add(this.panel8);
-            this.panel6.Controls.Add(this.textBox21);
-            this.panel6.Controls.Add(this.label63);
-            this.panel6.Controls.Add(this.panel7);
-            this.panel6.Location = new System.Drawing.Point(3, 1621);
-            this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(1413, 416);
-            this.panel6.TabIndex = 2;
-            // 
-            // panel7
-            // 
-            this.panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.panel7.Controls.Add(this.label58);
-            this.panel7.Location = new System.Drawing.Point(-2, 0);
-            this.panel7.Name = "panel7";
-            this.panel7.Size = new System.Drawing.Size(1416, 64);
-            this.panel7.TabIndex = 2;
-            // 
-            // label58
-            // 
-            this.label58.AutoSize = true;
-            this.label58.Font = new System.Drawing.Font("Montserrat", 28F, System.Drawing.FontStyle.Bold);
-            this.label58.ForeColor = System.Drawing.Color.White;
-            this.label58.Location = new System.Drawing.Point(8, 4);
-            this.label58.Name = "label58";
-            this.label58.Size = new System.Drawing.Size(360, 59);
-            this.label58.TabIndex = 0;
-            this.label58.Text = "For Women Only";
-            // 
-            // textBox20
-            // 
-            this.textBox20.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox20.Location = new System.Drawing.Point(28, 119);
-            this.textBox20.Name = "textBox20";
-            this.textBox20.Size = new System.Drawing.Size(105, 27);
-            this.textBox20.TabIndex = 83;
-            // 
-            // label60
-            // 
-            this.label60.AutoSize = true;
-            this.label60.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label60.ForeColor = System.Drawing.Color.White;
-            this.label60.Location = new System.Drawing.Point(25, 91);
-            this.label60.Name = "label60";
-            this.label60.Size = new System.Drawing.Size(313, 25);
-            this.label60.TabIndex = 82;
-            this.label60.Text = "Age when menstrual periods began:\r\n";
-            // 
-            // panel8
-            // 
-            this.panel8.Controls.Add(this.radioButton7);
-            this.panel8.Controls.Add(this.radioButton8);
-            this.panel8.Controls.Add(this.label61);
-            this.panel8.Location = new System.Drawing.Point(24, 170);
-            this.panel8.Name = "panel8";
-            this.panel8.Size = new System.Drawing.Size(240, 72);
-            this.panel8.TabIndex = 81;
-            // 
-            // radioButton7
-            // 
-            this.radioButton7.AutoSize = true;
-            this.radioButton7.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.radioButton7.ForeColor = System.Drawing.Color.White;
-            this.radioButton7.Location = new System.Drawing.Point(120, 40);
-            this.radioButton7.Name = "radioButton7";
-            this.radioButton7.Size = new System.Drawing.Size(53, 29);
-            this.radioButton7.TabIndex = 61;
-            this.radioButton7.TabStop = true;
-            this.radioButton7.Text = "No";
-            this.radioButton7.UseVisualStyleBackColor = true;
-            // 
-            // radioButton8
-            // 
-            this.radioButton8.AutoSize = true;
-            this.radioButton8.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.radioButton8.ForeColor = System.Drawing.Color.White;
-            this.radioButton8.Location = new System.Drawing.Point(24, 40);
-            this.radioButton8.Name = "radioButton8";
-            this.radioButton8.Size = new System.Drawing.Size(58, 29);
-            this.radioButton8.TabIndex = 60;
-            this.radioButton8.TabStop = true;
-            this.radioButton8.Text = "Yes";
-            this.radioButton8.UseVisualStyleBackColor = true;
-            // 
-            // label61
-            // 
-            this.label61.AutoSize = true;
-            this.label61.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label61.ForeColor = System.Drawing.Color.White;
-            this.label61.Location = new System.Drawing.Point(0, 8);
-            this.label61.Name = "label61";
-            this.label61.Size = new System.Drawing.Size(222, 25);
-            this.label61.TabIndex = 59;
-            this.label61.Text = "Are your periods regular?";
-            // 
-            // textBox21
-            // 
-            this.textBox21.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox21.Location = new System.Drawing.Point(602, 178);
-            this.textBox21.Name = "textBox21";
-            this.textBox21.Size = new System.Drawing.Size(176, 27);
-            this.textBox21.TabIndex = 79;
-            // 
-            // label63
-            // 
-            this.label63.AutoSize = true;
-            this.label63.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label63.ForeColor = System.Drawing.Color.White;
-            this.label63.Location = new System.Drawing.Point(266, 178);
-            this.label63.Name = "label63";
-            this.label63.Size = new System.Drawing.Size(259, 25);
-            this.label63.TabIndex = 78;
-            this.label63.Text = "If no, how often is it irregular?";
-            // 
-            // textBox22
-            // 
-            this.textBox22.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox22.Location = new System.Drawing.Point(602, 212);
-            this.textBox22.Name = "textBox22";
-            this.textBox22.Size = new System.Drawing.Size(176, 27);
-            this.textBox22.TabIndex = 87;
-            // 
-            // label62
-            // 
-            this.label62.AutoSize = true;
-            this.label62.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label62.ForeColor = System.Drawing.Color.White;
-            this.label62.Location = new System.Drawing.Point(266, 212);
-            this.label62.Name = "label62";
-            this.label62.Size = new System.Drawing.Size(328, 25);
-            this.label62.TabIndex = 86;
-            this.label62.Text = "How many days does your period last?";
-            // 
-            // textBox19
-            // 
-            this.textBox19.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox19.Location = new System.Drawing.Point(1190, 215);
-            this.textBox19.Name = "textBox19";
-            this.textBox19.Size = new System.Drawing.Size(194, 27);
-            this.textBox19.TabIndex = 91;
-            // 
-            // label59
-            // 
-            this.label59.AutoSize = true;
-            this.label59.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label59.ForeColor = System.Drawing.Color.White;
-            this.label59.Location = new System.Drawing.Point(814, 215);
-            this.label59.Name = "label59";
-            this.label59.Size = new System.Drawing.Size(314, 25);
-            this.label59.TabIndex = 90;
-            this.label59.Text = "How many children were born alive?";
-            // 
-            // textBox23
-            // 
-            this.textBox23.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox23.Location = new System.Drawing.Point(1190, 181);
-            this.textBox23.Name = "textBox23";
-            this.textBox23.Size = new System.Drawing.Size(194, 27);
-            this.textBox23.TabIndex = 89;
-            // 
-            // label64
-            // 
-            this.label64.AutoSize = true;
-            this.label64.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label64.ForeColor = System.Drawing.Color.White;
-            this.label64.Location = new System.Drawing.Point(814, 181);
-            this.label64.Name = "label64";
-            this.label64.Size = new System.Drawing.Size(367, 25);
-            this.label64.TabIndex = 88;
-            this.label64.Text = "How many times have you been pregnant?";
-            // 
-            // dateTimePicker1
-            // 
-            this.dateTimePicker1.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateTimePicker1.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateTimePicker1.Location = new System.Drawing.Point(349, 267);
-            this.dateTimePicker1.Name = "dateTimePicker1";
-            this.dateTimePicker1.Size = new System.Drawing.Size(328, 27);
-            this.dateTimePicker1.TabIndex = 92;
-            // 
-            // label65
-            // 
-            this.label65.AutoSize = true;
-            this.label65.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label65.ForeColor = System.Drawing.Color.White;
-            this.label65.Location = new System.Drawing.Point(23, 270);
-            this.label65.Name = "label65";
-            this.label65.Size = new System.Drawing.Size(311, 25);
-            this.label65.TabIndex = 93;
-            this.label65.Text = "Date of last examination by a doctor";
-            // 
-            // textBox24
-            // 
-            this.textBox24.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox24.Location = new System.Drawing.Point(890, 264);
-            this.textBox24.Name = "textBox24";
-            this.textBox24.Size = new System.Drawing.Size(323, 27);
-            this.textBox24.TabIndex = 95;
-            // 
-            // label66
-            // 
-            this.label66.AutoSize = true;
-            this.label66.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label66.ForeColor = System.Drawing.Color.White;
-            this.label66.Location = new System.Drawing.Point(722, 267);
-            this.label66.Name = "label66";
-            this.label66.Size = new System.Drawing.Size(158, 25);
-            this.label66.TabIndex = 94;
-            this.label66.Text = "Physician\'s Name";
-            // 
-            // label68
-            // 
-            this.label68.AutoSize = true;
-            this.label68.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label68.ForeColor = System.Drawing.Color.White;
-            this.label68.Location = new System.Drawing.Point(588, 319);
-            this.label68.Name = "label68";
-            this.label68.Size = new System.Drawing.Size(108, 25);
-            this.label68.TabIndex = 99;
-            this.label68.Text = "Contact No.";
-            // 
-            // textBox25
-            // 
-            this.textBox25.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox25.Location = new System.Drawing.Point(588, 345);
-            this.textBox25.Name = "textBox25";
-            this.textBox25.Size = new System.Drawing.Size(328, 27);
-            this.textBox25.TabIndex = 98;
-            // 
-            // label69
-            // 
-            this.label69.AutoSize = true;
-            this.label69.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label69.ForeColor = System.Drawing.Color.White;
-            this.label69.Location = new System.Drawing.Point(26, 319);
-            this.label69.Name = "label69";
-            this.label69.Size = new System.Drawing.Size(237, 25);
-            this.label69.TabIndex = 97;
-            this.label69.Text = "Name of Primary Physician";
-            // 
-            // textBox26
-            // 
-            this.textBox26.Font = new System.Drawing.Font("Montserrat SemiBold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox26.Location = new System.Drawing.Point(28, 345);
-            this.textBox26.Name = "textBox26";
-            this.textBox26.Size = new System.Drawing.Size(536, 27);
-            this.textBox26.TabIndex = 96;
+            panel6.Anchor = AnchorStyles.None;
+            panel6.BackColor = Color.FromArgb(7, 122, 125);
+            panel6.BorderStyle = BorderStyle.FixedSingle;
+            panel6.Controls.Add(btnSubmitEHR);
+            panel6.Controls.Add(label68);
+            panel6.Controls.Add(textBox25);
+            panel6.Controls.Add(label69);
+            panel6.Controls.Add(textBox26);
+            panel6.Controls.Add(textBox24);
+            panel6.Controls.Add(label66);
+            panel6.Controls.Add(label65);
+            panel6.Controls.Add(dateTimePicker1);
+            panel6.Controls.Add(textBox19);
+            panel6.Controls.Add(label59);
+            panel6.Controls.Add(textBox23);
+            panel6.Controls.Add(label64);
+            panel6.Controls.Add(textBox22);
+            panel6.Controls.Add(label62);
+            panel6.Controls.Add(textBox20);
+            panel6.Controls.Add(label60);
+            panel6.Controls.Add(panel8);
+            panel6.Controls.Add(textBox21);
+            panel6.Controls.Add(label63);
+            panel6.Controls.Add(panel7);
+            panel6.Location = new Point(4, 1868);
+            panel6.Margin = new Padding(4, 3, 4, 3);
+            panel6.Name = "panel6";
+            panel6.Size = new Size(1648, 480);
+            panel6.TabIndex = 2;
             // 
             // btnSubmitEHR
             // 
-            this.btnSubmitEHR.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(226)))), ((int)(((byte)(207)))));
-            this.btnSubmitEHR.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
-            this.btnSubmitEHR.FlatAppearance.BorderSize = 0;
-            this.btnSubmitEHR.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSubmitEHR.Font = new System.Drawing.Font("Montserrat SemiBold", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSubmitEHR.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(6)))), ((int)(((byte)(32)))), ((int)(((byte)(43)))));
-            this.btnSubmitEHR.Location = new System.Drawing.Point(1190, 333);
-            this.btnSubmitEHR.Name = "btnSubmitEHR";
-            this.btnSubmitEHR.Size = new System.Drawing.Size(178, 55);
-            this.btnSubmitEHR.TabIndex = 100;
-            this.btnSubmitEHR.Text = "Submit";
-            this.btnSubmitEHR.UseVisualStyleBackColor = false;
+            btnSubmitEHR.BackColor = Color.FromArgb(122, 226, 207);
+            btnSubmitEHR.BackgroundImageLayout = ImageLayout.None;
+            btnSubmitEHR.FlatAppearance.BorderSize = 0;
+            btnSubmitEHR.FlatStyle = FlatStyle.Flat;
+            btnSubmitEHR.Font = new Font("Montserrat SemiBold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSubmitEHR.ForeColor = Color.FromArgb(6, 32, 43);
+            btnSubmitEHR.Location = new Point(1388, 384);
+            btnSubmitEHR.Margin = new Padding(4, 3, 4, 3);
+            btnSubmitEHR.Name = "btnSubmitEHR";
+            btnSubmitEHR.Size = new Size(208, 63);
+            btnSubmitEHR.TabIndex = 100;
+            btnSubmitEHR.Text = "Submit";
+            btnSubmitEHR.UseVisualStyleBackColor = false;
+            btnSubmitEHR.Click += btnSubmitEHR_Click;
+            // 
+            // label68
+            // 
+            label68.AutoSize = true;
+            label68.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label68.ForeColor = Color.White;
+            label68.Location = new Point(686, 368);
+            label68.Margin = new Padding(4, 0, 4, 0);
+            label68.Name = "label68";
+            label68.Size = new Size(107, 22);
+            label68.TabIndex = 99;
+            label68.Text = "Contact No.";
+            // 
+            // textBox25
+            // 
+            textBox25.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox25.Location = new Point(686, 398);
+            textBox25.Margin = new Padding(4, 3, 4, 3);
+            textBox25.Name = "textBox25";
+            textBox25.Size = new Size(382, 27);
+            textBox25.TabIndex = 98;
+            // 
+            // label69
+            // 
+            label69.AutoSize = true;
+            label69.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label69.ForeColor = Color.White;
+            label69.Location = new Point(30, 368);
+            label69.Margin = new Padding(4, 0, 4, 0);
+            label69.Name = "label69";
+            label69.Size = new Size(235, 22);
+            label69.TabIndex = 97;
+            label69.Text = "Name of Primary Physician";
+            // 
+            // textBox26
+            // 
+            textBox26.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox26.Location = new Point(33, 398);
+            textBox26.Margin = new Padding(4, 3, 4, 3);
+            textBox26.Name = "textBox26";
+            textBox26.Size = new Size(625, 27);
+            textBox26.TabIndex = 96;
+            // 
+            // textBox24
+            // 
+            textBox24.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox24.Location = new Point(1038, 305);
+            textBox24.Margin = new Padding(4, 3, 4, 3);
+            textBox24.Name = "textBox24";
+            textBox24.Size = new Size(376, 27);
+            textBox24.TabIndex = 95;
+            // 
+            // label66
+            // 
+            label66.AutoSize = true;
+            label66.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label66.ForeColor = Color.White;
+            label66.Location = new Point(842, 308);
+            label66.Margin = new Padding(4, 0, 4, 0);
+            label66.Name = "label66";
+            label66.Size = new Size(156, 22);
+            label66.TabIndex = 94;
+            label66.Text = "Physician's Name";
+            // 
+            // label65
+            // 
+            label65.AutoSize = true;
+            label65.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label65.ForeColor = Color.White;
+            label65.Location = new Point(27, 312);
+            label65.Margin = new Padding(4, 0, 4, 0);
+            label65.Name = "label65";
+            label65.Size = new Size(309, 22);
+            label65.TabIndex = 93;
+            label65.Text = "Date of last examination by a doctor";
+            // 
+            // dateTimePicker1
+            // 
+            dateTimePicker1.CalendarFont = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dateTimePicker1.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dateTimePicker1.Location = new Point(407, 308);
+            dateTimePicker1.Margin = new Padding(4, 3, 4, 3);
+            dateTimePicker1.Name = "dateTimePicker1";
+            dateTimePicker1.Size = new Size(382, 27);
+            dateTimePicker1.TabIndex = 92;
+            // 
+            // textBox19
+            // 
+            textBox19.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox19.Location = new Point(1388, 248);
+            textBox19.Margin = new Padding(4, 3, 4, 3);
+            textBox19.Name = "textBox19";
+            textBox19.Size = new Size(226, 27);
+            textBox19.TabIndex = 91;
+            // 
+            // label59
+            // 
+            label59.AutoSize = true;
+            label59.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label59.ForeColor = Color.White;
+            label59.Location = new Point(950, 248);
+            label59.Margin = new Padding(4, 0, 4, 0);
+            label59.Name = "label59";
+            label59.Size = new Size(312, 22);
+            label59.TabIndex = 90;
+            label59.Text = "How many children were born alive?";
+            // 
+            // textBox23
+            // 
+            textBox23.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox23.Location = new Point(1388, 209);
+            textBox23.Margin = new Padding(4, 3, 4, 3);
+            textBox23.Name = "textBox23";
+            textBox23.Size = new Size(226, 27);
+            textBox23.TabIndex = 89;
+            // 
+            // label64
+            // 
+            label64.AutoSize = true;
+            label64.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label64.ForeColor = Color.White;
+            label64.Location = new Point(950, 209);
+            label64.Margin = new Padding(4, 0, 4, 0);
+            label64.Name = "label64";
+            label64.Size = new Size(365, 22);
+            label64.TabIndex = 88;
+            label64.Text = "How many times have you been pregnant?";
+            // 
+            // textBox22
+            // 
+            textBox22.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox22.Location = new Point(702, 245);
+            textBox22.Margin = new Padding(4, 3, 4, 3);
+            textBox22.Name = "textBox22";
+            textBox22.Size = new Size(205, 27);
+            textBox22.TabIndex = 87;
+            // 
+            // label62
+            // 
+            label62.AutoSize = true;
+            label62.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label62.ForeColor = Color.White;
+            label62.Location = new Point(310, 245);
+            label62.Margin = new Padding(4, 0, 4, 0);
+            label62.Name = "label62";
+            label62.Size = new Size(326, 22);
+            label62.TabIndex = 86;
+            label62.Text = "How many days does your period last?";
+            // 
+            // textBox20
+            // 
+            textBox20.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox20.Location = new Point(33, 137);
+            textBox20.Margin = new Padding(4, 3, 4, 3);
+            textBox20.Name = "textBox20";
+            textBox20.Size = new Size(122, 27);
+            textBox20.TabIndex = 83;
+            // 
+            // label60
+            // 
+            label60.AutoSize = true;
+            label60.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label60.ForeColor = Color.White;
+            label60.Location = new Point(29, 105);
+            label60.Margin = new Padding(4, 0, 4, 0);
+            label60.Name = "label60";
+            label60.Size = new Size(311, 22);
+            label60.TabIndex = 82;
+            label60.Text = "Age when menstrual periods began:\r\n";
+            // 
+            // panel8
+            // 
+            panel8.Controls.Add(radioButton7);
+            panel8.Controls.Add(radioButton8);
+            panel8.Controls.Add(label61);
+            panel8.Location = new Point(28, 196);
+            panel8.Margin = new Padding(4, 3, 4, 3);
+            panel8.Name = "panel8";
+            panel8.Size = new Size(280, 83);
+            panel8.TabIndex = 81;
+            // 
+            // radioButton7
+            // 
+            radioButton7.AutoSize = true;
+            radioButton7.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButton7.ForeColor = Color.White;
+            radioButton7.Location = new Point(140, 46);
+            radioButton7.Margin = new Padding(4, 3, 4, 3);
+            radioButton7.Name = "radioButton7";
+            radioButton7.Size = new Size(51, 26);
+            radioButton7.TabIndex = 61;
+            radioButton7.TabStop = true;
+            radioButton7.Text = "No";
+            radioButton7.UseVisualStyleBackColor = true;
+            // 
+            // radioButton8
+            // 
+            radioButton8.AutoSize = true;
+            radioButton8.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButton8.ForeColor = Color.White;
+            radioButton8.Location = new Point(28, 46);
+            radioButton8.Margin = new Padding(4, 3, 4, 3);
+            radioButton8.Name = "radioButton8";
+            radioButton8.Size = new Size(56, 26);
+            radioButton8.TabIndex = 60;
+            radioButton8.TabStop = true;
+            radioButton8.Text = "Yes";
+            radioButton8.UseVisualStyleBackColor = true;
+            // 
+            // label61
+            // 
+            label61.AutoSize = true;
+            label61.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label61.ForeColor = Color.White;
+            label61.Location = new Point(0, 9);
+            label61.Margin = new Padding(4, 0, 4, 0);
+            label61.Name = "label61";
+            label61.Size = new Size(220, 22);
+            label61.TabIndex = 59;
+            label61.Text = "Are your periods regular?";
+            // 
+            // textBox21
+            // 
+            textBox21.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            textBox21.Location = new Point(702, 205);
+            textBox21.Margin = new Padding(4, 3, 4, 3);
+            textBox21.Name = "textBox21";
+            textBox21.Size = new Size(205, 27);
+            textBox21.TabIndex = 79;
+            // 
+            // label63
+            // 
+            label63.AutoSize = true;
+            label63.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label63.ForeColor = Color.White;
+            label63.Location = new Point(310, 205);
+            label63.Margin = new Padding(4, 0, 4, 0);
+            label63.Name = "label63";
+            label63.Size = new Size(257, 22);
+            label63.TabIndex = 78;
+            label63.Text = "If no, how often is it irregular?";
+            // 
+            // panel7
+            // 
+            panel7.BackColor = Color.FromArgb(6, 32, 43);
+            panel7.Controls.Add(label58);
+            panel7.Location = new Point(-2, 0);
+            panel7.Margin = new Padding(4, 3, 4, 3);
+            panel7.Name = "panel7";
+            panel7.Size = new Size(1652, 74);
+            panel7.TabIndex = 2;
+            // 
+            // label58
+            // 
+            label58.AutoSize = true;
+            label58.Font = new Font("Montserrat", 28F, FontStyle.Bold);
+            label58.ForeColor = Color.White;
+            label58.Location = new Point(9, 5);
+            label58.Margin = new Padding(4, 0, 4, 0);
+            label58.Name = "label58";
+            label58.Size = new Size(357, 52);
+            label58.TabIndex = 0;
+            label58.Text = "For Women Only";
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.FromArgb(6, 32, 43);
+            pictureBox1.Location = new Point(0, 0);
+            pictureBox1.Margin = new Padding(4, 3, 4, 3);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(1696, 98);
+            pictureBox1.TabIndex = 0;
+            pictureBox1.TabStop = false;
             // 
             // ElectronicHealthRecord
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1451, 779);
-            this.Controls.Add(this.flowLayoutPanel2);
-            this.Controls.Add(this.btnBack);
-            this.Controls.Add(this.label1);
-            this.Controls.Add(this.pictureBox1);
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.Name = "ElectronicHealthRecord";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Health Record Form";
-            this.flowLayoutPanel2.ResumeLayout(false);
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
-            this.panel4.ResumeLayout(false);
-            this.panel4.PerformLayout();
-            this.panel2.ResumeLayout(false);
-            this.panel2.PerformLayout();
-            this.panel3.ResumeLayout(false);
-            this.panel3.PerformLayout();
-            this.tableLayoutPanel2.ResumeLayout(false);
-            this.tableLayoutPanel2.PerformLayout();
-            this.tableLayoutPanel1.ResumeLayout(false);
-            this.tableLayoutPanel1.PerformLayout();
-            this.panel5.ResumeLayout(false);
-            this.panel5.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            this.panel6.ResumeLayout(false);
-            this.panel6.PerformLayout();
-            this.panel7.ResumeLayout(false);
-            this.panel7.PerformLayout();
-            this.panel8.ResumeLayout(false);
-            this.panel8.PerformLayout();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(1693, 899);
+            Controls.Add(flowLayoutPanel2);
+            Controls.Add(btnBack);
+            Controls.Add(label1);
+            Controls.Add(pictureBox1);
+            Icon = (Icon)resources.GetObject("$this.Icon");
+            Margin = new Padding(4, 3, 4, 3);
+            Name = "ElectronicHealthRecord";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Health Record Form";
+            flowLayoutPanel2.ResumeLayout(false);
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
+            panel4.ResumeLayout(false);
+            panel4.PerformLayout();
+            panel2.ResumeLayout(false);
+            panel2.PerformLayout();
+            panel3.ResumeLayout(false);
+            panel3.PerformLayout();
+            tableLayoutPanel2.ResumeLayout(false);
+            tableLayoutPanel2.PerformLayout();
+            tableLayoutPanel1.ResumeLayout(false);
+            tableLayoutPanel1.PerformLayout();
+            panel5.ResumeLayout(false);
+            panel5.PerformLayout();
+            panel6.ResumeLayout(false);
+            panel6.PerformLayout();
+            panel8.ResumeLayout(false);
+            panel8.PerformLayout();
+            panel7.ResumeLayout(false);
+            panel7.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

@@ -37,14 +37,6 @@ namespace BanaagClinicManagement.Menus
             RoundCards.RoundCard(loggedStudentsLabelWidget, 30);
             RoundCards.RoundCard(tasksLabelWidget, 30);
             RoundCards.RoundCard(dataTablePanel, 30);
-            RoundCards.RoundCard(panelForTaskPreview1, 30);
-            RoundCards.RoundCard(panelForTaskPreview2, 30);
-            RoundCards.RoundCard(panelForEventPreview1, 30);
-            RoundCards.RoundCard(panelForEventPreview2, 30);
-            RoundCards.RoundCard(panelForActivityPreview1, 30);
-            RoundCards.RoundCard(panelForActivityPreview2, 30);
-            RoundCards.RoundCard(panelForStudentLogPreview1, 30);
-            RoundCards.RoundCard(panelForStudentLogPreview2, 30);
             RoundCards.RoundCard(panel1, 30);
             RoundCards.RoundCard(panel5, 30);
             RoundCards.RoundCard(panel4, 30);

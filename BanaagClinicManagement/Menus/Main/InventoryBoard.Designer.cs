@@ -31,12 +31,13 @@
             label1 = new Label();
             flowLayoutPanel1 = new FlowLayoutPanel();
             panel1 = new Panel();
+            button1 = new Button();
             panel2 = new Panel();
             textBox1 = new TextBox();
-            button1 = new Button();
             d = new Panel();
             dataGridView1 = new DataGridView();
             panel7 = new Panel();
+            button4 = new Button();
             button3 = new Button();
             button2 = new Button();
             panel14 = new Panel();
@@ -69,7 +70,6 @@
             Supplier = new DataGridViewTextBoxColumn();
             Quantity = new DataGridViewTextBoxColumn();
             Status = new DataGridViewTextBoxColumn();
-            button4 = new Button();
             flowLayoutPanel1.SuspendLayout();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
@@ -87,12 +87,12 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Microsoft Sans Serif", 27.7499962F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Montserrat SemiBold", 27.7499962F, FontStyle.Bold);
             label1.ForeColor = Color.White;
-            label1.Location = new Point(23, 20);
+            label1.Location = new Point(28, 24);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(180, 42);
+            label1.Size = new Size(204, 51);
             label1.TabIndex = 2;
             label1.Text = "Inventory";
             // 
@@ -110,20 +110,33 @@
             // panel1
             // 
             panel1.BackColor = Color.FromArgb(6, 32, 43);
-            panel1.Controls.Add(panel2);
             panel1.Controls.Add(button1);
+            panel1.Controls.Add(panel2);
             panel1.Controls.Add(label1);
             panel1.Location = new Point(4, 3);
             panel1.Margin = new Padding(4, 3, 4, 3);
             panel1.Name = "panel1";
-            panel1.Size = new Size(1372, 92);
+            panel1.Size = new Size(1368, 98);
             panel1.TabIndex = 3;
+            // 
+            // button1
+            // 
+            button1.FlatStyle = FlatStyle.Popup;
+            button1.Font = new Font("Montserrat SemiBold", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button1.ForeColor = Color.White;
+            button1.Location = new Point(1232, 32);
+            button1.Margin = new Padding(5);
+            button1.Name = "button1";
+            button1.Size = new Size(75, 43);
+            button1.TabIndex = 9;
+            button1.Text = "Search";
+            button1.UseVisualStyleBackColor = true;
             // 
             // panel2
             // 
             panel2.Controls.Add(textBox1);
             panel2.Location = new Point(784, 28);
-            panel2.Margin = new Padding(5, 5, 5, 5);
+            panel2.Margin = new Padding(5);
             panel2.Name = "panel2";
             panel2.Size = new Size(441, 53);
             panel2.TabIndex = 8;
@@ -132,24 +145,11 @@
             // 
             textBox1.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             textBox1.Location = new Point(9, 12);
-            textBox1.Margin = new Padding(5, 5, 5, 5);
+            textBox1.Margin = new Padding(5);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(419, 26);
             textBox1.TabIndex = 0;
             textBox1.Text = "Search by name or ID no.";
-            // 
-            // button1
-            // 
-            button1.FlatStyle = FlatStyle.Popup;
-            button1.Font = new Font("Microsoft Sans Serif", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button1.ForeColor = Color.White;
-            button1.Location = new Point(1248, 20);
-            button1.Margin = new Padding(4, 3, 4, 3);
-            button1.Name = "button1";
-            button1.Size = new Size(75, 55);
-            button1.TabIndex = 7;
-            button1.Text = "[enterSearch]";
-            button1.UseVisualStyleBackColor = true;
             // 
             // d
             // 
@@ -160,7 +160,7 @@
             d.Controls.Add(panel3);
             d.Controls.Add(enrolledStudentsLabelWidget);
             d.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            d.Location = new Point(4, 101);
+            d.Location = new Point(4, 107);
             d.Margin = new Padding(4, 3, 4, 3);
             d.Name = "d";
             d.Size = new Size(1372, 805);
@@ -173,15 +173,15 @@
             dataGridView1.BackgroundColor = SystemColors.ButtonHighlight;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Location = new Point(40, 263);
-            dataGridView1.Margin = new Padding(2, 2, 2, 2);
+            dataGridView1.Margin = new Padding(2);
+            dataGridView1.MultiSelect = false;
             dataGridView1.Name = "dataGridView1";
+            dataGridView1.ReadOnly = true;
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.RowTemplate.Height = 24;
+            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dataGridView1.Size = new Size(1296, 481);
             dataGridView1.TabIndex = 6;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.MultiSelect = false;
-            dataGridView1.ReadOnly = true;
             dataGridView1.RowPostPaint += dgvInventory_RowPostPaint;
             // 
             // panel7
@@ -200,14 +200,29 @@
             panel7.Size = new Size(1312, 112);
             panel7.TabIndex = 5;
             // 
+            // button4
+            // 
+            button4.BackColor = Color.FromArgb(255, 255, 192);
+            button4.FlatStyle = FlatStyle.Popup;
+            button4.Font = new Font("Microsoft Sans Serif", 34F, FontStyle.Bold);
+            button4.Location = new Point(1224, 22);
+            button4.Margin = new Padding(2);
+            button4.Name = "button4";
+            button4.Size = new Size(72, 64);
+            button4.TabIndex = 8;
+            button4.Text = "-";
+            button4.UseVisualStyleBackColor = false;
+            button4.Click += removeItemBtn_Click;
+            // 
             // button3
             // 
             button3.BackColor = Color.FromArgb(255, 255, 192);
-            button3.Font = new Font("Microsoft Sans Serif", 21.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button3.Location = new Point(1144, 16);
-            button3.Margin = new Padding(2, 2, 2, 2);
+            button3.FlatStyle = FlatStyle.Popup;
+            button3.Font = new Font("Microsoft Sans Serif", 32F, FontStyle.Bold);
+            button3.Location = new Point(1144, 22);
+            button3.Margin = new Padding(2);
             button3.Name = "button3";
-            button3.Size = new Size(56, 47);
+            button3.Size = new Size(72, 64);
             button3.TabIndex = 8;
             button3.Text = "+";
             button3.UseVisualStyleBackColor = false;
@@ -216,11 +231,12 @@
             // button2
             // 
             button2.BackColor = Color.FromArgb(255, 255, 192);
+            button2.FlatStyle = FlatStyle.Popup;
             button2.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Bold);
             button2.Location = new Point(1008, 16);
-            button2.Margin = new Padding(2, 2, 2, 2);
+            button2.Margin = new Padding(2);
             button2.Name = "button2";
-            button2.Size = new Size(121, 47);
+            button2.Size = new Size(121, 73);
             button2.TabIndex = 7;
             button2.Text = "Refresh";
             button2.UseVisualStyleBackColor = false;
@@ -245,7 +261,7 @@
             comboBox3.IntegralHeight = false;
             comboBox3.ItemHeight = 20;
             comboBox3.Location = new Point(159, 28);
-            comboBox3.Margin = new Padding(2, 2, 2, 2);
+            comboBox3.Margin = new Padding(2);
             comboBox3.Name = "comboBox3";
             comboBox3.Size = new Size(146, 28);
             comboBox3.TabIndex = 4;
@@ -291,7 +307,7 @@
             comboBox2.IntegralHeight = false;
             comboBox2.ItemHeight = 20;
             comboBox2.Location = new Point(135, 28);
-            comboBox2.Margin = new Padding(2, 2, 2, 2);
+            comboBox2.Margin = new Padding(2);
             comboBox2.Name = "comboBox2";
             comboBox2.Size = new Size(170, 28);
             comboBox2.TabIndex = 4;
@@ -337,7 +353,7 @@
             comboBox1.IntegralHeight = false;
             comboBox1.ItemHeight = 20;
             comboBox1.Location = new Point(135, 28);
-            comboBox1.Margin = new Padding(2, 2, 2, 2);
+            comboBox1.Margin = new Padding(2);
             comboBox1.Name = "comboBox1";
             comboBox1.Size = new Size(170, 28);
             comboBox1.TabIndex = 4;
@@ -543,19 +559,6 @@
             Status.Name = "Status";
             Status.Width = 150;
             // 
-            // button4
-            // 
-            button4.BackColor = Color.FromArgb(255, 255, 192);
-            button4.Font = new Font("Microsoft Sans Serif", 21.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button4.Location = new Point(1224, 16);
-            button4.Margin = new Padding(2);
-            button4.Name = "button4";
-            button4.Size = new Size(56, 47);
-            button4.TabIndex = 8;
-            button4.Text = "-";
-            button4.UseVisualStyleBackColor = false;
-            button4.Click += removeItemBtn_Click;
-            // 
             // InventoryBoard
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -596,7 +599,6 @@
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Panel d;
-        private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Panel enrolledStudentsLabelWidget;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Panel panel8;
@@ -634,5 +636,6 @@
         private Label label6;
         private Panel panel15;
         private Button button4;
+        private Button button1;
     }
 }

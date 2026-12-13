@@ -41,6 +41,7 @@
             eHRDashboard = new Button();
             mainPanel = new Panel();
             homePage1 = new BanaagClinicManagement.Menus.HomePage();
+            button1 = new Button();
             sideBarPanel.SuspendLayout();
             mainPanel.SuspendLayout();
             SuspendLayout();
@@ -52,6 +53,7 @@
             sideBarPanel.Controls.Add(logOut);
             sideBarPanel.Controls.Add(adminName);
             sideBarPanel.Controls.Add(label2);
+            sideBarPanel.Controls.Add(button1);
             sideBarPanel.Controls.Add(calendarTrackerDashboard);
             sideBarPanel.Controls.Add(inventoryDashboard);
             sideBarPanel.Controls.Add(emergencyPlanDashboard);
@@ -67,21 +69,21 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Montserrat Medium", 8.249999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Montserrat Medium", 10F, FontStyle.Bold);
             label1.ForeColor = Color.White;
             label1.Location = new Point(19, 175);
             label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(38, 15);
+            label1.Size = new Size(47, 20);
             label1.TabIndex = 9;
             label1.Text = "MAIN";
             // 
             // logOut
             // 
             logOut.FlatStyle = FlatStyle.Popup;
-            logOut.Font = new Font("Montserrat", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            logOut.Font = new Font("Montserrat", 12F, FontStyle.Bold);
             logOut.ForeColor = Color.White;
-            logOut.Location = new Point(32, 512);
+            logOut.Location = new Point(32, 592);
             logOut.Margin = new Padding(6);
             logOut.Name = "logOut";
             logOut.Size = new Size(271, 55);
@@ -94,7 +96,7 @@
             // adminName
             // 
             adminName.FlatStyle = FlatStyle.Popup;
-            adminName.Font = new Font("Montserrat ExtraBold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            adminName.Font = new Font("Montserrat ExtraBold", 13.25F, FontStyle.Bold);
             adminName.ForeColor = Color.White;
             adminName.Location = new Point(28, 83);
             adminName.Margin = new Padding(4, 3, 4, 3);
@@ -109,19 +111,19 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Montserrat Medium", 8.249999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Font = new Font("Montserrat Medium", 10F, FontStyle.Bold);
             label2.ForeColor = Color.White;
-            label2.Location = new Point(19, 489);
+            label2.Location = new Point(19, 569);
             label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
-            label2.Size = new Size(60, 15);
+            label2.Size = new Size(78, 20);
             label2.TabIndex = 7;
             label2.Text = "SETTINGS";
             // 
             // calendarTrackerDashboard
             // 
             calendarTrackerDashboard.FlatStyle = FlatStyle.Popup;
-            calendarTrackerDashboard.Font = new Font("Montserrat", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            calendarTrackerDashboard.Font = new Font("Montserrat", 12F, FontStyle.Bold);
             calendarTrackerDashboard.ForeColor = Color.White;
             calendarTrackerDashboard.Location = new Point(28, 415);
             calendarTrackerDashboard.Margin = new Padding(6);
@@ -136,7 +138,7 @@
             // inventoryDashboard
             // 
             inventoryDashboard.FlatStyle = FlatStyle.Popup;
-            inventoryDashboard.Font = new Font("Montserrat", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            inventoryDashboard.Font = new Font("Montserrat", 12F, FontStyle.Bold);
             inventoryDashboard.ForeColor = Color.White;
             inventoryDashboard.Location = new Point(28, 360);
             inventoryDashboard.Margin = new Padding(6);
@@ -151,7 +153,7 @@
             // emergencyPlanDashboard
             // 
             emergencyPlanDashboard.FlatStyle = FlatStyle.Popup;
-            emergencyPlanDashboard.Font = new Font("Montserrat", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            emergencyPlanDashboard.Font = new Font("Montserrat", 12F, FontStyle.Bold);
             emergencyPlanDashboard.ForeColor = Color.White;
             emergencyPlanDashboard.Location = new Point(28, 305);
             emergencyPlanDashboard.Margin = new Padding(6);
@@ -166,7 +168,7 @@
             // oPRDashboard
             // 
             oPRDashboard.FlatStyle = FlatStyle.Popup;
-            oPRDashboard.Font = new Font("Montserrat", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            oPRDashboard.Font = new Font("Montserrat", 12F, FontStyle.Bold);
             oPRDashboard.ForeColor = Color.White;
             oPRDashboard.Location = new Point(28, 249);
             oPRDashboard.Margin = new Padding(6);
@@ -181,7 +183,7 @@
             // eHRDashboard
             // 
             eHRDashboard.FlatStyle = FlatStyle.Popup;
-            eHRDashboard.Font = new Font("Montserrat", 8.999999F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            eHRDashboard.Font = new Font("Montserrat", 12F, FontStyle.Bold);
             eHRDashboard.ForeColor = Color.White;
             eHRDashboard.Location = new Point(28, 194);
             eHRDashboard.Margin = new Padding(6);
@@ -213,6 +215,21 @@
             homePage1.Name = "homePage1";
             homePage1.Size = new Size(1409, 899);
             homePage1.TabIndex = 0;
+            // 
+            // button1
+            // 
+            button1.FlatStyle = FlatStyle.Popup;
+            button1.Font = new Font("Montserrat", 12F, FontStyle.Bold);
+            button1.ForeColor = Color.White;
+            button1.Location = new Point(28, 472);
+            button1.Margin = new Padding(6);
+            button1.Name = "button1";
+            button1.Size = new Size(271, 55);
+            button1.TabIndex = 5;
+            button1.Text = "Audit Logs";
+            button1.TextAlign = ContentAlignment.MiddleLeft;
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += CalendarTrackerDashboard_Click;
             // 
             // Dashboard
             // 
@@ -246,5 +263,6 @@
         private System.Windows.Forms.Button logOut;
         private System.Windows.Forms.Label label1;
         private Menus.HomePage homePage1;
+        private Button button1;
     }
 }

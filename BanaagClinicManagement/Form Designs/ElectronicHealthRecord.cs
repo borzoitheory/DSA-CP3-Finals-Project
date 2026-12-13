@@ -39,6 +39,7 @@ namespace BanaagClinicManagement
             _editingRecord = recordToEdit;
 
             WireLiveCalculations();
+            PopulateComboBoxOptions();
             WireConditionalSectionControls();
 
             if (_editingRecord != null)

@@ -41,7 +41,6 @@
             label53 = new Label();
             label37 = new Label();
             label36 = new Label();
-            label14 = new Label();
             label15 = new Label();
             label34 = new Label();
             textBox1 = new TextBox();
@@ -181,6 +180,8 @@
             panel7 = new Panel();
             label58 = new Label();
             pictureBox1 = new PictureBox();
+            label14 = new Label();
+            label67 = new Label();
             flowLayoutPanel2.SuspendLayout();
             panel1.SuspendLayout();
             panel4.SuspendLayout();
@@ -249,7 +250,6 @@
             panel1.Controls.Add(label53);
             panel1.Controls.Add(label37);
             panel1.Controls.Add(label36);
-            panel1.Controls.Add(label14);
             panel1.Controls.Add(label15);
             panel1.Controls.Add(label34);
             panel1.Controls.Add(textBox1);
@@ -362,7 +362,7 @@
             label53.BackColor = Color.Transparent;
             label53.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label53.ForeColor = Color.FromArgb(224, 0, 0);
-            label53.Location = new Point(1316, 275);
+            label53.Location = new Point(1264, 275);
             label53.Margin = new Padding(4, 0, 4, 0);
             label53.Name = "label53";
             label53.Size = new Size(16, 22);
@@ -375,7 +375,7 @@
             label37.BackColor = Color.Transparent;
             label37.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label37.ForeColor = Color.FromArgb(224, 0, 0);
-            label37.Location = new Point(607, 275);
+            label37.Location = new Point(576, 275);
             label37.Margin = new Padding(4, 0, 4, 0);
             label37.Name = "label37";
             label37.Size = new Size(16, 22);
@@ -388,25 +388,12 @@
             label36.BackColor = Color.Transparent;
             label36.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label36.ForeColor = Color.FromArgb(224, 0, 0);
-            label36.Location = new Point(261, 275);
+            label36.Location = new Point(216, 275);
             label36.Margin = new Padding(4, 0, 4, 0);
             label36.Name = "label36";
             label36.Size = new Size(16, 22);
             label36.TabIndex = 45;
             label36.Text = "*";
-            // 
-            // label14
-            // 
-            label14.AutoSize = true;
-            label14.BackColor = Color.Transparent;
-            label14.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label14.ForeColor = Color.FromArgb(224, 0, 0);
-            label14.Location = new Point(1576, 368);
-            label14.Margin = new Padding(4, 0, 4, 0);
-            label14.Name = "label14";
-            label14.Size = new Size(16, 22);
-            label14.TabIndex = 44;
-            label14.Text = "*";
             // 
             // label15
             // 
@@ -414,7 +401,7 @@
             label15.BackColor = Color.Transparent;
             label15.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label15.ForeColor = Color.FromArgb(224, 0, 0);
-            label15.Location = new Point(1534, 277);
+            label15.Location = new Point(1528, 277);
             label15.Margin = new Padding(4, 0, 4, 0);
             label15.Name = "label15";
             label15.Size = new Size(16, 22);
@@ -460,7 +447,7 @@
             label33.BackColor = Color.Transparent;
             label33.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label33.ForeColor = Color.FromArgb(224, 0, 0);
-            label33.Location = new Point(478, 367);
+            label33.Location = new Point(464, 367);
             label33.Margin = new Padding(4, 0, 4, 0);
             label33.Name = "label33";
             label33.Size = new Size(16, 22);
@@ -473,7 +460,7 @@
             label32.BackColor = Color.Transparent;
             label32.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label32.ForeColor = Color.FromArgb(224, 0, 0);
-            label32.Location = new Point(147, 367);
+            label32.Location = new Point(136, 367);
             label32.Margin = new Padding(4, 0, 4, 0);
             label32.Name = "label32";
             label32.Size = new Size(16, 22);
@@ -486,7 +473,7 @@
             label30.BackColor = Color.Transparent;
             label30.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label30.ForeColor = Color.FromArgb(224, 0, 0);
-            label30.Location = new Point(1465, 91);
+            label30.Location = new Point(1464, 91);
             label30.Margin = new Padding(4, 0, 4, 0);
             label30.Name = "label30";
             label30.Size = new Size(16, 22);
@@ -536,7 +523,7 @@
             label28.BackColor = Color.Transparent;
             label28.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label28.ForeColor = Color.FromArgb(224, 0, 0);
-            label28.Location = new Point(1139, 92);
+            label28.Location = new Point(1128, 92);
             label28.Margin = new Padding(4, 0, 4, 0);
             label28.Name = "label28";
             label28.Size = new Size(16, 22);
@@ -549,7 +536,7 @@
             label27.BackColor = Color.Transparent;
             label27.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label27.ForeColor = Color.FromArgb(224, 0, 0);
-            label27.Location = new Point(243, 181);
+            label27.Location = new Point(208, 181);
             label27.Margin = new Padding(4, 0, 4, 0);
             label27.Name = "label27";
             label27.Size = new Size(16, 22);
@@ -562,7 +549,7 @@
             label26.BackColor = Color.Transparent;
             label26.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label26.ForeColor = Color.FromArgb(224, 0, 0);
-            label26.Location = new Point(968, 183);
+            label26.Location = new Point(960, 183);
             label26.Margin = new Padding(4, 0, 4, 0);
             label26.Name = "label26";
             label26.Size = new Size(16, 22);
@@ -575,7 +562,7 @@
             label25.BackColor = Color.Transparent;
             label25.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label25.ForeColor = Color.FromArgb(224, 0, 0);
-            label25.Location = new Point(818, 90);
+            label25.Location = new Point(800, 90);
             label25.Margin = new Padding(4, 0, 4, 0);
             label25.Name = "label25";
             label25.Size = new Size(16, 22);
@@ -588,7 +575,7 @@
             label24.BackColor = Color.Transparent;
             label24.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label24.ForeColor = Color.FromArgb(224, 0, 0);
-            label24.Location = new Point(467, 90);
+            label24.Location = new Point(456, 90);
             label24.Margin = new Padding(4, 0, 4, 0);
             label24.Name = "label24";
             label24.Size = new Size(16, 22);
@@ -601,7 +588,7 @@
             label6.BackColor = Color.Transparent;
             label6.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label6.ForeColor = Color.FromArgb(224, 0, 0);
-            label6.Location = new Point(140, 90);
+            label6.Location = new Point(128, 90);
             label6.Margin = new Padding(4, 0, 4, 0);
             label6.Name = "label6";
             label6.Size = new Size(16, 22);
@@ -908,6 +895,7 @@
             // panel2
             // 
             panel2.BackColor = Color.FromArgb(7, 122, 125);
+            panel2.Controls.Add(label67);
             panel2.Controls.Add(textBox18);
             panel2.Controls.Add(label57);
             panel2.Controls.Add(textBox4);
@@ -995,6 +983,7 @@
             // 
             // panel3
             // 
+            panel3.Controls.Add(label14);
             panel3.Controls.Add(radioButton3);
             panel3.Controls.Add(radioButton4);
             panel3.Controls.Add(label47);
@@ -2149,6 +2138,32 @@
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
             // 
+            // label14
+            // 
+            label14.AutoSize = true;
+            label14.BackColor = Color.Transparent;
+            label14.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label14.ForeColor = Color.FromArgb(224, 0, 0);
+            label14.Location = new Point(220, 8);
+            label14.Margin = new Padding(4, 0, 4, 0);
+            label14.Name = "label14";
+            label14.Size = new Size(16, 22);
+            label14.TabIndex = 101;
+            label14.Text = "*";
+            // 
+            // label67
+            // 
+            label67.AutoSize = true;
+            label67.BackColor = Color.Transparent;
+            label67.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label67.ForeColor = Color.FromArgb(224, 0, 0);
+            label67.Location = new Point(128, 1296);
+            label67.Margin = new Padding(4, 0, 4, 0);
+            label67.Name = "label67";
+            label67.Size = new Size(16, 22);
+            label67.TabIndex = 102;
+            label67.Text = "*";
+            // 
             // ElectronicHealthRecord
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -2270,7 +2285,6 @@
         private System.Windows.Forms.Label label30;
         private System.Windows.Forms.Label label11;
         private System.Windows.Forms.Label label31;
-        private System.Windows.Forms.Label label14;
         private System.Windows.Forms.Label label15;
         private System.Windows.Forms.Label label34;
         private System.Windows.Forms.TextBox textBox1;
@@ -2343,5 +2357,7 @@
         private System.Windows.Forms.Label label69;
         private System.Windows.Forms.TextBox textBox26;
         private System.Windows.Forms.Button btnSubmitEHR;
+        private Label label67;
+        private Label label14;
     }
 }

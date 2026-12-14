@@ -22,13 +22,23 @@ namespace BanaagClinicManagement.DatabaseSyst.Services.OPRServicesDataBase
             return record;
         }
 
-        public async Task UpdateRecordAsync(Entity.OutpatientRecord record)
+        public async Task UpdateRecordAsync(Entity.OutpatientRecord updated)
         {
-            if (record == null)
-                throw new ArgumentNullException(nameof(record));
-
             await using var db = new AppDbContext();
-            db.OutpatientRecords.Update(record); // match DbSet name in AppDbContext
+            Entity.OutpatientRecord? existing = await db.OutpatientRecords
+                .FirstOrDefaultAsync(r => r.OutpatientRecordID == updated.OutpatientRecordID);
+
+            if (existing is null)
+                throw new InvalidOperationException("Outpatient record was not found.");
+
+            existing.StudentEHRID = updated.StudentEHRID;
+            existing.StudentNumber = updated.StudentNumber;
+            existing.LogAt = updated.LogAt;
+            existing.Description = updated.Description;
+            existing.Diagnosis = updated.Diagnosis;
+            existing.Medication = updated.Medication;
+            existing.DateRemove = updated.DateRemove;
+
             await db.SaveChangesAsync();
         }
 

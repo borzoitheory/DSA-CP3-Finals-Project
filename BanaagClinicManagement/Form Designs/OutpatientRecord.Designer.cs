@@ -30,6 +30,12 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(OutpatientRecord));
             panel1 = new Panel();
+            label12 = new Label();
+            label11 = new Label();
+            label10 = new Label();
+            label9 = new Label();
+            label8 = new Label();
+            label6 = new Label();
             label2 = new Label();
             txtDescription = new TextBox();
             btnSubmitOPR = new Button();
@@ -53,6 +59,12 @@
             // panel1
             // 
             panel1.BackColor = Color.FromArgb(7, 122, 125);
+            panel1.Controls.Add(label12);
+            panel1.Controls.Add(label11);
+            panel1.Controls.Add(label10);
+            panel1.Controls.Add(label9);
+            panel1.Controls.Add(label8);
+            panel1.Controls.Add(label6);
             panel1.Controls.Add(label2);
             panel1.Controls.Add(txtDescription);
             panel1.Controls.Add(btnSubmitOPR);
@@ -74,6 +86,84 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(1195, 571);
             panel1.TabIndex = 0;
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.BackColor = Color.Transparent;
+            label12.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label12.ForeColor = Color.FromArgb(224, 0, 0);
+            label12.Location = new Point(784, 128);
+            label12.Margin = new Padding(4, 0, 4, 0);
+            label12.Name = "label12";
+            label12.Size = new Size(16, 22);
+            label12.TabIndex = 109;
+            label12.Text = "*";
+            // 
+            // label11
+            // 
+            label11.AutoSize = true;
+            label11.BackColor = Color.Transparent;
+            label11.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label11.ForeColor = Color.FromArgb(224, 0, 0);
+            label11.Location = new Point(544, 128);
+            label11.Margin = new Padding(4, 0, 4, 0);
+            label11.Name = "label11";
+            label11.Size = new Size(16, 22);
+            label11.TabIndex = 108;
+            label11.Text = "*";
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.BackColor = Color.Transparent;
+            label10.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label10.ForeColor = Color.FromArgb(224, 0, 0);
+            label10.Location = new Point(160, 400);
+            label10.Margin = new Padding(4, 0, 4, 0);
+            label10.Name = "label10";
+            label10.Size = new Size(16, 22);
+            label10.TabIndex = 107;
+            label10.Text = "*";
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.BackColor = Color.Transparent;
+            label9.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label9.ForeColor = Color.FromArgb(224, 0, 0);
+            label9.Location = new Point(144, 312);
+            label9.Margin = new Padding(4, 0, 4, 0);
+            label9.Name = "label9";
+            label9.Size = new Size(16, 22);
+            label9.TabIndex = 106;
+            label9.Text = "*";
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.BackColor = Color.Transparent;
+            label8.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label8.ForeColor = Color.FromArgb(224, 0, 0);
+            label8.Location = new Point(152, 208);
+            label8.Margin = new Padding(4, 0, 4, 0);
+            label8.Name = "label8";
+            label8.Size = new Size(16, 22);
+            label8.TabIndex = 105;
+            label8.Text = "*";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.BackColor = Color.Transparent;
+            label6.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.ForeColor = Color.FromArgb(224, 0, 0);
+            label6.Location = new Point(168, 128);
+            label6.Margin = new Padding(4, 0, 4, 0);
+            label6.Name = "label6";
+            label6.Size = new Size(16, 22);
+            label6.TabIndex = 104;
+            label6.Text = "*";
             // 
             // label2
             // 
@@ -186,9 +276,9 @@
             label4.Location = new Point(398, 131);
             label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
-            label4.Size = new Size(227, 22);
+            label4.Size = new Size(150, 22);
             label4.TabIndex = 60;
-            label4.Text = "Student / Employee ID No.";
+            label4.Text = "Student Number";
             // 
             // label3
             // 
@@ -297,5 +387,11 @@
         private System.Windows.Forms.Button btnSubmitOPR;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.TextBox txtDescription;
+        private Label label12;
+        private Label label11;
+        private Label label10;
+        private Label label9;
+        private Label label8;
+        private Label label6;
     }
 }

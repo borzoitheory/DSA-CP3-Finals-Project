@@ -70,7 +70,7 @@
             panel3.Location = new Point(4, 107);
             panel3.Margin = new Padding(4, 3, 4, 3);
             panel3.Name = "panel3";
-            panel3.Size = new Size(1368, 765);
+            panel3.Size = new Size(1368, 773);
             panel3.TabIndex = 1;
             // 
             // panel10
@@ -259,7 +259,7 @@
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.RowTemplate.Height = 24;
-            dataGridView1.Size = new Size(1352, 544);
+            dataGridView1.Size = new Size(1352, 560);
             dataGridView1.TabIndex = 13;
             // 
             // label9
@@ -293,7 +293,7 @@
             flowLayoutPanel1.Location = new Point(8, 8);
             flowLayoutPanel1.Margin = new Padding(4, 3, 4, 3);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
-            flowLayoutPanel1.Size = new Size(1372, 868);
+            flowLayoutPanel1.Size = new Size(1372, 880);
             flowLayoutPanel1.TabIndex = 4;
             // 
             // panel2

@@ -147,6 +147,12 @@ namespace BanaagClinicManagement.Migrations
                         .HasMaxLength(500)
                         .HasColumnType("nvarchar(500)");
 
+                    b.Property<DateTime>("DateLogged")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime?>("DateRemove")
+                        .HasColumnType("datetime2");
+
                     b.Property<string>("EmergencyContact")
                         .IsRequired()
                         .HasMaxLength(150)
@@ -161,6 +167,11 @@ namespace BanaagClinicManagement.Migrations
                         .IsRequired()
                         .HasMaxLength(500)
                         .HasColumnType("nvarchar(500)");
+
+                    b.Property<string>("PhoneNumber")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.Property<int?>("StudentEHRID")
                         .HasColumnType("int");
@@ -522,6 +533,9 @@ namespace BanaagClinicManagement.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("OutpatientRecordID"));
 
+                    b.Property<DateTime>("DateLogged")
+                        .HasColumnType("datetime2");
+
                     b.Property<DateTime?>("DateRemove")
                         .HasColumnType("datetime2");
 
@@ -545,6 +559,10 @@ namespace BanaagClinicManagement.Migrations
 
                     b.Property<int?>("StudentEHRID")
                         .HasColumnType("int");
+
+                    b.Property<string>("StudentNumber")
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.HasKey("OutpatientRecordID");
 

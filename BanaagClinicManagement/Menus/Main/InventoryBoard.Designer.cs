@@ -104,7 +104,7 @@
             flowLayoutPanel1.Location = new Point(8, 8);
             flowLayoutPanel1.Margin = new Padding(4, 3, 4, 3);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
-            flowLayoutPanel1.Size = new Size(1376, 868);
+            flowLayoutPanel1.Size = new Size(1376, 880);
             flowLayoutPanel1.TabIndex = 3;
             // 
             // panel1
@@ -173,7 +173,7 @@
             dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView1.BackgroundColor = SystemColors.ButtonHighlight;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(40, 263);
+            dataGridView1.Location = new Point(16, 263);
             dataGridView1.Margin = new Padding(2);
             dataGridView1.MultiSelect = false;
             dataGridView1.Name = "dataGridView1";
@@ -181,7 +181,7 @@
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.RowTemplate.Height = 24;
             dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.Size = new Size(1296, 481);
+            dataGridView1.Size = new Size(1344, 497);
             dataGridView1.TabIndex = 6;
             dataGridView1.RowPostPaint += dgvInventory_RowPostPaint;
             // 

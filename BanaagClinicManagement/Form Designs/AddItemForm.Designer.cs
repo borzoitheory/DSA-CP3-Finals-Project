@@ -65,6 +65,10 @@
             titlePanel = new Panel();
             titleLabel = new Label();
             btnBack = new Button();
+            label6 = new Label();
+            label1 = new Label();
+            label4 = new Label();
+            label5 = new Label();
             wholePanel.SuspendLayout();
             bodyPanel.SuspendLayout();
             previewPanel.SuspendLayout();
@@ -250,6 +254,10 @@
             // bodyPanel
             // 
             bodyPanel.BackColor = Color.FromArgb(7, 122, 125);
+            bodyPanel.Controls.Add(label5);
+            bodyPanel.Controls.Add(label1);
+            bodyPanel.Controls.Add(label4);
+            bodyPanel.Controls.Add(label6);
             bodyPanel.Controls.Add(previewPanel);
             bodyPanel.Controls.Add(itemNameLabel);
             bodyPanel.Controls.Add(stockQuantityForReorderLabel);
@@ -463,6 +471,58 @@
             btnBack.Text = "<";
             btnBack.UseVisualStyleBackColor = false;
             // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.BackColor = Color.Transparent;
+            label6.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.ForeColor = Color.FromArgb(224, 0, 0);
+            label6.Location = new Point(128, 40);
+            label6.Margin = new Padding(4, 0, 4, 0);
+            label6.Name = "label6";
+            label6.Size = new Size(16, 22);
+            label6.TabIndex = 35;
+            label6.Text = "*";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.ForeColor = Color.FromArgb(224, 0, 0);
+            label1.Location = new Point(136, 136);
+            label1.Margin = new Padding(4, 0, 4, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(16, 22);
+            label1.TabIndex = 35;
+            label1.Text = "*";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.BackColor = Color.Transparent;
+            label4.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.FromArgb(224, 0, 0);
+            label4.Location = new Point(432, 40);
+            label4.Margin = new Padding(4, 0, 4, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(16, 22);
+            label4.TabIndex = 35;
+            label4.Text = "*";
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.BackColor = Color.Transparent;
+            label5.Font = new Font("Montserrat Medium", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.FromArgb(224, 0, 0);
+            label5.Location = new Point(608, 136);
+            label5.Margin = new Padding(4, 0, 4, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(16, 22);
+            label5.TabIndex = 35;
+            label5.Text = "*";
+            // 
             // AddItemForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -520,5 +580,9 @@
         private Label inputSupplierPreviewLabel;
         private Label categoryPreviewLabel;
         private Label supplierPreviewLabel;
+        private Label label5;
+        private Label label1;
+        private Label label4;
+        private Label label6;
     }
 }

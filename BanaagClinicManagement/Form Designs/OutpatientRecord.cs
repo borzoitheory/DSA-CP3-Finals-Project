@@ -63,7 +63,9 @@ namespace BanaagClinicManagement.Form_Designs
                 : string.Join(" ", new[] { student.FirstName, student.MiddleName, student.LastName }
                     .Where(s => !string.IsNullOrWhiteSpace(s)));
 
-            dateVisitLog.Value = DateTime.Today;
+            txtID.Text = r.StudentNumber ?? string.Empty;
+
+            dateVisitLog.Value = r.LogAt == default ? DateTime.Today : r.LogAt;
             txtDescription.Text = r.Description ?? string.Empty;
             txtDiagnosis.Text = r.Diagnosis ?? string.Empty;
             txtMedication.Text = r.Medication ?? string.Empty;
@@ -77,23 +79,47 @@ namespace BanaagClinicManagement.Form_Designs
 
             // Match r.Date / r.VisitDate to the actual DateTime property on Entity.OutpatientRecord
             target.LogAt = dateVisitLog.Value.Date;
+            target.StudentNumber = string.IsNullOrWhiteSpace(txtID.Text) ? null : txtID.Text.Trim();
             target.Description = txtDescription.Text.Trim();
             target.Diagnosis = txtDiagnosis.Text.Trim();
             target.Medication = string.IsNullOrWhiteSpace(txtMedication.Text)
                 ? "None"
                 : txtMedication.Text.Trim();
 
-            int? matchedEhrId = await _service.FindMatchingStudentEhrIdAsync(null, enteredName);
+            string? enteredStudentNo = string.IsNullOrWhiteSpace(txtID.Text) ? null : txtID.Text.Trim();
+            target.StudentNumber = enteredStudentNo;
+
+            int? matchedEhrId = await _service.FindMatchingStudentEhrIdAsync(enteredStudentNo, enteredName);
+
             if (matchedEhrId.HasValue)
             {
                 target.StudentEHRID = matchedEhrId.Value;
                 target.StudentEHR = null;
             }
-            else if (!IsEditMode)
+            else if (IsEditMode && target.StudentEHRID.HasValue)
             {
-                target.StudentEHRID = null;
+                // Keep the existing linked StudentEHRID when updating an already-linked record
+                target.StudentEHR = null;
             }
+            else
+            {
+                DialogResult proceedUnlinked = MessageBox.Show(
+                    $"No matching Student/Employee EHR record was found for \"{enteredName}\".\n\n" +
+                    "This outpatient record will be saved as an Unlinked Patient.\n" +
+                    "Do you still want to proceed?",
+                    "Patient EHR Not Found",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Warning,
+                    MessageBoxDefaultButton.Button2);
 
+                if (proceedUnlinked != DialogResult.Yes)
+                {
+                    return null;
+                }
+
+                target.StudentEHRID = null;
+                target.StudentEHR = null;
+            }
             return target;
         }
 
@@ -107,29 +133,24 @@ namespace BanaagClinicManagement.Form_Designs
 
         private async void btnSubmitOPR_Click(object sender, EventArgs e)
         {
-            if (_isSubmitting)
-                return;
-
-            if (!_logic.ValidateAll())
-                return;
-
-            _isSubmitting = true;
             btnSubmitOPR.Enabled = false;
-
             try
             {
-                Entity.OutpatientRecord entity = await BuildEntityFromFormAsync();
+                Entity.OutpatientRecord? entity = await BuildEntityFromFormAsync();
+                if (entity is null)
+                    return;
 
                 if (IsEditMode)
                 {
                     await _service.UpdateRecordAsync(entity);
-                    MessageBox.Show("Outpatient record updated successfully.", "Updated",
+                    MessageBox.Show("Outpatient record updated successfully.", "Success",
                         MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
+
                 else
                 {
                     await _service.AddRecordAsync(entity);
-                    MessageBox.Show("Outpatient record saved successfully.", "Saved",
+                    MessageBox.Show("Outpatient record saved successfully.", "Success",
                         MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
 
@@ -139,20 +160,16 @@ namespace BanaagClinicManagement.Form_Designs
             }
             catch (Exception ex)
             {
-                string details = ex.InnerException?.InnerException?.Message
+                string msg = ex.InnerException?.InnerException?.Message
                     ?? ex.InnerException?.Message
                     ?? ex.Message;
-
-                MessageBox.Show($"Failed to save outpatient record:\n\n{details}", "Database Error",
+                MessageBox.Show($"Failed to save outpatient record:\n\n{msg}", "Database Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
             finally
             {
                 if (!this.IsDisposed)
-                {
-                    _isSubmitting = false;
                     btnSubmitOPR.Enabled = true;
-                }
             }
         }
     }

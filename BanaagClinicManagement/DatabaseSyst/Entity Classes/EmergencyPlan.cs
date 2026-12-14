@@ -20,6 +20,9 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
         [MaxLength(150)]
         public string EmergencyContact { get; set; } = string.Empty;
 
+        [MaxLength(50)]
+        public string PhoneNumber { get; set; } = string.Empty;
+
         [MaxLength(500)]
         public string EmergencyDescription { get; set; } = string.Empty;
 
@@ -28,6 +31,10 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
 
         [MaxLength(500)]
         public string CaseList { get; set; } = string.Empty;
+
+        public DateTime DateLogged { get; set; } = DateTime.Now;
+
+        public DateTime? DateRemove { get; set; }
 
         [ForeignKey(nameof(StudentEHRID))]
         public virtual StudentEHR? StudentEHR { get; set; }

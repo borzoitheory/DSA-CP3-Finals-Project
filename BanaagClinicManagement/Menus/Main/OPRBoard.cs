@@ -30,9 +30,11 @@ namespace BanaagClinicManagement.Menus
         public OPRBoard()
         {
             InitializeComponent();
+            ApplyBoardGridStyle(dataGridView1);
             ConfigureSearchBox();
             ConfigureDateRangeOptions();
             WireEvents();
+            ConfigureGrid();
 
             this.Load += OPRBoard_Load;
             this.VisibleChanged += async (_, _) =>
@@ -197,8 +199,10 @@ namespace BanaagClinicManagement.Menus
                 await using var db = new AppDbContext();
                 var programs = await db.OutpatientRecords
                     .AsNoTracking()
-                    .Where(r => r.DateRemove == null && r.StudentEHR.StudentProgram != null && r.StudentEHR.StudentProgram != "")
-                    .Select(r => r.StudentEHR.StudentProgram!)
+                    .Where(r => r.DateRemove == null
+                        && r.StudentEHR != null
+                        && !string.IsNullOrWhiteSpace(r.StudentEHR.StudentProgram))
+                    .Select(r => r.StudentEHR!.StudentProgram!)
                     .Distinct()
                     .OrderBy(p => p)
                     .ToListAsync();
@@ -286,11 +290,14 @@ namespace BanaagClinicManagement.Menus
                     {
                         string fullName = FormatStudentName(r.StudentEHR);
                         string ehrIdText = r.StudentEHRID?.ToString() ?? string.Empty;
+                        string studentNoText = r.StudentNumber ?? string.Empty;
 
                         return (!string.IsNullOrWhiteSpace(fullName) &&
                                 fullName.IndexOf(query, StringComparison.OrdinalIgnoreCase) >= 0)
                             || (!string.IsNullOrWhiteSpace(ehrIdText) &&
                                 ehrIdText.IndexOf(query, StringComparison.OrdinalIgnoreCase) >= 0)
+                            || (!string.IsNullOrWhiteSpace(studentNoText) &&
+                                studentNoText.IndexOf(query, StringComparison.OrdinalIgnoreCase) >= 0)
                             || (!string.IsNullOrWhiteSpace(r.Diagnosis) &&
                                 r.Diagnosis.IndexOf(query, StringComparison.OrdinalIgnoreCase) >= 0);
                     })
@@ -306,21 +313,55 @@ namespace BanaagClinicManagement.Menus
                 ID = r.OutpatientRecordID,
                 PatientName = FormatStudentName(r.StudentEHR),
                 IdNumber = r.StudentEHRID?.ToString() ?? "N/A",
-                Program = r.StudentEHR?.StudentProgram ?? string.Empty, // Adjust if StudentEHR uses StudentProgram / Course
+                StudentNumber = string.IsNullOrWhiteSpace(r.StudentNumber) ? "N/A" : r.StudentNumber,
+                Program = r.StudentEHR?.StudentProgram ?? string.Empty,
                 RecordDate = r.LogAt,
+                DateLogged = r.DateLogged,
                 Diagnosis = r.Diagnosis ?? string.Empty,
                 Medication = r.Medication ?? string.Empty,
                 Description = r.Description ?? string.Empty
             }).ToList();
 
             dataGridView1.DataSource = gridRows;
-
-            if (dataGridView1.Columns["ID"] != null)
-                dataGridView1.Columns["ID"].Visible = false;
-
-            if (dataGridView1.Columns["RecordDate"] != null)
-                dataGridView1.Columns["RecordDate"].DefaultCellStyle.Format = "yyyy-MM-dd";
+            FormatGridColumns(dataGridView1);
         }
+
+        private static void FormatGridColumns(DataGridView grid)
+        {
+            if (grid.Columns["ID"] != null)
+                grid.Columns["ID"].Visible = false;
+
+            SetHeader(grid, nameof(OutpatientGridRow.PatientName), "Patient Name", displayIndex: 0);
+            SetHeader(grid, nameof(OutpatientGridRow.IdNumber), "EHR ID", displayIndex: 1);
+            SetHeader(grid, nameof(OutpatientGridRow.StudentNumber), "Student / Employee ID", displayIndex: 2);
+            SetHeader(grid, nameof(OutpatientGridRow.Program), "Program", displayIndex: 3);
+
+            if (grid.Columns[nameof(OutpatientGridRow.RecordDate)] != null)
+            {
+                SetHeader(grid, nameof(OutpatientGridRow.RecordDate), "Visit Date", displayIndex: 4);
+                grid.Columns[nameof(OutpatientGridRow.RecordDate)].DefaultCellStyle.Format = "yyyy-MM-dd";
+            }
+
+            if (grid.Columns[nameof(OutpatientGridRow.DateLogged)] != null)
+            {
+                SetHeader(grid, nameof(OutpatientGridRow.DateLogged), "Date Logged", displayIndex: 5);
+                grid.Columns[nameof(OutpatientGridRow.DateLogged)].DefaultCellStyle.Format = "yyyy-MM-dd hh:mm tt";
+            }
+
+            SetHeader(grid, nameof(OutpatientGridRow.Diagnosis), "Diagnosis", displayIndex: 6);
+            SetHeader(grid, nameof(OutpatientGridRow.Medication), "Medication", displayIndex: 7);
+            SetHeader(grid, nameof(OutpatientGridRow.Description), "Description", displayIndex: 8);
+        }
+
+        private static void SetHeader(DataGridView grid, string columnName, string headerText, int displayIndex)
+        {
+            if (grid.Columns[columnName] is DataGridViewColumn col)
+            {
+                col.HeaderText = headerText;
+                col.DisplayIndex = displayIndex;
+            }
+        }
+
         private static string FormatStudentName(Entity.StudentEHR? student)
         {
             if (student is null)
@@ -329,6 +370,7 @@ namespace BanaagClinicManagement.Menus
             return string.Join(" ", new[] { student.FirstName, student.MiddleName, student.LastName }
                 .Where(part => !string.IsNullOrWhiteSpace(part)));
         }
+
         private string GetSearchQuery()
         {
             string text = textBox1.Text.Trim();
@@ -352,7 +394,8 @@ namespace BanaagClinicManagement.Menus
 
         private async Task UpdateSelectedRecordAsync()
         {
-            if (dataGridView1.CurrentRow?.DataBoundItem is not OutpatientGridRow selected)
+            OutpatientGridRow? selected = GetSelectedGridRow();
+            if (selected is null)
             {
                 MessageBox.Show("Select an outpatient record first.", "No Selection",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -361,7 +404,8 @@ namespace BanaagClinicManagement.Menus
 
             await using var db = new AppDbContext();
             Entity.OutpatientRecord? record = await db.OutpatientRecords
-                .FirstOrDefaultAsync(r => r.StudentEHRID == selected.ID);
+                .Include(r => r.StudentEHR)
+                .FirstOrDefaultAsync(r => r.OutpatientRecordID == selected.ID && r.DateRemove == null);
 
             if (record is null)
             {
@@ -379,7 +423,8 @@ namespace BanaagClinicManagement.Menus
 
         private async Task RemoveSelectedRecordAsync()
         {
-            if (dataGridView1.CurrentRow?.DataBoundItem is not OutpatientGridRow selected)
+            OutpatientGridRow? selected = GetSelectedGridRow();
+            if (selected is null)
             {
                 MessageBox.Show("Select an outpatient record first.", "No Selection",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -397,10 +442,14 @@ namespace BanaagClinicManagement.Menus
 
             await using var db = new AppDbContext();
             Entity.OutpatientRecord? record = await db.OutpatientRecords
-                .FirstOrDefaultAsync(r => r.StudentEHRID == selected.ID);
+                .FirstOrDefaultAsync(r => r.OutpatientRecordID == selected.ID && r.DateRemove == null);
 
             if (record is null)
+            {
+                MessageBox.Show("Selected record could not be found.", "Not Found",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
+            }
 
             record.DateRemove = DateTime.Now;
             await _service.UpdateRecordAsync(record);
@@ -413,6 +462,7 @@ namespace BanaagClinicManagement.Menus
                 ?? ex.InnerException?.Message
                 ?? ex.Message;
         }
+
         private async void OPRBoard_Load(object? sender, EventArgs e)
         {
             try
@@ -423,6 +473,94 @@ namespace BanaagClinicManagement.Menus
             {
                 MessageBox.Show($"Failed to load Outpatient Records:\n{ex.Message}", "Load Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+
+        private async void button4_Click(object sender, EventArgs e)
+        {
+            await RefreshBoardAsync();
+        }
+
+        private void ConfigureGrid()
+        {
+            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dataGridView1.MultiSelect = false;
+            dataGridView1.ReadOnly = true;
+            dataGridView1.AllowUserToAddRows = false;
+            dataGridView1.AllowUserToDeleteRows = false;
+            dataGridView1.RowHeadersVisible = false;
+            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridView1.DefaultCellStyle.SelectionBackColor = Color.FromArgb(0, 120, 215);
+            dataGridView1.DefaultCellStyle.SelectionForeColor = Color.White;
+        }
+
+        private OutpatientGridRow? GetSelectedGridRow()
+        {
+            if (dataGridView1.SelectedRows.Count > 0 &&
+                dataGridView1.SelectedRows[0].DataBoundItem is OutpatientGridRow selectedRow)
+            {
+                return selectedRow;
+            }
+
+            if (dataGridView1.CurrentRow?.DataBoundItem is OutpatientGridRow currentRow)
+            {
+                return currentRow;
+            }
+
+            return null;
+        }
+
+        private static Font CreateMontserratFont(float size, FontStyle style)
+        {
+            using var family = new FontFamily("Montserrat");
+            return new Font(family, size, style);
+        }
+
+        private static void ApplyBoardGridStyle(DataGridView grid)
+        {
+            Font headerFont;
+            Font cellFont;
+            try
+            {
+                headerFont = CreateMontserratFont(10.5F, FontStyle.Bold);
+                cellFont = CreateMontserratFont(10F, FontStyle.Regular);
+            }
+            catch (ArgumentException)
+            {
+                headerFont = new Font("Microsoft Sans Serif", 10.5F, FontStyle.Bold);
+                cellFont = new Font("Microsoft Sans Serif", 10F, FontStyle.Regular);
+            }
+
+            grid.BackgroundColor = SystemColors.ButtonHighlight;
+            grid.BorderStyle = BorderStyle.FixedSingle;
+            grid.GridColor = SystemColors.ControlDark;
+            grid.CellBorderStyle = DataGridViewCellBorderStyle.Single;
+            grid.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+            grid.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+
+            grid.EnableHeadersVisualStyles = false;
+            grid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            grid.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            grid.RowTemplate.Height = 28;
+            grid.RowHeadersWidth = 42;
+
+            grid.ColumnHeadersDefaultCellStyle.BackColor = SystemColors.ButtonHighlight;
+            grid.ColumnHeadersDefaultCellStyle.ForeColor = Color.FromArgb(6, 32, 43);
+            grid.ColumnHeadersDefaultCellStyle.Font = headerFont;
+            grid.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.True;
+            grid.ColumnHeadersDefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleLeft;
+
+            grid.DefaultCellStyle.BackColor = SystemColors.ButtonHighlight;
+            grid.DefaultCellStyle.ForeColor = Color.FromArgb(6, 32, 43);
+            grid.DefaultCellStyle.Font = cellFont;
+            grid.DefaultCellStyle.SelectionBackColor = SystemColors.Highlight;
+            grid.DefaultCellStyle.SelectionForeColor = SystemColors.HighlightText;
+            grid.DefaultCellStyle.WrapMode = DataGridViewTriState.False;
+            grid.DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleLeft;
+
+            grid.RowHeadersDefaultCellStyle.BackColor = SystemColors.ButtonHighlight;
+            grid.RowHeadersDefaultCellStyle.ForeColor = Color.FromArgb(6, 32, 43);
+            grid.RowHeadersDefaultCellStyle.SelectionBackColor = SystemColors.Highlight;
+            grid.RowHeadersDefaultCellStyle.SelectionForeColor = SystemColors.HighlightText;
         }
     }
 }

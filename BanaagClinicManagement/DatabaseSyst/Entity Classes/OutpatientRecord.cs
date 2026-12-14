@@ -16,9 +16,11 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
         public int OutpatientRecordID { get; set; }
 
         public int? StudentEHRID { get; set; }
-
+        [MaxLength(50)]
+        public string? StudentNumber { get; set; }
         public DateTime LogAt { get; set; }
         public DateTime? DateRemove { get; set; }
+        public DateTime DateLogged { get; set; } = DateTime.Now;
 
         [MaxLength(500)]
         public string Description { get; set; } = string.Empty;

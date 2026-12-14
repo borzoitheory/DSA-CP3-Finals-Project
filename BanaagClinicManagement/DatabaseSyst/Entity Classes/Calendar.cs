@@ -29,6 +29,11 @@ namespace BanaagClinicManagement.DatabaseSyst.Entity_Classes
         public string TimeZone { get; set; } = string.Empty;
 
         public virtual ICollection<Event> Events { get; set; } = new List<Event>();
-        
+        public int NurseID { get; internal set; }
+
+        public static implicit operator Calendar(Main_Classes.Calendar_and_Events.Calendar v)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

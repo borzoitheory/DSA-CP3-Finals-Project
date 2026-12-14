@@ -252,7 +252,7 @@ namespace BanaagClinicManagement.Menus
             }
 
             using var editForm = new ElectronicHealthRecord(_ehrService, record);
-            if (editForm.ShowDialog(this) != DialogResult.OK)
+            if (editForm.ShowDialog(this) != DialogResult.OK || editForm.goingBack)
             {
                 return;
             }
@@ -263,12 +263,12 @@ namespace BanaagClinicManagement.Menus
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Question);
 
-            if (markRemoved == DialogResult.Yes)
+            if (markRemoved == DialogResult.Yes && record.DateRemoved == null)
             {
-                record.DateRemoved ??= DateTime.Now;
+                record.DateRemoved = DateTime.Now;
+                await _ehrService.UpdateRecordAsync(record);
             }
 
-            await _ehrService.UpdateRecordAsync(record);
             await RefreshBoardAsync();
         }
 

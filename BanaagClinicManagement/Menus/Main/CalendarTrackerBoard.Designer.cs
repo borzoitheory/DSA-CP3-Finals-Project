@@ -125,6 +125,11 @@
             sunday2 = new Label();
             date1 = new Panel();
             sunday1 = new Label();
+            panelForEventPreview1 = new Panel();
+            panel21 = new Panel();
+            label27 = new Label();
+            label28 = new Label();
+            panel18 = new Panel();
             flowLayoutPanel1.SuspendLayout();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
@@ -166,6 +171,8 @@
             date15.SuspendLayout();
             date8.SuspendLayout();
             date1.SuspendLayout();
+            panelForEventPreview1.SuspendLayout();
+            panel21.SuspendLayout();
             SuspendLayout();
             // 
             // label1
@@ -334,11 +341,12 @@
             // panel4
             // 
             panel4.BackColor = Color.White;
+            panel4.Controls.Add(panelForEventPreview1);
             panel4.Controls.Add(label9);
             panel4.Location = new Point(952, 28);
             panel4.Margin = new Padding(4, 3, 4, 3);
             panel4.Name = "panel4";
-            panel4.Size = new Size(383, 822);
+            panel4.Size = new Size(400, 822);
             panel4.TabIndex = 32;
             // 
             // label9
@@ -348,9 +356,9 @@
             label9.Location = new Point(19, 18);
             label9.Margin = new Padding(4, 0, 4, 0);
             label9.Name = "label9";
-            label9.Size = new Size(86, 29);
+            label9.Size = new Size(130, 29);
             label9.TabIndex = 0;
-            label9.Text = "Events";
+            label9.Text = "Reminders";
             // 
             // label5
             // 
@@ -1263,6 +1271,55 @@
             sunday1.TabIndex = 1;
             sunday1.Text = "0";
             // 
+            // panelForEventPreview1
+            // 
+            panelForEventPreview1.BackColor = Color.FromArgb(242, 247, 255);
+            panelForEventPreview1.Controls.Add(panel21);
+            panelForEventPreview1.Controls.Add(panel18);
+            panelForEventPreview1.Location = new Point(16, 56);
+            panelForEventPreview1.Margin = new Padding(4, 3, 4, 3);
+            panelForEventPreview1.Name = "panelForEventPreview1";
+            panelForEventPreview1.Size = new Size(368, 107);
+            panelForEventPreview1.TabIndex = 6;
+            // 
+            // panel21
+            // 
+            panel21.Controls.Add(label27);
+            panel21.Controls.Add(label28);
+            panel21.Location = new Point(24, 16);
+            panel21.Name = "panel21";
+            panel21.Size = new Size(328, 80);
+            panel21.TabIndex = 4;
+            // 
+            // label27
+            // 
+            label27.AutoSize = true;
+            label27.Font = new Font("Montserrat Medium", 8.999999F, FontStyle.Bold);
+            label27.Location = new Point(16, 48);
+            label27.Name = "label27";
+            label27.Size = new Size(78, 16);
+            label27.TabIndex = 0;
+            label27.Text = "Time - Time";
+            // 
+            // label28
+            // 
+            label28.AutoSize = true;
+            label28.Font = new Font("Montserrat SemiBold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label28.Location = new Point(16, 16);
+            label28.Name = "label28";
+            label28.Size = new Size(102, 21);
+            label28.TabIndex = 0;
+            label28.Text = "Title of Task";
+            // 
+            // panel18
+            // 
+            panel18.BackColor = Color.LightGray;
+            panel18.Location = new Point(4, 1122);
+            panel18.Margin = new Padding(4, 3, 4, 3);
+            panel18.Name = "panel18";
+            panel18.Size = new Size(261, 222);
+            panel18.TabIndex = 3;
+            // 
             // CalendarTrackerBoard
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -1353,6 +1410,9 @@
             date8.PerformLayout();
             date1.ResumeLayout(false);
             date1.PerformLayout();
+            panelForEventPreview1.ResumeLayout(false);
+            panel21.ResumeLayout(false);
+            panel21.PerformLayout();
             ResumeLayout(false);
 
         }
@@ -1456,5 +1516,10 @@
         private System.Windows.Forms.Label lblMonthYear;
         private System.Windows.Forms.Panel panel4;
         private System.Windows.Forms.Label label9;
+        private Panel panelForEventPreview1;
+        private Panel panel21;
+        private Label label27;
+        private Label label28;
+        private Panel panel18;
     }
 }

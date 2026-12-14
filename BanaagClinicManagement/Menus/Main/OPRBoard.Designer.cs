@@ -135,12 +135,12 @@
             button3.FlatStyle = FlatStyle.Popup;
             button3.Font = new Font("Montserrat SemiBold", 12F, FontStyle.Bold);
             button3.ForeColor = Color.FromArgb(6, 32, 43);
-            button3.Location = new Point(1016, 16);
+            button3.Location = new Point(984, 16);
             button3.Margin = new Padding(2);
             button3.Name = "button3";
-            button3.Size = new Size(120, 73);
+            button3.Size = new Size(152, 73);
             button3.TabIndex = 11;
-            button3.Text = "Update EHR";
+            button3.Text = "Update OPR";
             button3.UseVisualStyleBackColor = false;
             // 
             // panel13
@@ -243,9 +243,9 @@
             button2.Location = new Point(832, 16);
             button2.Margin = new Padding(2);
             button2.Name = "button2";
-            button2.Size = new Size(177, 73);
+            button2.Size = new Size(144, 73);
             button2.TabIndex = 8;
-            button2.Text = "Add Student EHR";
+            button2.Text = "Add OPR";
             button2.UseVisualStyleBackColor = false;
             // 
             // dataGridView1

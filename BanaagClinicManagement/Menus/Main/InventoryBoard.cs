@@ -18,6 +18,7 @@ namespace BanaagClinicManagement.Menus
 {
     public partial class InventoryBoard : UserControl
     {
+        private const string SearchPlaceholderText = "Search by name or ID no.";
         private readonly ItemServiceDB _itemService = new ItemServiceDB();
         private bool _isPopulatingFilters;
         private bool _isBusy;
@@ -40,8 +41,23 @@ namespace BanaagClinicManagement.Menus
         {
             InitializeComponent();
             ApplyBoardGridStyle(dataGridView1);
+            ConfigureSearchBox();
             WireFilterAndSearchEvents();
             this.VisibleChanged += InventoryBoard_VisibleChanged;
+        }
+
+        private void ConfigureSearchBox()
+        {
+            _isPopulatingFilters = true;
+            try
+            {
+                searchTxBx.Text = SearchPlaceholderText;
+                searchTxBx.ForeColor = SystemColors.GrayText;
+            }
+            finally
+            {
+                _isPopulatingFilters = false;
+            }
         }
 
         private async void InventoryBoard_VisibleChanged(object? sender, EventArgs e)
@@ -53,7 +69,6 @@ namespace BanaagClinicManagement.Menus
             }
         }
 
-        private const string SearchPlaceholderText = "Search by name or ID no.";
         private void WireFilterAndSearchEvents()
         {
             selectCategoryCmBx.SelectedIndexChanged += async (_, _) =>
@@ -84,7 +99,7 @@ namespace BanaagClinicManagement.Menus
                     try
                     {
                         searchTxBx.Text = string.Empty;
-                        searchTxBx.ForeColor = System.Drawing.Color.Black;
+                        searchTxBx.ForeColor = Color.Black;
                     }
                     finally
                     {
@@ -103,7 +118,7 @@ namespace BanaagClinicManagement.Menus
                     try
                     {
                         searchTxBx.Text = SearchPlaceholderText;
-                        searchTxBx.ForeColor = System.Drawing.SystemColors.GrayText;
+                        searchTxBx.ForeColor = SystemColors.GrayText;
                     }
                     finally
                     {
@@ -117,6 +132,10 @@ namespace BanaagClinicManagement.Menus
             searchTxBx.TextChanged += async (_, _) =>
             {
                 if (_isPopulatingFilters) return;
+                searchTxBx.ForeColor = string.IsNullOrWhiteSpace(searchTxBx.Text)
+                    || string.Equals(searchTxBx.Text.Trim(), SearchPlaceholderText, StringComparison.OrdinalIgnoreCase)
+                    ? SystemColors.GrayText
+                    : Color.Black;
                 await ApplyFiltersAndStatsAsync();
             };
 
@@ -153,6 +172,7 @@ namespace BanaagClinicManagement.Menus
 
         private async void InventoryBoard_Load(object sender, EventArgs e)
         {
+            ConfigureSearchBox();
             await RefreshInventorySafeAsync();
         }
 

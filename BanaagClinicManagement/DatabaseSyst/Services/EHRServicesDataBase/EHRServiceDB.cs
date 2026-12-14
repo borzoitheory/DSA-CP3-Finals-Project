@@ -4,10 +4,8 @@ using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text;
 using System.Threading.Tasks;
 using Entity = BanaagClinicManagement.DatabaseSyst.Entity_Classes;
-
 
 namespace BanaagClinicManagement.DatabaseSyst.Services.EHRServicesDataBase
 {
@@ -45,6 +43,11 @@ namespace BanaagClinicManagement.DatabaseSyst.Services.EHRServicesDataBase
             await using var db = _contextFactory();
             List<Entity.StudentEHR> records = await db.StudentEHRs
                 .AsNoTracking()
+                .Include(e => e.MedicalHistories)
+                .Include(e => e.FamilyHistories)
+                .Include(e => e.HospitalizationRecords)
+                .Include(e => e.OperationRecords)
+                .Include(e => e.MedicationBackgrounds)
                 .ToListAsync();
 
             var freshDict = CreateSortedDictionary(_descending);
@@ -55,6 +58,18 @@ namespace BanaagClinicManagement.DatabaseSyst.Services.EHRServicesDataBase
             }
 
             _recordsByDate = freshDict;
+        }
+
+        public async Task<Entity.StudentEHR?> GetRecordWithDetailsAsync(int studentEhrId)
+        {
+            await using var db = _contextFactory();
+            return await db.StudentEHRs
+                .Include(e => e.MedicalHistories)
+                .Include(e => e.FamilyHistories)
+                .Include(e => e.HospitalizationRecords)
+                .Include(e => e.OperationRecords)
+                .Include(e => e.MedicationBackgrounds)
+                .FirstOrDefaultAsync(e => e.StudentEHRID == studentEhrId);
         }
 
         public async Task<Entity.StudentEHR> SubmitFormAsync(Entity.StudentEHR record)
@@ -89,7 +104,14 @@ namespace BanaagClinicManagement.DatabaseSyst.Services.EHRServicesDataBase
         public async Task<bool> UpdateRecordAsync(Entity.StudentEHR updated)
         {
             await using var db = _contextFactory();
-            Entity.StudentEHR? existing = await db.StudentEHRs.FindAsync(updated.StudentEHRID);
+            Entity.StudentEHR? existing = await db.StudentEHRs
+                .Include(e => e.MedicalHistories)
+                .Include(e => e.FamilyHistories)
+                .Include(e => e.HospitalizationRecords)
+                .Include(e => e.OperationRecords)
+                .Include(e => e.MedicationBackgrounds)
+                .FirstOrDefaultAsync(e => e.StudentEHRID == updated.StudentEHRID);
+
             if (existing is null)
             {
                 return false;
@@ -130,6 +152,12 @@ namespace BanaagClinicManagement.DatabaseSyst.Services.EHRServicesDataBase
             existing.PrimaryPhysicianName = updated.PrimaryPhysicianName;
             existing.PrimaryPhysicianContact = updated.PrimaryPhysicianContact;
 
+            SyncMedicalHistories(db, existing, updated.MedicalHistories);
+            SyncFamilyHistories(db, existing, updated.FamilyHistories);
+            SyncHospitalizations(db, existing, updated.HospitalizationRecords);
+            SyncOperations(db, existing, updated.OperationRecords);
+            SyncMedicationBackgrounds(db, existing, updated.MedicationBackgrounds);
+
             await db.SaveChangesAsync();
 
             var oldKeys = _recordsByDate.Keys
@@ -140,10 +168,165 @@ namespace BanaagClinicManagement.DatabaseSyst.Services.EHRServicesDataBase
                 _recordsByDate.Remove(k);
             }
 
-            var newKey = new EhrLogKey(existing.DateLogged, existing.StudentEHRID);
-            _recordsByDate[newKey] = existing;
+            Entity.StudentEHR? refreshed = await db.StudentEHRs
+                .AsNoTracking()
+                .Include(e => e.MedicalHistories)
+                .Include(e => e.FamilyHistories)
+                .Include(e => e.HospitalizationRecords)
+                .Include(e => e.OperationRecords)
+                .Include(e => e.MedicationBackgrounds)
+                .FirstOrDefaultAsync(e => e.StudentEHRID == updated.StudentEHRID) ?? existing;
+
+            var newKey = new EhrLogKey(refreshed.DateLogged, refreshed.StudentEHRID);
+            _recordsByDate[newKey] = refreshed;
             return true;
         }
+
+        private static void SyncMedicalHistories(
+            AppDbContext db,
+            Entity.StudentEHR existing,
+            ICollection<Entity.MedicalHistory>? incoming)
+        {
+            List<Entity.MedicalHistory> desired = (incoming ?? Array.Empty<Entity.MedicalHistory>())
+                .Where(m => !string.IsNullOrWhiteSpace(m.IllnessName))
+                .GroupBy(m => m.IllnessName.Trim(), StringComparer.OrdinalIgnoreCase)
+                .Select(g => g.First())
+                .ToList();
+
+            foreach (Entity.MedicalHistory current in existing.MedicalHistories.ToList())
+            {
+                bool stillSelected = desired.Any(d =>
+                    string.Equals(d.IllnessName?.Trim(), current.IllnessName?.Trim(), StringComparison.OrdinalIgnoreCase));
+
+                if (!stillSelected)
+                {
+                    existing.MedicalHistories.Remove(current);
+                    db.Entry(current).State = EntityState.Deleted;
+                }
+            }
+
+            foreach (Entity.MedicalHistory item in desired)
+            {
+                string illness = item.IllnessName.Trim();
+                bool alreadyExists = existing.MedicalHistories.Any(m =>
+                    string.Equals(m.IllnessName?.Trim(), illness, StringComparison.OrdinalIgnoreCase));
+
+                if (!alreadyExists)
+                {
+                    existing.MedicalHistories.Add(new Entity.MedicalHistory
+                    {
+                        IllnessName = illness,
+                        DiagnosedAt = item.DiagnosedAt == default ? DateTime.Today : item.DiagnosedAt
+                    });
+                }
+            }
+        }
+
+        private static void SyncFamilyHistories(
+            AppDbContext db,
+            Entity.StudentEHR existing,
+            ICollection<Entity.FamilyHistory>? incoming)
+        {
+            List<Entity.FamilyHistory> desired = (incoming ?? Array.Empty<Entity.FamilyHistory>())
+                .Where(f => !string.IsNullOrWhiteSpace(f.IllnessName))
+                .GroupBy(f => f.IllnessName.Trim(), StringComparer.OrdinalIgnoreCase)
+                .Select(g => g.First())
+                .ToList();
+
+            foreach (Entity.FamilyHistory current in existing.FamilyHistories.ToList())
+            {
+                bool stillSelected = desired.Any(d =>
+                    string.Equals(d.IllnessName?.Trim(), current.IllnessName?.Trim(), StringComparison.OrdinalIgnoreCase));
+
+                if (!stillSelected)
+                {
+                    existing.FamilyHistories.Remove(current);
+                    db.Entry(current).State = EntityState.Deleted;
+                }
+            }
+
+            foreach (Entity.FamilyHistory item in desired)
+            {
+                string condition = item.IllnessName.Trim();
+                bool alreadyExists = existing.FamilyHistories.Any(f =>
+                    string.Equals(f.IllnessName?.Trim(), condition, StringComparison.OrdinalIgnoreCase));
+
+                if (!alreadyExists)
+                {
+                    existing.FamilyHistories.Add(new Entity.FamilyHistory
+                    {
+                        RelativeType = string.IsNullOrWhiteSpace(item.RelativeType) ? "Relative" : item.RelativeType.Trim(),
+                        IllnessName = condition
+                    });
+                }
+            }
+        }
+
+        private static void SyncHospitalizations(
+            AppDbContext db,
+            Entity.StudentEHR existing,
+            ICollection<Entity.HospitalizationRecord>? incoming)
+        {
+            foreach (Entity.HospitalizationRecord current in existing.HospitalizationRecords.ToList())
+            {
+                existing.HospitalizationRecords.Remove(current);
+                db.Entry(current).State = EntityState.Deleted;
+            }
+
+            foreach (Entity.HospitalizationRecord item in incoming ?? Array.Empty<Entity.HospitalizationRecord>())
+            {
+                existing.HospitalizationRecords.Add(new Entity.HospitalizationRecord
+                {
+                    ReasonOfHospitalization = item.ReasonOfHospitalization,
+                    Hospital = item.Hospital,
+                    Year = item.Year
+                });
+            }
+        }
+
+        private static void SyncOperations(
+            AppDbContext db,
+            Entity.StudentEHR existing,
+            ICollection<Entity.OperationRecord>? incoming)
+        {
+            foreach (Entity.OperationRecord current in existing.OperationRecords.ToList())
+            {
+                existing.OperationRecords.Remove(current);
+                db.Entry(current).State = EntityState.Deleted;
+            }
+
+            foreach (Entity.OperationRecord item in incoming ?? Array.Empty<Entity.OperationRecord>())
+            {
+                existing.OperationRecords.Add(new Entity.OperationRecord
+                {
+                    OperationPerformed = item.OperationPerformed,
+                    Hospital = item.Hospital,
+                    Year = item.Year
+                });
+            }
+        }
+
+        private static void SyncMedicationBackgrounds(
+            AppDbContext db,
+            Entity.StudentEHR existing,
+            ICollection<Entity.MedicationBackground>? incoming)
+        {
+            foreach (Entity.MedicationBackground current in existing.MedicationBackgrounds.ToList())
+            {
+                existing.MedicationBackgrounds.Remove(current);
+                db.Entry(current).State = EntityState.Deleted;
+            }
+
+            foreach (Entity.MedicationBackground item in incoming ?? Array.Empty<Entity.MedicationBackground>())
+            {
+                existing.MedicationBackgrounds.Add(new Entity.MedicationBackground
+                {
+                    MedicationStatus = item.MedicationStatus,
+                    MedicationAllergy = item.MedicationAllergy
+                });
+            }
+        }
+
         public async Task<bool> SoftDeleteRecordAsync(int studentEhrId)
         {
             await using var db = _contextFactory();

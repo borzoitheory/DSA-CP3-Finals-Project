@@ -225,6 +225,7 @@
             // 
             homePage1.AutoScroll = true;
             homePage1.BackColor = Color.FromArgb(242, 247, 255);
+            homePage1.CurrentUserName = "User";
             homePage1.Location = new Point(0, 0);
             homePage1.Margin = new Padding(5, 3, 5, 3);
             homePage1.Name = "homePage1";

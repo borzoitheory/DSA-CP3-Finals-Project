@@ -34,8 +34,8 @@ namespace BanaagClinicManagement.Form_Designs
             RoundButtons.CurvedButtonOnLeft(calendarTrackerDashboardBtn, 20);
             RoundButtons.CurvedButtonOnLeft(auditLogsBtn, 20);
             RoundButtons.CurvedButtonOnLeft(logOut, 20);
-
         }
+
         private void LoadPage(UserControl page)
         {
             mainPanel.SuspendLayout();
@@ -50,6 +50,13 @@ namespace BanaagClinicManagement.Form_Designs
             mainPanel.Controls.Add(page);
             page.BringToFront();
             mainPanel.ResumeLayout(true);
+        }
+
+        private void SetActiveSidebarButton(Button activeButton)
+        {
+            ResetButtonColors();
+            activeButton.BackColor = Color.FromArgb(242, 247, 255);
+            activeButton.ForeColor = Color.FromArgb(6, 32, 43);
         }
 
         public void ResetButtonColors()
@@ -71,68 +78,67 @@ namespace BanaagClinicManagement.Form_Designs
             auditLogsBtn.ForeColor = Color.FromArgb(242, 247, 255);
         }
 
+        private void HandleHomeNavigation(HomePage.HomeNavigateTarget target)
+        {
+            switch (target)
+            {
+                case HomePage.HomeNavigateTarget.CalendarOrTasks:
+                    CalendarTrackerDashboard_Click(calendarTrackerDashboardBtn, EventArgs.Empty);
+                    break;
+
+                case HomePage.HomeNavigateTarget.AuditLogs:
+                    AuditLogs_Click(auditLogsBtn, EventArgs.Empty);
+                    break;
+            }
+        }
+        public int CurrentNurseId { get; set; }
         private void HomePage_Click(object sender, EventArgs e)
         {
-            HomePage adminBoard = new HomePage();
-            LoadPage(adminBoard);
-            ResetButtonColors();
-            homePageBtn.BackColor = Color.FromArgb(242, 247, 255);
-            homePageBtn.ForeColor = Color.FromArgb(6, 32, 43);
+            var homePage = new HomePage(CurrentNurseId);
+            LoadPage(homePage);
+            SetActiveSidebarButton(homePageBtn);
         }
 
         private void EHRDashboard_Click(object sender, EventArgs e)
         {
             EHRBoard eHRBoard = new EHRBoard();
             LoadPage(eHRBoard);
-            ResetButtonColors();
-            eHRDashboardBtn.BackColor = Color.FromArgb(242, 247, 255);
-            eHRDashboardBtn.ForeColor = Color.FromArgb(6, 32, 43);
-
+            SetActiveSidebarButton(eHRDashboardBtn);
         }
 
         private void OPRDashboard_Click(object sender, EventArgs e)
         {
             OPRBoard oPRBoard = new OPRBoard();
             LoadPage(oPRBoard);
-            ResetButtonColors();
-            oPRDashboardBtn.BackColor = Color.FromArgb(242, 247, 255);
-            oPRDashboardBtn.ForeColor = Color.FromArgb(6, 32, 43);
+            SetActiveSidebarButton(oPRDashboardBtn);
         }
 
         private void EmergencyPlanDashboard_Click(object sender, EventArgs e)
         {
             EmergencyPlanBoard emergencyPlanBoard = new EmergencyPlanBoard();
             LoadPage(emergencyPlanBoard);
-            ResetButtonColors();
-            emergencyPlanDashboardBtn.BackColor = Color.FromArgb(242, 247, 255);
-            emergencyPlanDashboardBtn.ForeColor = Color.FromArgb(6, 32, 43);
+            SetActiveSidebarButton(emergencyPlanDashboardBtn);
         }
 
         private void InventoryDashboard_Click(object sender, EventArgs e)
         {
             InventoryBoard inventoryBoard = new InventoryBoard();
             LoadPage(inventoryBoard);
-            ResetButtonColors();
-            inventoryDashboardBtn.BackColor = Color.FromArgb(242, 247, 255);
-            inventoryDashboardBtn.ForeColor = Color.FromArgb(6, 32, 43);
+            SetActiveSidebarButton(inventoryDashboardBtn);
         }
 
         private void CalendarTrackerDashboard_Click(object sender, EventArgs e)
         {
-            CalendarTrackerBoard calendarTrackerBoard = new CalendarTrackerBoard();
-            LoadPage(calendarTrackerBoard);
-            ResetButtonColors();
-            calendarTrackerDashboardBtn.BackColor = Color.FromArgb(242, 247, 255);
-            calendarTrackerDashboardBtn.ForeColor = Color.FromArgb(6, 32, 43);
+            var calendarBoard = new CalendarTrackerBoard(CurrentNurseId);
+            LoadPage(calendarBoard);
+            SetActiveSidebarButton(calendarTrackerDashboardBtn);
         }
 
         private void AuditLogs_Click(object sender, EventArgs e)
         {
             AuditLogBoard auditLogsBoard = new AuditLogBoard();
             LoadPage(auditLogsBoard);
-            ResetButtonColors();
-            auditLogsBtn.BackColor = Color.FromArgb(242, 247, 255);
-            auditLogsBtn.ForeColor = Color.FromArgb(6, 32, 43);
+            SetActiveSidebarButton(auditLogsBtn);
         }
 
         public bool LoggingOut { get; private set; }

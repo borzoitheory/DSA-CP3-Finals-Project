@@ -22,6 +22,7 @@ namespace BanaagClinicManagement.Menus
         public EHRBoard()
         {
             InitializeComponent();
+            ApplyBoardGridStyle(dataGridView_1);
             _ehrService = new EHRServiceDB(() => new AppDbContext(), _isDescending);
             WireEvents();
             InitializeFilterControls();
@@ -30,6 +31,7 @@ namespace BanaagClinicManagement.Menus
         public EHRBoard(EHRServiceDB ehrService)
         {
             InitializeComponent();
+            ApplyBoardGridStyle(dataGridView_1);
             _ehrService = ehrService ?? throw new ArgumentNullException(nameof(ehrService));
             WireEvents();
             InitializeFilterControls();
@@ -156,6 +158,7 @@ namespace BanaagClinicManagement.Menus
         {
             dataGridView_1.DataSource = null;
             dataGridView_1.DataSource = rows;
+            ApplyBoardGridStyle(dataGridView_1);
         }
 
         private void ConfigureGrid()
@@ -164,6 +167,10 @@ namespace BanaagClinicManagement.Menus
             dataGridView_1.ReadOnly = true;
             dataGridView_1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dataGridView_1.MultiSelect = false;
+            dataGridView_1.AllowUserToAddRows = false;
+            dataGridView_1.AllowUserToDeleteRows = false;
+            dataGridView_1.RowHeadersVisible = false;
+            ApplyBoardGridStyle(dataGridView_1);
         }
 
         private void dataGridView_1_DataBindingComplete(object sender, DataGridViewBindingCompleteEventArgs e)
@@ -201,9 +208,8 @@ namespace BanaagClinicManagement.Menus
 
         private void ascendingOrderBtn_Click(object sender, EventArgs e)
         {
-
             _isDescending = !_isDescending;
-            ascendingOrderBtn.Text = _isDescending ? "Newest" : "Oldest"; 
+            ascendingOrderBtn.Text = _isDescending ? "Newest" : "Oldest";
             ApplyFiltersAndSort();
         }
 
@@ -295,6 +301,60 @@ namespace BanaagClinicManagement.Menus
                 ApplyFiltersAndSort();
                 MessageBox.Show("Record marked as removed.", "Removed", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
+        }
+
+        private static Font CreateMontserratFont(float size, FontStyle style)
+        {
+            using var family = new FontFamily("Montserrat");
+            return new Font(family, size, style);
+        }
+
+        private static void ApplyBoardGridStyle(DataGridView grid)
+        {
+            Font headerFont;
+            Font cellFont;
+            try
+            {
+                headerFont = CreateMontserratFont(10.5F, FontStyle.Bold);
+                cellFont = CreateMontserratFont(10F, FontStyle.Regular);
+            }
+            catch (ArgumentException)
+            {
+                headerFont = new Font("Microsoft Sans Serif", 10.5F, FontStyle.Bold);
+                cellFont = new Font("Microsoft Sans Serif", 10F, FontStyle.Regular);
+            }
+
+            grid.BackgroundColor = SystemColors.ButtonHighlight;
+            grid.BorderStyle = BorderStyle.FixedSingle;
+            grid.GridColor = SystemColors.ControlDark;
+            grid.CellBorderStyle = DataGridViewCellBorderStyle.Single;
+            grid.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+            grid.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+
+            grid.EnableHeadersVisualStyles = false;
+            grid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            grid.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            grid.RowTemplate.Height = 28;
+            grid.RowHeadersWidth = 42;
+
+            grid.ColumnHeadersDefaultCellStyle.BackColor = SystemColors.ButtonHighlight;
+            grid.ColumnHeadersDefaultCellStyle.ForeColor = Color.FromArgb(6, 32, 43);
+            grid.ColumnHeadersDefaultCellStyle.Font = headerFont;
+            grid.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.True;
+            grid.ColumnHeadersDefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleLeft;
+
+            grid.DefaultCellStyle.BackColor = SystemColors.ButtonHighlight;
+            grid.DefaultCellStyle.ForeColor = Color.FromArgb(6, 32, 43);
+            grid.DefaultCellStyle.Font = cellFont;
+            grid.DefaultCellStyle.SelectionBackColor = SystemColors.Highlight;
+            grid.DefaultCellStyle.SelectionForeColor = SystemColors.HighlightText;
+            grid.DefaultCellStyle.WrapMode = DataGridViewTriState.False;
+            grid.DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleLeft;
+
+            grid.RowHeadersDefaultCellStyle.BackColor = SystemColors.ButtonHighlight;
+            grid.RowHeadersDefaultCellStyle.ForeColor = Color.FromArgb(6, 32, 43);
+            grid.RowHeadersDefaultCellStyle.SelectionBackColor = SystemColors.Highlight;
+            grid.RowHeadersDefaultCellStyle.SelectionForeColor = SystemColors.HighlightText;
         }
     }
 }

@@ -39,6 +39,7 @@ namespace BanaagClinicManagement.Menus
         public InventoryBoard()
         {
             InitializeComponent();
+            ApplyBoardGridStyle(dataGridView1);
             WireFilterAndSearchEvents();
             this.VisibleChanged += InventoryBoard_VisibleChanged;
         }
@@ -279,10 +280,10 @@ namespace BanaagClinicManagement.Menus
                 selectStatusCmBx.Items.Clear();
                 selectStatusCmBx.Items.AddRange(new object[]
                 {
-                "All Statuses",
-                "In Stock",
-                "Low Stock",
-                "Out of Stock"
+                    "All Statuses",
+                    "In Stock",
+                    "Low Stock",
+                    "Out of Stock"
                 });
 
                 RestoreOrPromptComboBox(selectCategoryCmBx, previousCategory, "Select category");
@@ -458,6 +459,7 @@ namespace BanaagClinicManagement.Menus
                 DateLogged = x.DateLogged
             }).ToList();
         }
+
         private static string ResolveStockStatus(int quantity, int reorderThreshold)
         {
             if (quantity <= 0)
@@ -500,10 +502,19 @@ namespace BanaagClinicManagement.Menus
 
             dataGridView1.DataSource = table;
 
-            if (dataGridView1.Columns["DateLogged"] != null)
+            if (dataGridView1.Columns["ItemName"] != null)
+                dataGridView1.Columns["ItemName"].HeaderText = "Item Name";
+
+            if (dataGridView1.Columns["UnitPrice"] != null)
             {
-                dataGridView1.Columns["DateLogged"].HeaderText = "Date Logged";
+                dataGridView1.Columns["UnitPrice"].HeaderText = "Unit Price";
+                dataGridView1.Columns["UnitPrice"].DefaultCellStyle.Format = "N2";
             }
+
+            if (dataGridView1.Columns["DateLogged"] != null)
+                dataGridView1.Columns["DateLogged"].HeaderText = "Date Logged";
+
+            ApplyBoardGridStyle(dataGridView1);
         }
 
         private static string GetInnermostMessage(Exception ex)
@@ -511,6 +522,60 @@ namespace BanaagClinicManagement.Menus
             return ex.InnerException?.InnerException?.Message
                 ?? ex.InnerException?.Message
                 ?? ex.Message;
+        }
+
+        private static Font CreateMontserratFont(float size, FontStyle style)
+        {
+            using var family = new FontFamily("Montserrat");
+            return new Font(family, size, style);
+        }
+
+        private static void ApplyBoardGridStyle(DataGridView grid)
+        {
+            Font headerFont;
+            Font cellFont;
+            try
+            {
+                headerFont = CreateMontserratFont(10.5F, FontStyle.Bold);
+                cellFont = CreateMontserratFont(10F, FontStyle.Regular);
+            }
+            catch (ArgumentException)
+            {
+                headerFont = new Font("Microsoft Sans Serif", 10.5F, FontStyle.Bold);
+                cellFont = new Font("Microsoft Sans Serif", 10F, FontStyle.Regular);
+            }
+
+            grid.BackgroundColor = SystemColors.ButtonHighlight;
+            grid.BorderStyle = BorderStyle.FixedSingle;
+            grid.GridColor = SystemColors.ControlDark;
+            grid.CellBorderStyle = DataGridViewCellBorderStyle.Single;
+            grid.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+            grid.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+
+            grid.EnableHeadersVisualStyles = false;
+            grid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            grid.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            grid.RowTemplate.Height = 28;
+            grid.RowHeadersWidth = 42;
+
+            grid.ColumnHeadersDefaultCellStyle.BackColor = SystemColors.ButtonHighlight;
+            grid.ColumnHeadersDefaultCellStyle.ForeColor = Color.FromArgb(6, 32, 43);
+            grid.ColumnHeadersDefaultCellStyle.Font = headerFont;
+            grid.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.True;
+            grid.ColumnHeadersDefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleLeft;
+
+            grid.DefaultCellStyle.BackColor = SystemColors.ButtonHighlight;
+            grid.DefaultCellStyle.ForeColor = Color.FromArgb(6, 32, 43);
+            grid.DefaultCellStyle.Font = cellFont;
+            grid.DefaultCellStyle.SelectionBackColor = SystemColors.Highlight;
+            grid.DefaultCellStyle.SelectionForeColor = SystemColors.HighlightText;
+            grid.DefaultCellStyle.WrapMode = DataGridViewTriState.False;
+            grid.DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleLeft;
+
+            grid.RowHeadersDefaultCellStyle.BackColor = SystemColors.ButtonHighlight;
+            grid.RowHeadersDefaultCellStyle.ForeColor = Color.FromArgb(6, 32, 43);
+            grid.RowHeadersDefaultCellStyle.SelectionBackColor = SystemColors.Highlight;
+            grid.RowHeadersDefaultCellStyle.SelectionForeColor = SystemColors.HighlightText;
         }
 
         private async void button1_Click(object sender, EventArgs e)

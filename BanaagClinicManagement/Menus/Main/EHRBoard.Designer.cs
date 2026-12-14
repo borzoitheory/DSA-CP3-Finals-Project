@@ -167,12 +167,12 @@
             dataGridView_1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView_1.BackgroundColor = SystemColors.ButtonHighlight;
             dataGridView_1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView_1.Location = new Point(8, 200);
+            dataGridView_1.Location = new Point(16, 200);
             dataGridView_1.Margin = new Padding(2);
             dataGridView_1.Name = "dataGridView_1";
             dataGridView_1.RowHeadersWidth = 51;
             dataGridView_1.RowTemplate.Height = 24;
-            dataGridView_1.Size = new Size(1352, 560);
+            dataGridView_1.Size = new Size(1344, 560);
             dataGridView_1.TabIndex = 14;
             // 
             // panel10
